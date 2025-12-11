@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="dir_6baeeee539991da5e46e1978ea088705" kind="dir">
+    <compoundname>/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects</compoundname>
+    <innerfile refid="_position_8h">Position.h</innerfile>
+    <innerfile refid="_size_8h">Size.h</innerfile>
+    <innerfile refid="_window_title_8h">WindowTitle.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/"/>
+  </compounddef>
+</doxygen>

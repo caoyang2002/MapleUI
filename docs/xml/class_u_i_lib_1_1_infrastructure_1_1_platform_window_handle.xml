@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kind="class" language="C++" prot="public">
+    <compoundname>UILib::Infrastructure::PlatformWindowHandle</compoundname>
+    <includes refid="_i_window_platform_8h" local="no">IWindowPlatform.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle_1a0d4a2d04523f383bf181bd15f56058cf" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual UILib::Infrastructure::PlatformWindowHandle::~PlatformWindowHandle</definition>
+        <argsstring>()=default</argsstring>
+        <name>~PlatformWindowHandle</name>
+        <qualifiedname>UILib::Infrastructure::PlatformWindowHandle::~PlatformWindowHandle</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="29" column="13"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="27" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="27" bodyend="30"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle_1a0d4a2d04523f383bf181bd15f56058cf" prot="public" virt="virtual"><scope>UILib::Infrastructure::PlatformWindowHandle</scope><name>~PlatformWindowHandle</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

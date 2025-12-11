@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="dir_34c8b781bfdad6570a48ef56c85f3c31" kind="dir">
+    <compoundname>/Users/simons/Documents/Github/MapleUI/src/Application/DTOs</compoundname>
+    <innerfile refid="_window_d_t_o_8h">WindowDTO.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/"/>
+  </compounddef>
+</doxygen>

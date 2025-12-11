@@ -1,0 +1,41 @@
+# Doxyfile.in
+PROJECT_NAME           = "@PROJECT_NAME@"
+PROJECT_NUMBER         = "@PROJECT_VERSION@"
+OUTPUT_DIRECTORY       = @DOXYGEN_OUTPUT_DIR@
+INPUT                  = @DOXYGEN_INPUT_DIR@
+
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_XML		= YES
+
+
+# 图形配置
+HAVE_DOT               = @DOXYGEN_HAVE_DOT@
+DOT_PATH               = @DOT_PATH@
+CALL_GRAPH             = @DOXYGEN_CALL_GRAPH@
+CALLER_GRAPH           = @DOXYGEN_CALLER_GRAPH@
+CLASS_DIAGRAMS         = @DOXYGEN_CLASS_DIAGRAMS@
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+
+EXCLUDE_PATTERNS       = */build/* */moc_* */ui_* */qrc_*
+FILE_PATTERNS          = *.cpp *.h *.hpp
+
+OUTPUT_LANGUAGE		= Chinese
+# 确保以下选项设置正确
+EXTRACT_STATIC         = YES  # 提取静态成员
+EXTRACT_LOCAL_CLASSES  = YES  # 提取局部类
+EXTRACT_LOCAL_METHODS  = YES  # 提取局部方法
+
+# 确保分组功能启用
+GROUP_GRAPHS           = YES  # 生成分组关系图
+
+# 自定义命令
+ALIASES += slot="\\attention Slot function"
+ALIASES += signal="\\attention Signal"
+ALIASES += slot{1}="\\par Slot: \\1"
+ALIASES += signal{1}="\\par Signal: \\1"

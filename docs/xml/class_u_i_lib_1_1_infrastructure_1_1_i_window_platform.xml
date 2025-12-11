@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kind="class" language="C++" prot="public" abstract="yes">
+    <compoundname>UILib::Infrastructure::IWindowPlatform</compoundname>
+    <includes refid="_i_window_platform_8h" local="no">IWindowPlatform.h</includes>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
+        <type></type>
+        <definition>virtual UILib::Infrastructure::IWindowPlatform::~IWindowPlatform</definition>
+        <argsstring>()=default</argsstring>
+        <name>~IWindowPlatform</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::~IWindowPlatform</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="35" column="13"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; std::unique_ptr&lt; <ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &gt;, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; std::unique_ptr&lt; PlatformWindowHandle &gt;, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::create_window</definition>
+        <argsstring>(const Domain::Window &amp;window)=0</argsstring>
+        <name>create_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::create_window</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window" kindref="compound">Domain::Window</ref> &amp;</type>
+          <declname>window</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="39" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::show_window</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle)=0</argsstring>
+        <name>show_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::show_window</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="43" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a1fb209001a4e47c162c03d8cde93f550" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::hide_window</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle)=0</argsstring>
+        <name>hide_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::hide_window</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="47" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a3350951a151b8fdd79ad0dfb5ce2c7b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::close_window</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle)=0</argsstring>
+        <name>close_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::close_window</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="51" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1af1969a7b8093f3c4901ac9dd15805b75" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::resize_window</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle, Domain::WindowSize size)=0</argsstring>
+        <name>resize_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::resize_window</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1a26a9f4a582b23f2840343114ef8c6966" kindref="member">Domain::WindowSize</ref></type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="55" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a9007543c73b4bf9b55193fa12b99f1bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::move_window</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle, Domain::WindowPosition position)=0</argsstring>
+        <name>move_window</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::move_window</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1aeebac7778146aa7bd1b20ea4f743bf48" kindref="member">Domain::WindowPosition</ref></type>
+          <declname>position</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="59" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
+        <definition>virtual Domain::Expected&lt; void, PlatformErrorInfo &gt; UILib::Infrastructure::IWindowPlatform::set_title</definition>
+        <argsstring>(PlatformWindowHandle &amp;handle, const Domain::WindowTitle &amp;title)=0</argsstring>
+        <name>set_title</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::set_title</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &amp;</type>
+          <declname>handle</declname>
+        </param>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_title" kindref="compound">Domain::WindowTitle</ref> &amp;</type>
+          <declname>title</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="63" column="5"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void UILib::Infrastructure::IWindowPlatform::run_event_loop</definition>
+        <argsstring>()=0</argsstring>
+        <name>run_event_loop</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::run_event_loop</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="66" column="18"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>bool</type>
+        <definition>virtual bool UILib::Infrastructure::IWindowPlatform::process_events</definition>
+        <argsstring>()=0</argsstring>
+        <name>process_events</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::process_events</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="69" column="18"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="33" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="33" bodyend="70"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a3350951a151b8fdd79ad0dfb5ce2c7b9" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>close_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>create_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a1fb209001a4e47c162c03d8cde93f550" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>hide_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a9007543c73b4bf9b55193fa12b99f1bb" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>move_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>process_events</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1af1969a7b8093f3c4901ac9dd15805b75" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>resize_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>run_event_loop</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>set_title</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>show_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" prot="public" virt="virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>~IWindowPlatform</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

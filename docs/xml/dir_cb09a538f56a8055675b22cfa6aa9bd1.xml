@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="dir_cb09a538f56a8055675b22cfa6aa9bd1" kind="dir">
+    <compoundname>/Users/simons/Documents/Github/MapleUI/src/Domain/Entities</compoundname>
+    <innerfile refid="_rectangle_8h">Rectangle.h</innerfile>
+    <innerfile refid="_window_8cpp">Window.cpp</innerfile>
+    <innerfile refid="_window_8h">Window.h</innerfile>
+    <innerfile refid="_window_id_8h">WindowId.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/"/>
+  </compounddef>
+</doxygen>

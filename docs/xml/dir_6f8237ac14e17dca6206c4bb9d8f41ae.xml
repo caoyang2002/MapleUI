@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="dir_6f8237ac14e17dca6206c4bb9d8f41ae" kind="dir">
+    <compoundname>/Users/simons/Documents/Github/MapleUI/src/Domain/Services</compoundname>
+    <innerfile refid="_window_service_8h">WindowService.h</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/"/>
+  </compounddef>
+</doxygen>

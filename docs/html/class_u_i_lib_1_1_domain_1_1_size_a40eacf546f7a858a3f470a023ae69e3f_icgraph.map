@@ -1,0 +1,7 @@
+<map id="UILib::Domain::Size::height" name="UILib::Domain::Size::height">
+<area shape="rect" id="Node000001" title=" " alt="" coords="465,13,604,54"/>
+<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_services_1_1_window_service.html#a95532ab1cf516aa7bab644b3af651229" title=" " alt="" coords="226,13,417,54"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="449,36,417,36,417,30,449,30"/>
+<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a29bdc8bd9b0b737bc34ac130a0467136" title=" " alt="" coords="5,5,178,61"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="210,36,178,36,178,30,210,30"/>
+</map>

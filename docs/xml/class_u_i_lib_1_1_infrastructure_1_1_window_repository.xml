@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_infrastructure_1_1_window_repository" kind="class" language="C++" prot="public">
+    <compoundname>UILib::Infrastructure::WindowRepository</compoundname>
+    <basecompoundref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" prot="public" virt="non-virtual">UILib::Infrastructure::IWindowRepository</basecompoundref>
+    <includes refid="_i_window_repository_8h" local="no">IWindowRepository.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" prot="private" static="no" mutable="no">
+        <type>std::unordered_map&lt; uint64_t, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kindref="compound">WindowRecord</ref> &gt;</type>
+        <definition>std::unordered_map&lt;uint64_t, WindowRecord&gt; UILib::Infrastructure::WindowRepository::windows_</definition>
+        <argsstring></argsstring>
+        <name>windows_</name>
+        <qualifiedname>UILib::Infrastructure::WindowRepository::windows_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="38" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="38" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" compoundref="_i_window_repository_8h" startline="41" endline="45">add</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" compoundref="_i_window_repository_8h" startline="59" endline="66">all</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" compoundref="_i_window_repository_8h" startline="47" endline="53">find_by_id</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" compoundref="_i_window_repository_8h" startline="55" endline="57">remove</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>void</type>
+        <definition>void UILib::Infrastructure::WindowRepository::add</definition>
+        <argsstring>(std::shared_ptr&lt; Domain::Window &gt; window, std::unique_ptr&lt; PlatformWindowHandle &gt; handle) override</argsstring>
+        <name>add</name>
+        <qualifiedname>UILib::Infrastructure::WindowRepository::add</qualifiedname>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4">add</reimplements>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_window" kindref="compound">Domain::Window</ref> &gt;</type>
+          <declname>window</declname>
+        </param>
+        <param>
+          <type>std::unique_ptr&lt; <ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &gt;</type>
+          <declname>handle</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="41" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="41" bodyend="45"/>
+        <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="38">windows_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>std::optional&lt; <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kindref="compound">WindowRecord</ref> * &gt;</type>
+        <definition>std::optional&lt; WindowRecord * &gt; UILib::Infrastructure::WindowRepository::find_by_id</definition>
+        <argsstring>(const Domain::WindowId &amp;id) override</argsstring>
+        <name>find_by_id</name>
+        <qualifiedname>UILib::Infrastructure::WindowRepository::find_by_id</qualifiedname>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829">find_by_id</reimplements>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref> &amp;</type>
+          <declname>id</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="47" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="47" bodyend="53"/>
+        <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="38">windows_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>void</type>
+        <definition>void UILib::Infrastructure::WindowRepository::remove</definition>
+        <argsstring>(const Domain::WindowId &amp;id) override</argsstring>
+        <name>remove</name>
+        <qualifiedname>UILib::Infrastructure::WindowRepository::remove</qualifiedname>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067">remove</reimplements>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref> &amp;</type>
+          <declname>id</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="55" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="55" bodyend="57"/>
+        <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="38">windows_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+        <type>std::vector&lt; std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_window" kindref="compound">Domain::Window</ref> &gt; &gt;</type>
+        <definition>std::vector&lt; std::shared_ptr&lt; Domain::Window &gt; &gt; UILib::Infrastructure::WindowRepository::all</definition>
+        <argsstring>() override</argsstring>
+        <name>all</name>
+        <qualifiedname>UILib::Infrastructure::WindowRepository::all</qualifiedname>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f">all</reimplements>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="59" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="59" bodyend="66"/>
+        <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="38">windows_</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>UILib::Infrastructure::IWindowRepository</label>
+        <link refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository"/>
+      </node>
+      <node id="1">
+        <label>UILib::Infrastructure::WindowRepository</label>
+        <link refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>UILib::Infrastructure::IWindowRepository</label>
+        <link refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository"/>
+      </node>
+      <node id="1">
+        <label>UILib::Infrastructure::WindowRepository</label>
+        <link refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="36" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="36" bodyend="67"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>add</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>all</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>find_by_id</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>remove</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" prot="private" virt="non-virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>windows_</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>~IWindowRepository</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_infrastructure_1_1_platform_factory" kind="class" language="C++" prot="public">
+    <compoundname>UILib::Infrastructure::PlatformFactory</compoundname>
+    <includes refid="_i_window_platform_8h" local="no">IWindowPlatform.h</includes>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_platform_factory_1a7f5258bb1986a9cdd79f0f2e02e1e48d" prot="public" static="yes" const="no" explicit="no" inline="no" virt="non-virtual">
+        <type>std::unique_ptr&lt; <ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kindref="compound">IWindowPlatform</ref> &gt;</type>
+        <definition>std::unique_ptr&lt; IWindowPlatform &gt; UILib::Infrastructure::PlatformFactory::create</definition>
+        <argsstring>()</argsstring>
+        <name>create</name>
+        <qualifiedname>UILib::Infrastructure::PlatformFactory::create</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="75" column="28" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/PlatformFactory.cpp" bodystart="16" bodyend="26"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="73" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="73" bodyend="76"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_platform_factory_1a7f5258bb1986a9cdd79f0f2e02e1e48d" prot="public" virt="non-virtual"><scope>UILib::Infrastructure::PlatformFactory</scope><name>create</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

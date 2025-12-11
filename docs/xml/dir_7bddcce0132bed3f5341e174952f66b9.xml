@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="dir_7bddcce0132bed3f5341e174952f66b9" kind="dir">
+    <compoundname>/Users/simons/Documents/Github/MapleUI/src/Domain</compoundname>
+    <innerdir refid="dir_cb9ed3ba2fb5331e8c5fee005b86759e">/Users/simons/Documents/Github/MapleUI/src/Domain/Common</innerdir>
+    <innerdir refid="dir_cb09a538f56a8055675b22cfa6aa9bd1">/Users/simons/Documents/Github/MapleUI/src/Domain/Entities</innerdir>
+    <innerdir refid="dir_a7667fb3790c05b6710dd198a02bb4eb">/Users/simons/Documents/Github/MapleUI/src/Domain/Events</innerdir>
+    <innerdir refid="dir_6f8237ac14e17dca6206c4bb9d8f41ae">/Users/simons/Documents/Github/MapleUI/src/Domain/Services</innerdir>
+    <innerdir refid="dir_6baeeee539991da5e46e1978ea088705">/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/"/>
+  </compounddef>
+</doxygen>

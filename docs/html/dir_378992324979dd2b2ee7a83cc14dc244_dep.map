@@ -1,0 +1,14 @@
+<map id="/Users/simons/Documents/Github/MapleUI/src/Application" name="/Users/simons/Documents/Github/MapleUI/src/Application">
+<area shape="rect" id="node1" href="dir_7bddcce0132bed3f5341e174952f66b9.html" title="Domain" alt="" coords="251,137,317,162"/>
+<area shape="rect" id="node2" href="dir_7433a7d98e82d2923e770867e49308bb.html" title="Infrastructure" alt="" coords="342,137,440,162"/>
+<area shape="rect" id="node4" href="dir_34c8b781bfdad6570a48ef56c85f3c31.html" title="DTOs" alt="" coords="160,137,216,162"/>
+<area shape="rect" id="node5" href="dir_e38d45ccf268fafa86fea4a8ecac3a99.html" title="UseCases" alt="" coords="146,63,230,89"/>
+<area shape="poly" id="edge3" href="dir_000012_000002.html" alt="" coords="206,87,258,125,254,130,203,91"/>
+<area shape="rect" id="edge3-headlabel" href="dir_000012_000002.html" title="12" alt="" coords="251,111,265,126"/>
+<area shape="poly" id="edge2" href="dir_000012_000006.html" alt="" coords="223,87,343,128,341,134,221,92"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000012_000006.html" title="8" alt="" coords="338,115,345,130"/>
+<area shape="poly" id="edge1" href="dir_000012_000003.html" alt="" coords="191,89,191,121,185,121,185,89"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000012_000003.html" title="1" alt="" coords="193,111,200,126"/>
+<area shape="rect" id="clust2" href="dir_378992324979dd2b2ee7a83cc14dc244.html" alt="" coords="27,52,240,173"/>
+<area shape="rect" id="clust1" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html" title="src" alt="" coords="16,16,451,184"/>
+</map>

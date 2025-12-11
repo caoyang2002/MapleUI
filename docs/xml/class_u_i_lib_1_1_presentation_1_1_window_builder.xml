@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_presentation_1_1_window_builder" kind="class" language="C++" prot="public">
+    <compoundname>UILib::Presentation::WindowBuilder</compoundname>
+    <includes refid="_window_builder_8h" local="no">WindowBuilder.h</includes>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" prot="private" static="no" mutable="no">
+        <type><ref refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o" kindref="compound">Application::WindowDTO</ref></type>
+        <definition>Application::WindowDTO UILib::Presentation::WindowBuilder::dto_</definition>
+        <argsstring></argsstring>
+        <name>dto_</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::dto_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="13" column="28" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="13" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a6ec21fb5a96951f09e04ff0c114353d8" compoundref="_window_builder_8h" startline="33" endline="37">at_position</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a7866bd47edd46a235c5f6eb6c18ad5bc" compoundref="_window_builder_8h" startline="45" endline="47">build</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a0be1c949ef461c1fcc2a21202c4ce65f" compoundref="_window_builder_8h" startline="39" endline="43">centered</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" compoundref="_window_builder_8h" startline="16" endline="20">WindowBuilder</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1aae387649f7c1bc3d38fdb97025fb7fa2" compoundref="_window_builder_8h" startline="27" endline="31">with_size</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a8b1ffdbda5afad328aa7a6c959e1226b" compoundref="_window_builder_8h" startline="22" endline="25">with_title</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>UILib::Presentation::WindowBuilder::WindowBuilder</definition>
+        <argsstring>()</argsstring>
+        <name>WindowBuilder</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::WindowBuilder</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="16" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="16" bodyend="20"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a6ec21fb5a96951f09e04ff0c114353d8" compoundref="_window_builder_8h" startline="33" endline="37">at_position</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a0be1c949ef461c1fcc2a21202c4ce65f" compoundref="_window_builder_8h" startline="39" endline="43">centered</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1aae387649f7c1bc3d38fdb97025fb7fa2" compoundref="_window_builder_8h" startline="27" endline="31">with_size</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a8b1ffdbda5afad328aa7a6c959e1226b" compoundref="_window_builder_8h" startline="22" endline="25">with_title</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a8b1ffdbda5afad328aa7a6c959e1226b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" kindref="member">WindowBuilder</ref> &amp;</type>
+        <definition>WindowBuilder &amp; UILib::Presentation::WindowBuilder::with_title</definition>
+        <argsstring>(std::string title)</argsstring>
+        <name>with_title</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::with_title</qualifiedname>
+        <param>
+          <type>std::string</type>
+          <declname>title</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="22" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="22" bodyend="25"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" compoundref="_window_builder_8h" startline="16" endline="20">WindowBuilder</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1aae387649f7c1bc3d38fdb97025fb7fa2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" kindref="member">WindowBuilder</ref> &amp;</type>
+        <definition>WindowBuilder &amp; UILib::Presentation::WindowBuilder::with_size</definition>
+        <argsstring>(int width, int height)</argsstring>
+        <name>with_size</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::with_size</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>width</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>height</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="27" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="27" bodyend="31"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" compoundref="_window_builder_8h" startline="16" endline="20">WindowBuilder</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a6ec21fb5a96951f09e04ff0c114353d8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" kindref="member">WindowBuilder</ref> &amp;</type>
+        <definition>WindowBuilder &amp; UILib::Presentation::WindowBuilder::at_position</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>at_position</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::at_position</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="33" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="33" bodyend="37"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" compoundref="_window_builder_8h" startline="16" endline="20">WindowBuilder</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a0be1c949ef461c1fcc2a21202c4ce65f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" kindref="member">WindowBuilder</ref> &amp;</type>
+        <definition>WindowBuilder &amp; UILib::Presentation::WindowBuilder::centered</definition>
+        <argsstring>()</argsstring>
+        <name>centered</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::centered</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="39" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="39" bodyend="43"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" compoundref="_window_builder_8h" startline="16" endline="20">WindowBuilder</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_presentation_1_1_window_builder_1a7866bd47edd46a235c5f6eb6c18ad5bc" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o" kindref="compound">Application::WindowDTO</ref></type>
+        <definition>Application::WindowDTO UILib::Presentation::WindowBuilder::build</definition>
+        <argsstring>() const</argsstring>
+        <name>build</name>
+        <qualifiedname>UILib::Presentation::WindowBuilder::build</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="45" column="28" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="45" bodyend="47"/>
+        <references refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" compoundref="_window_builder_8h" startline="13">dto_</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="2">
+        <label>UILib::Application::WindowDTO</label>
+        <link refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o"/>
+      </node>
+      <node id="1">
+        <label>UILib::Presentation::WindowBuilder</label>
+        <link refid="class_u_i_lib_1_1_presentation_1_1_window_builder"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>dto_</edgelabel>
+        </childnode>
+      </node>
+    </collaborationgraph>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" line="11" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Presentation/WindowBuilder.h" bodystart="11" bodyend="48"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a6ec21fb5a96951f09e04ff0c114353d8" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>at_position</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a7866bd47edd46a235c5f6eb6c18ad5bc" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>build</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a0be1c949ef461c1fcc2a21202c4ce65f" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>centered</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" prot="private" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>dto_</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>WindowBuilder</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1aae387649f7c1bc3d38fdb97025fb7fa2" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>with_size</name></member>
+      <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a8b1ffdbda5afad328aa7a6c959e1226b" prot="public" virt="non-virtual"><scope>UILib::Presentation::WindowBuilder</scope><name>with_title</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

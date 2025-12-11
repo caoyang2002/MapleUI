@@ -1,0 +1,26 @@
+<map id="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" name="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="163,5,350,61"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,109,66,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,64,81,106,79,101,186,59"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="89,109,158,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="216,64,156,103,153,98,214,59"/>
+<area shape="rect" id="Node000004" href="$_window_id_8h.html" title=" " alt="" coords="182,109,332,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="260,61,260,93,254,93,254,61"/>
+<area shape="rect" id="Node000008" href="$_size_8h.html" title=" " alt="" coords="552,109,703,135"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="351,54,561,102,560,108,350,59"/>
+<area shape="rect" id="Node000012" href="$_position_8h.html" title=" " alt="" coords="356,109,528,135"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="316,59,404,100,402,105,314,64"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="143,183,203,208"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="244,137,200,174,197,170,241,133"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="227,183,287,208"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="260,135,260,167,254,167,254,135"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="310,183,382,208"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="274,133,321,171,318,175,270,137"/>
+<area shape="rect" id="Node000009" href="$_concepts_8h.html" title=" " alt="" coords="408,183,565,208"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="605,138,525,178,523,173,602,133"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="588,183,667,208"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="630,135,630,167,625,167,625,135"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="449,256,523,282"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="489,209,489,241,484,241,484,209"/>
+<area shape="poly" id="edge12_Node000012_Node000009" title=" " alt="" coords="452,133,473,168,468,171,447,136"/>
+</map>

@@ -1,0 +1,13 @@
+<map id="UILib::Application::ResizeWindowUseCase::execute" name="UILib::Application::ResizeWindowUseCase::execute">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,92,178,148"/>
+<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_services_1_1_window_service.html#a95532ab1cf516aa7bab644b3af651229" title=" " alt="" coords="236,71,427,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,107,220,102,220,107,178,112"/>
+<area shape="rect" id="Node000006" href="$namespace_u_i_lib_1_1_domain.html#a0a229a84d6136774d40a99e4a50d979f" title=" " alt="" coords="226,136,437,161"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="178,128,210,132,210,137,178,133"/>
+<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_size.html#a40eacf546f7a858a3f470a023ae69e3f" title=" " alt="" coords="496,5,635,46"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,68,480,47,481,52,407,73"/>
+<area shape="rect" id="Node000004" href="$class_u_i_lib_1_1_domain_1_1_window.html#a3d0f9c9b091f98e350c910dc81735896" title=" " alt="" coords="485,71,645,111"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="427,88,469,88,469,94,427,94"/>
+<area shape="rect" id="Node000005" href="$class_u_i_lib_1_1_domain_1_1_size.html#a2ff9e46d7bcc9731d10ad51a75caf747" title=" " alt="" coords="496,136,635,177"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="407,109,481,130,480,135,406,114"/>
+</map>

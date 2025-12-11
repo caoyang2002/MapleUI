@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="namespace_u_i_lib_1_1_presentation" kind="namespace" language="C++">
+    <compoundname>UILib::Presentation</compoundname>
+    <innerclass refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade" prot="public">UILib::Presentation::UIFacade</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_presentation_1_1_window_builder" prot="public">UILib::Presentation::WindowBuilder</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Presentation/UIFacade.cpp" line="7" column="1"/>
+  </compounddef>
+</doxygen>

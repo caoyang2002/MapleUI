@@ -1,0 +1,659 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MapleUI: UILib::Domain::Expected&lt; T, E &gt; 模板类 参考</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">MapleUI<span id="projectnumber">&#160;1.0.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','搜索',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_u_i_lib_1_1_domain_1_1_expected.html','','class_u_i_lib_1_1_domain_1_1_expected-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">载入中...</div>
+<div class="SRStatus" id="Searching">搜索中...</div>
+<div class="SRStatus" id="NoMatches">未找到</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">UILib::Domain::Expected&lt; T, E &gt; 模板类 参考</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="_expected_8h_source.html">Expected.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:ErrorTag" id="r_ErrorTag"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html">ErrorTag</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ad6425c8825bf57d61bb991258791bcae" id="r_ad6425c8825bf57d61bb991258791bcae"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6425c8825bf57d61bb991258791bcae">Expected</a> (const T &amp;<a class="el" href="#a48e33fb2047a05fa7267e4050ba91243">value</a>)</td></tr>
+<tr class="memitem:a743598ee6fdc2f0d74d9a216b781dabe" id="r_a743598ee6fdc2f0d74d9a216b781dabe"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a743598ee6fdc2f0d74d9a216b781dabe">Expected</a> (T &amp;&amp;<a class="el" href="#a48e33fb2047a05fa7267e4050ba91243">value</a>)</td></tr>
+<tr class="memitem:a56f8c6049447070c9b8310d662e88b1c" id="r_a56f8c6049447070c9b8310d662e88b1c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56f8c6049447070c9b8310d662e88b1c">Expected</a> (<a class="el" href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html">ErrorTag</a>, const E &amp;<a class="el" href="#a1501d4fb33b9facd268a3e108c443ab9">error</a>)</td></tr>
+<tr class="memitem:acbf530844e0d6c5d0a928c92084f803d" id="r_acbf530844e0d6c5d0a928c92084f803d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbf530844e0d6c5d0a928c92084f803d">Expected</a> (<a class="el" href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html">ErrorTag</a>, E &amp;&amp;<a class="el" href="#a1501d4fb33b9facd268a3e108c443ab9">error</a>)</td></tr>
+<tr class="memitem:ad87177986d17761f46b08ebe8941e621" id="r_ad87177986d17761f46b08ebe8941e621"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad87177986d17761f46b08ebe8941e621">has_value</a> () const noexcept</td></tr>
+<tr class="memitem:af1a74c5673ac9795681151080d86fbbc" id="r_af1a74c5673ac9795681151080d86fbbc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1a74c5673ac9795681151080d86fbbc">operator bool</a> () const noexcept</td></tr>
+<tr class="memitem:a48e33fb2047a05fa7267e4050ba91243" id="r_a48e33fb2047a05fa7267e4050ba91243"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48e33fb2047a05fa7267e4050ba91243">value</a> () &amp;</td></tr>
+<tr class="memitem:a0449bb2e9153f69e911e13860fdcaccf" id="r_a0449bb2e9153f69e911e13860fdcaccf"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0449bb2e9153f69e911e13860fdcaccf">value</a> () const &amp;</td></tr>
+<tr class="memitem:a7274be2666bacde76261aa1cc43eddac" id="r_a7274be2666bacde76261aa1cc43eddac"><td class="memItemLeft" align="right" valign="top">T &amp;&amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7274be2666bacde76261aa1cc43eddac">value</a> () &amp;&amp;</td></tr>
+<tr class="memitem:a1501d4fb33b9facd268a3e108c443ab9" id="r_a1501d4fb33b9facd268a3e108c443ab9"><td class="memItemLeft" align="right" valign="top">E &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1501d4fb33b9facd268a3e108c443ab9">error</a> () &amp;</td></tr>
+<tr class="memitem:a17d029bd0642ccb75ac26c56f14090bd" id="r_a17d029bd0642ccb75ac26c56f14090bd"><td class="memItemLeft" align="right" valign="top">const E &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17d029bd0642ccb75ac26c56f14090bd">error</a> () const &amp;</td></tr>
+<tr class="memitem:a46b42664f68bec03ff700ed529eec06c" id="r_a46b42664f68bec03ff700ed529eec06c"><td class="memItemLeft" align="right" valign="top">T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46b42664f68bec03ff700ed529eec06c">operator-&gt;</a> ()</td></tr>
+<tr class="memitem:a7c45add89f295019a2ab223c42602fb6" id="r_a7c45add89f295019a2ab223c42602fb6"><td class="memItemLeft" align="right" valign="top">const T *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c45add89f295019a2ab223c42602fb6">operator-&gt;</a> () const</td></tr>
+<tr class="memitem:a9172e8401bb36ee6a8a44ec157558169" id="r_a9172e8401bb36ee6a8a44ec157558169"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9172e8401bb36ee6a8a44ec157558169">operator*</a> () &amp;</td></tr>
+<tr class="memitem:acd2c10caf9a1fce23f606f81ddeb5900" id="r_acd2c10caf9a1fce23f606f81ddeb5900"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd2c10caf9a1fce23f606f81ddeb5900">operator*</a> () const &amp;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Private 属性</h2></td></tr>
+<tr class="memitem:abd53342ae0f0809691158f812b5cc2da" id="r_abd53342ae0f0809691158f812b5cc2da"><td class="memItemLeft" align="right" valign="top">std::variant&lt; T, E &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd53342ae0f0809691158f812b5cc2da">data_</a></td></tr>
+<tr class="memitem:aa66fb3b74543e8f6ebdb292569f7e3fe" id="r_aa66fb3b74543e8f6ebdb292569f7e3fe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa66fb3b74543e8f6ebdb292569f7e3fe">has_value_</a></td></tr>
+</table>
+<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
+<a id="ad6425c8825bf57d61bb991258791bcae" name="ad6425c8825bf57d61bb991258791bcae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6425c8825bf57d61bb991258791bcae">&#9670;&#160;</a></span>Expected() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::Expected </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_ad6425c8825bf57d61bb991258791bcae_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a743598ee6fdc2f0d74d9a216b781dabe" name="a743598ee6fdc2f0d74d9a216b781dabe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a743598ee6fdc2f0d74d9a216b781dabe">&#9670;&#160;</a></span>Expected() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::Expected </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a743598ee6fdc2f0d74d9a216b781dabe_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a56f8c6049447070c9b8310d662e88b1c" name="a56f8c6049447070c9b8310d662e88b1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56f8c6049447070c9b8310d662e88b1c">&#9670;&#160;</a></span>Expected() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::Expected </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html">ErrorTag</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const E &amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a56f8c6049447070c9b8310d662e88b1c_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="acbf530844e0d6c5d0a928c92084f803d" name="acbf530844e0d6c5d0a928c92084f803d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbf530844e0d6c5d0a928c92084f803d">&#9670;&#160;</a></span>Expected() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::Expected </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html">ErrorTag</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">E &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_acbf530844e0d6c5d0a928c92084f803d_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">成员函数说明</h2>
+<a id="a1501d4fb33b9facd268a3e108c443ab9" name="a1501d4fb33b9facd268a3e108c443ab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1501d4fb33b9facd268a3e108c443ab9">&#9670;&#160;</a></span>error() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">E &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::error </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+这是这个函数的调用关系图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a1501d4fb33b9facd268a3e108c443ab9_icgraph.svg" width="396" height="118"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a17d029bd0642ccb75ac26c56f14090bd" name="a17d029bd0642ccb75ac26c56f14090bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17d029bd0642ccb75ac26c56f14090bd">&#9670;&#160;</a></span>error() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const E &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::error </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad87177986d17761f46b08ebe8941e621" name="ad87177986d17761f46b08ebe8941e621"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad87177986d17761f46b08ebe8941e621">&#9670;&#160;</a></span>has_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::has_value </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af1a74c5673ac9795681151080d86fbbc" name="af1a74c5673ac9795681151080d86fbbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1a74c5673ac9795681151080d86fbbc">&#9670;&#160;</a></span>operator bool()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::operator bool </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9172e8401bb36ee6a8a44ec157558169" name="a9172e8401bb36ee6a8a44ec157558169"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9172e8401bb36ee6a8a44ec157558169">&#9670;&#160;</a></span>operator*() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a9172e8401bb36ee6a8a44ec157558169_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="acd2c10caf9a1fce23f606f81ddeb5900" name="acd2c10caf9a1fce23f606f81ddeb5900"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd2c10caf9a1fce23f606f81ddeb5900">&#9670;&#160;</a></span>operator*() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::operator* </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_acd2c10caf9a1fce23f606f81ddeb5900_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a46b42664f68bec03ff700ed529eec06c" name="a46b42664f68bec03ff700ed529eec06c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46b42664f68bec03ff700ed529eec06c">&#9670;&#160;</a></span>operator-&gt;() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T * <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::operator-&gt; </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a46b42664f68bec03ff700ed529eec06c_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7c45add89f295019a2ab223c42602fb6" name="a7c45add89f295019a2ab223c42602fb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c45add89f295019a2ab223c42602fb6">&#9670;&#160;</a></span>operator-&gt;() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T * <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::operator-&gt; </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+函数调用图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a7c45add89f295019a2ab223c42602fb6_cgraph.svg" width="396" height="52"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a48e33fb2047a05fa7267e4050ba91243" name="a48e33fb2047a05fa7267e4050ba91243"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48e33fb2047a05fa7267e4050ba91243">&#9670;&#160;</a></span>value() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::value </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="dynheader">
+这是这个函数的调用关系图:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_u_i_lib_1_1_domain_1_1_expected_a48e33fb2047a05fa7267e4050ba91243_icgraph.svg" width="396" height="379"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7274be2666bacde76261aa1cc43eddac" name="a7274be2666bacde76261aa1cc43eddac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7274be2666bacde76261aa1cc43eddac">&#9670;&#160;</a></span>value() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp;&amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::value </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> &amp;&amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0449bb2e9153f69e911e13860fdcaccf" name="a0449bb2e9153f69e911e13860fdcaccf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0449bb2e9153f69e911e13860fdcaccf">&#9670;&#160;</a></span>value() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::value </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const &amp;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">类成员变量说明</h2>
+<a id="abd53342ae0f0809691158f812b5cc2da" name="abd53342ae0f0809691158f812b5cc2da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd53342ae0f0809691158f812b5cc2da">&#9670;&#160;</a></span>data_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::variant&lt;T, E&gt; <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::data_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa66fb3b74543e8f6ebdb292569f7e3fe" name="aa66fb3b74543e8f6ebdb292569f7e3fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa66fb3b74543e8f6ebdb292569f7e3fe">&#9670;&#160;</a></span>has_value_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename E&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">UILib::Domain::Expected</a>&lt; T, E &gt;::has_value_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>/Users/simons/Documents/Github/MapleUI/src/Domain/Common/<a class="el" href="_expected_8h_source.html">Expected.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_u_i_lib.html">UILib</a></li><li class="navelem"><a href="namespace_u_i_lib_1_1_domain.html">Domain</a></li><li class="navelem"><a href="class_u_i_lib_1_1_domain_1_1_expected.html">Expected</a></li>
+    <li class="footer">制作者 <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

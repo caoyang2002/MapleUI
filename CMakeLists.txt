@@ -10,48 +10,39 @@ project(MapleUI
 )
 
 # ============================================================================
-# C++标准和编译器设置
-# ============================================================================
-set(CMAKE_CXX_STANDARD 20)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
-
-# ============================================================================
 # C++标准配置
 # ============================================================================
-# 首先检查编译器支持
+# 启用编译命令数据库（用于 clangd）
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+# 检查编译器支持
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang")
-    # Clang 编译器
-    if(CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
-        set(CMAKE_CXX_STANDARD 20)
-        set(CMAKE_CXX_STANDARD_REQUIRED ON)
-        set(CMAKE_CXX_EXTENSIONS OFF)
+    message(STATUS "使用 Clang 编译器，版本: ${CMAKE_CXX_COMPILER_VERSION}")
+
+    if(CMAKE_SYSTEM_NAME MATCHES "Darwin")
+        # macOS 上的 Apple Clang
         add_compile_options(-std=c++20 -stdlib=libc++)
         add_link_options(-stdlib=libc++)
-        message(STATUS "使用 Clang，启用 C++20 标准")
+        # 添加特定警告抑制
+        add_compile_options(-Wno-bad-variable-name -Wno-c++17-extensions)
     else()
-        message(FATAL_ERROR "Clang 版本过低，需要 10.0 或更高版本以支持 C++20")
+        # 其他平台的 Clang
+        add_compile_options(-std=c++20)
     endif()
 
 elseif(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
-    # GCC 编译器
-    if(CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
-        set(CMAKE_CXX_STANDARD 20)
-        set(CMAKE_CXX_STANDARD_REQUIRED ON)
-        set(CMAKE_CXX_EXTENSIONS OFF)
-        add_compile_options(-std=c++20)
-        message(STATUS "使用 GCC，启用 C++20 标准")
-    else()
-        message(FATAL_ERROR "GCC 版本过低，需要 10.0 或更高版本以支持 C++20")
-    endif()
+    message(STATUS "使用 GCC 编译器，版本: ${CMAKE_CXX_COMPILER_VERSION}")
+    add_compile_options(-std=c++20)
 
 elseif(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
-    # MSVC 编译器
-    set(CMAKE_CXX_STANDARD 20)
-    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+    message(STATUS "使用 MSVC 编译器")
     add_compile_options(/std:c++20)
-    message(STATUS "使用 MSVC，启用 C++20 标准")
 endif()
+
+# 设置 C++ 标准
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
 # 输出目录
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
@@ -119,6 +110,17 @@ target_include_directories(${PROJECT_NAME}
     PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}
 )
+
+# ============================================================================
+# 为目标显式设置编译选项
+# ============================================================================
+# 添加警告抑制选项
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang|GNU")
+    target_compile_options(${PROJECT_NAME} PRIVATE
+        -Wno-bad-variable-name
+        -Wno-c++17-extensions
+    )
+endif()
 
 # ============================================================================
 # 平台特定配置和链接库
@@ -232,6 +234,65 @@ if(NOT CMAKE_BUILD_TYPE)
     message(STATUS "未指定构建类型，默认使用: Release")
 endif()
 
+
+
+
+# # ============================================================================
+# # Doxygen 文档
+# # ============================================================================
+message(STATUS "查找  Doxygen...")
+find_package(Doxygen)
+
+if(DOXYGEN_FOUND)
+    message(STATUS "找到 Doxygen")
+    find_program(DOT_EXECUTABLE dot)
+
+    if(DOT_EXECUTABLE)
+        get_filename_component(DOT_PATH ${DOT_EXECUTABLE} DIRECTORY)
+        set(DOXYGEN_HAVE_DOT "YES")
+        set(DOXYGEN_CALL_GRAPH "YES")
+        set(DOXYGEN_CALLER_GRAPH "YES")
+        set(DOXYGEN_CLASS_DIAGRAMS "YES")
+        message(STATUS "Graphviz dot 路径: ${DOT_PATH}")
+    else()
+        set(DOT_PATH "")
+        set(DOXYGEN_HAVE_DOT "NO")
+        set(DOXYGEN_CALL_GRAPH "NO")
+        set(DOXYGEN_CALLER_GRAPH "NO")
+        set(DOXYGEN_CLASS_DIAGRAMS "NO")
+        message(STATUS "未找到 Graphviz dot，禁用图表生成")
+    endif()
+
+    set(DOXYGEN_INPUT_DIR "${PROJECT_SOURCE_DIR}/src")
+    set(DOXYGEN_OUTPUT_DIR "${PROJECT_SOURCE_DIR}/docs")
+
+    configure_file(
+                "${PROJECT_SOURCE_DIR}/Doxyfile.in"
+                "${CMAKE_CURRENT_BINARY_DIR}/Doxyfile"
+                @ONLY
+        )
+
+    add_custom_target(docs
+        COMMAND ${DOXYGEN_EXECUTABLE} ${CMAKE_CURRENT_BINARY_DIR}/Doxyfile
+        WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
+        COMMENT "生成 Doxygen 文档"
+        VERBATIM
+)
+
+    message(STATUS "Doxygen 文档目标已添加（运行 'make docs' 生成）")
+    # 将文档生成作为默认构建目标的一部分
+    add_custom_target(docs_always ALL DEPENDS docs)
+
+    message(STATUS "Doxygen 文档目标已添加，将在每次构建时自动生成")
+else()
+    message(STATUS "Doxygen 未找到")
+
+endif()
+
+
+
+
+
 # ============================================================================
 # 显示构建信息
 # ============================================================================
@@ -239,8 +300,9 @@ message(STATUS "========================================")
 message(STATUS "项目: ${PROJECT_NAME}")
 message(STATUS "版本: ${PROJECT_VERSION}")
 message(STATUS "C++标准: C++${CMAKE_CXX_STANDARD}")
-message(STATUS "编译器: ${CMAKE_CXX_COMPILER_ID}")
+message(STATUS "编译器: ${CMAKE_CXX_COMPILER_ID} ${CMAKE_CXX_COMPILER_VERSION}")
 message(STATUS "构建类型: ${CMAKE_BUILD_TYPE}")
+message(STATUS "编译命令数据库: ${CMAKE_BINARY_DIR}/compile_commands.json")
 message(STATUS "========================================")
 
 # ============================================================================

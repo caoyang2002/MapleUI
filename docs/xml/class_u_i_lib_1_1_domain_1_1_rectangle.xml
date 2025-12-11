@@ -1,0 +1,240 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="class_u_i_lib_1_1_domain_1_1_rectangle" kind="class" language="C++" prot="public">
+    <compoundname>UILib::Domain::Rectangle</compoundname>
+    <includes refid="_rectangle_8h" local="no">Rectangle.h</includes>
+    <templateparamlist>
+      <param>
+        <type>Numeric</type>
+        <declname>T</declname>
+        <defname>T</defname>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a74955da2906ca26164947ded64e446e1" prot="private" static="no" mutable="no">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position" kindref="compound">Position</ref>&lt; T &gt;</type>
+        <definition>Position&lt;T&gt; UILib::Domain::Rectangle&lt; T &gt;::position_</definition>
+        <argsstring></argsstring>
+        <name>position_</name>
+        <qualifiedname>UILib::Domain::Rectangle::position_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="15" column="14" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="15" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a025c6ac762372b9453fa7aa95068937e" prot="private" static="no" mutable="no">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_size" kindref="compound">Size</ref>&lt; T &gt;</type>
+        <definition>Size&lt;T&gt; UILib::Domain::Rectangle&lt; T &gt;::size_</definition>
+        <argsstring></argsstring>
+        <name>size_</name>
+        <qualifiedname>UILib::Domain::Rectangle::size_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="16" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="16" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a43b47014ee422d9c269d69894d4213d3" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>UILib::Domain::Rectangle&lt; T &gt;::Rectangle</definition>
+        <argsstring>(Position&lt; T &gt; pos, Size&lt; T &gt; size)</argsstring>
+        <name>Rectangle</name>
+        <qualifiedname>UILib::Domain::Rectangle::Rectangle</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_domain_1_1_position" kindref="compound">Position</ref>&lt; T &gt;</type>
+          <declname>pos</declname>
+        </param>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_domain_1_1_size" kindref="compound">Size</ref>&lt; T &gt;</type>
+          <declname>size</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="19" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="19" bodyend="20"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a5ce503dcf2e1293c8696b7c2378d3032" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>UILib::Domain::Rectangle&lt; T &gt;::Rectangle</definition>
+        <argsstring>(T x, T y, T width, T height)</argsstring>
+        <name>Rectangle</name>
+        <qualifiedname>UILib::Domain::Rectangle::Rectangle</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>y</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>width</declname>
+        </param>
+        <param>
+          <type>T</type>
+          <declname>height</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="22" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="22" bodyend="23"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1ab86b08b39f06aba4a9e6eb234b0dc083" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position" kindref="compound">Position</ref>&lt; T &gt; &amp;</type>
+        <definition>const Position&lt; T &gt; &amp; UILib::Domain::Rectangle&lt; T &gt;::position</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>position</name>
+        <qualifiedname>UILib::Domain::Rectangle::position</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="25" column="31" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="25" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a72a8895aebd7e16b268fe9e3f775cac2" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_size" kindref="compound">Size</ref>&lt; T &gt; &amp;</type>
+        <definition>const Size&lt; T &gt; &amp; UILib::Domain::Rectangle&lt; T &gt;::size</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>size</name>
+        <qualifiedname>UILib::Domain::Rectangle::size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="28" column="27" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="28" bodyend="30"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1ad86add8b196d9be9ddb8c3fc54621f12" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Rectangle&lt; T &gt;::x</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>x</name>
+        <qualifiedname>UILib::Domain::Rectangle::x</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="32" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="32" bodyend="32"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" compoundref="_rectangle_8h" startline="37" endline="40">UILib::Domain::Rectangle&lt; int &gt;::contains</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a3900fbd4d4862473d67d616de4040214" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Rectangle&lt; T &gt;::y</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>y</name>
+        <qualifiedname>UILib::Domain::Rectangle::y</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="33" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="33" bodyend="33"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" compoundref="_rectangle_8h" startline="37" endline="40">UILib::Domain::Rectangle&lt; int &gt;::contains</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1ae111405fb889ef5160d7770c948ee70a" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Rectangle&lt; T &gt;::width</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>width</name>
+        <qualifiedname>UILib::Domain::Rectangle::width</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="34" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="34" bodyend="34"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" compoundref="_rectangle_8h" startline="37" endline="40">UILib::Domain::Rectangle&lt; int &gt;::contains</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a99ff055762656be5bf98489be57f5f11" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Rectangle&lt; T &gt;::height</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>height</name>
+        <qualifiedname>UILib::Domain::Rectangle::height</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="35" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="35" bodyend="35"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" compoundref="_rectangle_8h" startline="37" endline="40">UILib::Domain::Rectangle&lt; int &gt;::contains</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Rectangle&lt; T &gt;::contains</definition>
+        <argsstring>(const Position&lt; T &gt; &amp;point) const noexcept</argsstring>
+        <name>contains</name>
+        <qualifiedname>UILib::Domain::Rectangle::contains</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position" kindref="compound">Position</ref>&lt; T &gt; &amp;</type>
+          <declname>point</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="37" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="37" bodyend="40"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_rectangle_1a3bbd480247c5c5b02ff674ca3ab1a23f" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Rectangle&lt; T &gt;::operator==</definition>
+        <argsstring>(const Rectangle &amp;) const =default</argsstring>
+        <name>operator==</name>
+        <qualifiedname>UILib::Domain::Rectangle::operator==</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a43b47014ee422d9c269d69894d4213d3" kindref="member">Rectangle</ref> &amp;</type>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="42" column="10"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" line="13" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Rectangle.h" bodystart="13" bodyend="43"/>
+    <listofallmembers>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>contains</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a99ff055762656be5bf98489be57f5f11" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>height</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a3bbd480247c5c5b02ff674ca3ab1a23f" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>operator==</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ab86b08b39f06aba4a9e6eb234b0dc083" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>position</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a74955da2906ca26164947ded64e446e1" prot="private" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>position_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a43b47014ee422d9c269d69894d4213d3" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>Rectangle</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a5ce503dcf2e1293c8696b7c2378d3032" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>Rectangle</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a72a8895aebd7e16b268fe9e3f775cac2" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>size</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a025c6ac762372b9453fa7aa95068937e" prot="private" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>size_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ae111405fb889ef5160d7770c948ee70a" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>width</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ad86add8b196d9be9ddb8c3fc54621f12" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>x</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a3900fbd4d4862473d67d616de4040214" prot="public" virt="non-virtual"><scope>UILib::Domain::Rectangle</scope><name>y</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

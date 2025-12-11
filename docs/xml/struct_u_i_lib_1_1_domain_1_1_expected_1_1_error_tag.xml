@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag" kind="struct" language="C++" prot="public">
+    <compoundname>UILib::Domain::Expected::ErrorTag</compoundname>
+    <includes refid="_expected_8h" local="no">Expected.h</includes>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" line="24" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" bodystart="24" bodyend="24"/>
+    <listofallmembers>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

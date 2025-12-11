@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" kind="struct" language="C++" prot="public">
+    <compoundname>UILib::Domain::Events::WindowCreatedEvent</compoundname>
+    <includes refid="_window_event_8h" local="no">WindowEvent.h</includes>
+    <sectiondef kind="public-attrib">
+      <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a788779387fed1ef1aa3f96e339d39f7e" prot="public" static="no" mutable="no">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">WindowId</ref></type>
+        <definition>WindowId UILib::Domain::Events::WindowCreatedEvent::window_id</definition>
+        <argsstring></argsstring>
+        <name>window_id</name>
+        <qualifiedname>UILib::Domain::Events::WindowCreatedEvent::window_id</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="28" column="14" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1ada66f026519249b7be92559b404ff6b9" prot="public" static="no" mutable="no">
+        <type><ref refid="namespace_u_i_lib_1_1_domain_1a26a9f4a582b23f2840343114ef8c6966" kindref="member">WindowSize</ref></type>
+        <definition>WindowSize UILib::Domain::Events::WindowCreatedEvent::size</definition>
+        <argsstring></argsstring>
+        <name>size</name>
+        <qualifiedname>UILib::Domain::Events::WindowCreatedEvent::size</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="29" column="16" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a4f552fc1d23c5d9eb86fef8e8495005a" prot="public" static="no" mutable="no">
+        <type><ref refid="namespace_u_i_lib_1_1_domain_1aeebac7778146aa7bd1b20ea4f743bf48" kindref="member">WindowPosition</ref></type>
+        <definition>WindowPosition UILib::Domain::Events::WindowCreatedEvent::position</definition>
+        <argsstring></argsstring>
+        <name>position</name>
+        <qualifiedname>UILib::Domain::Events::WindowCreatedEvent::position</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="30" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <collaborationgraph>
+      <node id="1">
+        <label>UILib::Domain::Events::WindowCreatedEvent</label>
+        <link refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event"/>
+        <childnode refid="2" relation="usage">
+          <edgelabel>window_id</edgelabel>
+        </childnode>
+        <childnode refid="3" relation="usage">
+          <edgelabel>size</edgelabel>
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>position</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>UILib::Domain::Position&lt; int &gt;</label>
+        <link refid="class_u_i_lib_1_1_domain_1_1_position"/>
+      </node>
+      <node id="3">
+        <label>UILib::Domain::Size&lt; int &gt;</label>
+        <link refid="class_u_i_lib_1_1_domain_1_1_size"/>
+      </node>
+      <node id="2">
+        <label>UILib::Domain::WindowId</label>
+        <link refid="class_u_i_lib_1_1_domain_1_1_window_id"/>
+      </node>
+    </collaborationgraph>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="27" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="27" bodyend="31"/>
+    <listofallmembers>
+      <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a4f552fc1d23c5d9eb86fef8e8495005a" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowCreatedEvent</scope><name>position</name></member>
+      <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1ada66f026519249b7be92559b404ff6b9" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowCreatedEvent</scope><name>size</name></member>
+      <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a788779387fed1ef1aa3f96e339d39f7e" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowCreatedEvent</scope><name>window_id</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

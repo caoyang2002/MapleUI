@@ -1,0 +1,7 @@
+<map id="UILib::Domain::Services::WindowService::can_show" name="UILib::Domain::Services::WindowService::can_show">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,39,193,79"/>
+<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_window.html#a3d0f9c9b091f98e350c910dc81735896" title=" " alt="" coords="241,5,401,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,42,225,37,226,43,194,48"/>
+<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_window.html#a13c40ded25c33844c6eacc7d59c6c2c5" title=" " alt="" coords="241,71,401,111"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,70,226,75,225,80,193,75"/>
+</map>

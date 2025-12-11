@@ -1,0 +1,346 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
+  <compounddef id="_i_window_repository_8h" kind="file" language="C++">
+    <compoundname>IWindowRepository.h</compoundname>
+    <includes refid="_window_8h" local="yes">../../Domain/Entities/Window.h</includes>
+    <includes refid="_window_id_8h" local="yes">../../Domain/Entities/WindowId.h</includes>
+    <includes refid="_i_window_platform_8h" local="yes">../Platform/IWindowPlatform.h</includes>
+    <includes local="no">memory</includes>
+    <includes local="no">optional</includes>
+    <includes local="no">vector</includes>
+    <includes local="no">unordered_map</includes>
+    <includedby refid="_close_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CloseWindowUseCase.h</includedby>
+    <includedby refid="_create_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h</includedby>
+    <includedby refid="_resize_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ResizeWindowUseCase.h</includedby>
+    <includedby refid="_show_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ShowWindowUseCase.h</includedby>
+    <includedby refid="_u_i_facade_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Presentation/UIFacade.h</includedby>
+    <incdepgraph>
+      <node id="13">
+        <label>../Common/Concepts.h</label>
+        <link refid="_concepts_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>../../Domain/Common/Expected.h</label>
+        <link refid="_expected_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
+        <label>Rectangle.h</label>
+        <link refid="_rectangle_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>../../Domain/Entities/Window.h</label>
+        <link refid="_window_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="20" relation="include">
+        </childnode>
+      </node>
+      <node id="5">
+        <label>WindowId.h</label>
+        <link refid="_window_id_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+      </node>
+      <node id="20">
+        <label>../Events/EventDispatcher.h</label>
+        <link refid="_event_dispatcher_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>../Events/WindowEvent.h</label>
+        <link refid="_window_event_8h"/>
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="16">
+        <label>../ValueObjects/Position.h</label>
+        <link refid="_position_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="12">
+        <label>../ValueObjects/Size.h</label>
+        <link refid="_size_8h"/>
+        <childnode refid="13" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>../ValueObjects/WindowTitle.h</label>
+        <link refid="_window_title_8h"/>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+      </node>
+      <node id="24">
+        <label>../Platform/IWindowPlatform.h</label>
+        <link refid="_i_window_platform_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h</label>
+        <link refid="_i_window_repository_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+      </node>
+      <node id="23">
+        <label>algorithm</label>
+      </node>
+      <node id="7">
+        <label>atomic</label>
+      </node>
+      <node id="8">
+        <label>compare</label>
+      </node>
+      <node id="14">
+        <label>concepts</label>
+      </node>
+      <node id="6">
+        <label>cstdint</label>
+      </node>
+      <node id="21">
+        <label>functional</label>
+      </node>
+      <node id="3">
+        <label>memory</label>
+      </node>
+      <node id="4">
+        <label>optional</label>
+      </node>
+      <node id="15">
+        <label>stdexcept</label>
+      </node>
+      <node id="10">
+        <label>string</label>
+      </node>
+      <node id="11">
+        <label>string_view</label>
+      </node>
+      <node id="27">
+        <label>unordered_map</label>
+      </node>
+      <node id="26">
+        <label>utility</label>
+      </node>
+      <node id="19">
+        <label>variant</label>
+      </node>
+      <node id="22">
+        <label>vector</label>
+      </node>
+    </incdepgraph>
+    <invincdepgraph>
+      <node id="2">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CloseWindowUseCase.h</label>
+        <link refid="_close_window_use_case_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="6">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.cpp</label>
+        <link refid="_create_window_use_case_8cpp"/>
+      </node>
+      <node id="5">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h</label>
+        <link refid="_create_window_use_case_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="7">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ResizeWindowUseCase.h</label>
+        <link refid="_resize_window_use_case_8h"/>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="9">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ShowWindowUseCase.cpp</label>
+        <link refid="_show_window_use_case_8cpp"/>
+      </node>
+      <node id="8">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ShowWindowUseCase.h</label>
+        <link refid="_show_window_use_case_8h"/>
+        <childnode refid="9" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="1">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h</label>
+        <link refid="_i_window_repository_8h"/>
+        <childnode refid="2" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+        <childnode refid="8" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Presentation/UIFacade.cpp</label>
+        <link refid="_u_i_facade_8cpp"/>
+      </node>
+      <node id="3">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Presentation/UIFacade.h</label>
+        <link refid="_u_i_facade_8h"/>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+    </invincdepgraph>
+    <innerclass refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" prot="public">UILib::Infrastructure::WindowRecord</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" prot="public">UILib::Infrastructure::IWindowRepository</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" prot="public">UILib::Infrastructure::WindowRepository</innerclass>
+    <innernamespace refid="namespace_u_i_lib">UILib</innernamespace>
+    <innernamespace refid="namespace_u_i_lib_1_1_infrastructure">UILib::Infrastructure</innernamespace>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <programlisting>
+<codeline lineno="1"><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">//<sp/>src/Infrastructure/Repositories/IWindowRepository.h</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="_window_8h" kindref="compound">../../Domain/Entities/Window.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="_window_id_8h" kindref="compound">../../Domain/Entities/WindowId.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&quot;<ref refid="_i_window_platform_8h" kindref="compound">../Platform/IWindowPlatform.h</ref>&quot;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;memory&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;optional&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;vector&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;unordered_map&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_u_i_lib_1_1_infrastructure" kindref="compound">UILib::Infrastructure</ref><sp/>{</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17" refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kindref="compound">WindowRecord</ref><sp/>{</highlight></codeline>
+<codeline lineno="18" refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a073ab0410979fac90bd9188169f6734c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::shared_ptr&lt;Domain::Window&gt;<sp/><ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a073ab0410979fac90bd9188169f6734c" kindref="member">window</ref>;</highlight></codeline>
+<codeline lineno="19" refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a7fe9c8b5d412bf02805eb19656e29e0f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unique_ptr&lt;PlatformWindowHandle&gt;<sp/><ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a7fe9c8b5d412bf02805eb19656e29e0f" kindref="member">platform_handle</ref>;</highlight></codeline>
+<codeline lineno="20"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"></highlight></codeline>
+<codeline lineno="22" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kindref="compound">IWindowRepository</ref><sp/>{</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="24" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" kindref="member">~IWindowRepository</ref>()<sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="25"><highlight class="normal"></highlight></codeline>
+<codeline lineno="26" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" kindref="member">add</ref>(std::shared_ptr&lt;Domain::Window&gt;<sp/>window,</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::unique_ptr&lt;PlatformWindowHandle&gt;<sp/>handle)<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="28"><highlight class="normal"></highlight></codeline>
+<codeline lineno="29" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="32"><highlight class="normal"></highlight></codeline>
+<codeline lineno="33" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>std::vector&lt;std::shared_ptr&lt;Domain::Window&gt;&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" kindref="member">all</ref>()<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"></highlight></codeline>
+<codeline lineno="36" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" kindref="compound">WindowRepository</ref><sp/>:<sp/></highlight><highlight class="keyword">public</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kindref="compound">IWindowRepository</ref><sp/>{</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="38" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::unordered_map&lt;uint64_t,<sp/>WindowRecord&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>;</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"></highlight></codeline>
+<codeline lineno="40"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="41" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" kindref="member">add</ref>(std::shared_ptr&lt;Domain::Window&gt;<sp/>window,</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::unique_ptr&lt;PlatformWindowHandle&gt;<sp/>handle)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.emplace(window-&gt;id().value(),</highlight></codeline>
+<codeline lineno="44"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kindref="compound">WindowRecord</ref>{std::move(window),<sp/>std::move(handle)});</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"></highlight></codeline>
+<codeline lineno="47" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="48"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>it<sp/>=<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.find(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.value());</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(it<sp/>!=<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.end())<sp/>{</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>&amp;it-&gt;second;</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="52"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::nullopt;</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"></highlight></codeline>
+<codeline lineno="55" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.erase(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.value());</highlight></codeline>
+<codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"></highlight></codeline>
+<codeline lineno="59" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Domain::Window&gt;&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" kindref="member">all</ref>()</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::vector&lt;std::shared_ptr&lt;Domain::Window&gt;&gt;<sp/>result;</highlight></codeline>
+<codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.reserve(<ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.size());</highlight></codeline>
+<codeline lineno="62"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">for</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">auto</highlight><highlight class="normal">&amp;<sp/>[_,<sp/>record]<sp/>:<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>)<sp/>{</highlight></codeline>
+<codeline lineno="63"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>result.push_back(record.window);</highlight></codeline>
+<codeline lineno="64"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="65"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>result;</highlight></codeline>
+<codeline lineno="66"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="67"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="68"><highlight class="normal"></highlight></codeline>
+<codeline lineno="69"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>UILib::Infrastructure</highlight><highlight class="normal"></highlight></codeline>
+    </programlisting>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h"/>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,9 @@
+<map id="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/WindowId.h" name="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/WindowId.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="26,5,213,61"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,109,66,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,63,60,100,56,96,91,59"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="89,109,150,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,61,122,93,117,93,117,61"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="173,109,244,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="149,59,187,96,183,100,145,63"/>
+</map>

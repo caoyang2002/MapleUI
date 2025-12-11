@@ -1,0 +1,394 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.15.0" xml:lang="zh">
+  <compound refid="class_u_i_lib_1_1_application_1_1_close_window_use_case" kind="class"><name>UILib::Application::CloseWindowUseCase</name>
+    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a0ae6d09cd44e62fcee934943aefa50a6" kind="variable"><name>platform_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a674246bceaa2b33d34c3563e0c631368" kind="variable"><name>repository_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1ae56ec1f09c793fef1b25039ae470e767" kind="function"><name>CloseWindowUseCase</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a118a66696a3aedce91c788785700c6a7" kind="function"><name>execute</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_application_1_1_create_window_use_case" kind="class"><name>UILib::Application::CreateWindowUseCase</name>
+    <member refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a877b3537382e27483a03794b7e9383e5" kind="variable"><name>platform_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a5016d65b28dbee860f90a985e2e29781" kind="variable"><name>repository_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1abd14ecfe3699d2e9ffcbf99f1850a730" kind="function"><name>CreateWindowUseCase</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" kind="function"><name>execute</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag" kind="struct"><name>UILib::Domain::Expected::ErrorTag</name>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1_1_error_tag" kind="struct"><name>UILib::Domain::Expected&lt; void, E &gt;::ErrorTag</name>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher" kind="class"><name>UILib::Domain::Events::EventDispatcher</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1a583308ea92d42236bdcdff4d5eae526f" kind="variable"><name>handlers_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1a7f5efc7205704c9397ccc185faaf847f" kind="function"><name>subscribe</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1a1d90823f8af99a97dd445d8fbf25849c" kind="function"><name>dispatch</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1ab56b33115fb9ca4e9f7782f6d58d4311" kind="function"><name>clear</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_expected" kind="class"><name>UILib::Domain::Expected</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1abd53342ae0f0809691158f812b5cc2da" kind="variable"><name>data_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1aa66fb3b74543e8f6ebdb292569f7e3fe" kind="variable"><name>has_value_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1ad6425c8825bf57d61bb991258791bcae" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a743598ee6fdc2f0d74d9a216b781dabe" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a56f8c6049447070c9b8310d662e88b1c" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1acbf530844e0d6c5d0a928c92084f803d" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1ad87177986d17761f46b08ebe8941e621" kind="function"><name>has_value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1af1a74c5673ac9795681151080d86fbbc" kind="function"><name>operator bool</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a48e33fb2047a05fa7267e4050ba91243" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a0449bb2e9153f69e911e13860fdcaccf" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a7274be2666bacde76261aa1cc43eddac" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a1501d4fb33b9facd268a3e108c443ab9" kind="function"><name>error</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a17d029bd0642ccb75ac26c56f14090bd" kind="function"><name>error</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a46b42664f68bec03ff700ed529eec06c" kind="function"><name>operator-&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a7c45add89f295019a2ab223c42602fb6" kind="function"><name>operator-&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a9172e8401bb36ee6a8a44ec157558169" kind="function"><name>operator*</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1acd2c10caf9a1fce23f606f81ddeb5900" kind="function"><name>operator*</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4" kind="class"><name>UILib::Domain::Expected&lt; void, E &gt;</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a295528ac74ef00756ec9c72fb04a1f64" kind="variable"><name>data_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a11e51b8bb9ef5dab88a9b7b213f3ffab" kind="variable"><name>has_value_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a0f03fd7f799c17f61cb7e466d0ea848a" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a87d273e155cb4f087e89685341477a48" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a909390df55dd9e7eb6e14639017b043a" kind="function"><name>Expected</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a97bbf87794558202f8d3bbff529aa9ec" kind="function"><name>has_value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a3c24ad71647821eb1f6f560e10aa5a0f" kind="function"><name>operator bool</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1a73e2822c8fe469d99ade288b6abed2ae" kind="function"><name>error</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1ac8d47a3f731f84d638c56da5f0f8f627" kind="function"><name>error</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a48e33fb2047a05fa7267e4050ba91243" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a46b42664f68bec03ff700ed529eec06c" kind="function"><name>operator-&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_expected_1a9172e8401bb36ee6a8a44ec157558169" kind="function"><name>operator*</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base" kind="struct"><name>UILib::Domain::Events::EventDispatcher::HandlerBase</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base_1a94d33f6a04b10bb0b4c8528dd02aceec" kind="function"><name>~HandlerBase</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base_1aad2d6ed9b612ffc24467c26bfa63a7dc" kind="function"><name>dispatch</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kind="class"><name>UILib::Infrastructure::IWindowPlatform</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" kind="function"><name>~IWindowPlatform</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" kind="function"><name>create_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" kind="function"><name>show_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a1fb209001a4e47c162c03d8cde93f550" kind="function"><name>hide_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a3350951a151b8fdd79ad0dfb5ce2c7b9" kind="function"><name>close_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1af1969a7b8093f3c4901ac9dd15805b75" kind="function"><name>resize_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a9007543c73b4bf9b55193fa12b99f1bb" kind="function"><name>move_window</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" kind="function"><name>set_title</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" kind="function"><name>run_event_loop</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" kind="function"><name>process_events</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kind="class"><name>UILib::Infrastructure::IWindowRepository</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" kind="function"><name>~IWindowRepository</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" kind="function"><name>add</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" kind="function"><name>find_by_id</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" kind="function"><name>remove</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" kind="function"><name>all</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kind="struct"><name>UILib::Infrastructure::PlatformErrorInfo</name>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info_1af5b489acf912d5bb8ca5d721880f23bf" kind="variable"><name>error</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info_1a2e698b2bdeacf2afbc4f92a659bacbfd" kind="variable"><name>message</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_infrastructure_1_1_platform_factory" kind="class"><name>UILib::Infrastructure::PlatformFactory</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_platform_factory_1a7f5258bb1986a9cdd79f0f2e02e1e48d" kind="function"><name>create</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kind="class"><name>UILib::Infrastructure::PlatformWindowHandle</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle_1a0d4a2d04523f383bf181bd15f56058cf" kind="function"><name>~PlatformWindowHandle</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_position" kind="class"><name>UILib::Domain::Position</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a15f9b822cc0c8d082dd820a1e4a157f5" kind="variable"><name>x_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a06c58b815f045419566d90de7b7be02b" kind="variable"><name>y_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" kind="function"><name>Position</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" kind="function"><name>x</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" kind="function"><name>y</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a37b78bbcbc5be7a0d91581338faa95b8" kind="function"><name>operator==</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1added619800a134fbe97dda3dae1340c2" kind="function"><name>operator&lt;=&gt;</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_rectangle" kind="class"><name>UILib::Domain::Rectangle</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a74955da2906ca26164947ded64e446e1" kind="variable"><name>position_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a025c6ac762372b9453fa7aa95068937e" kind="variable"><name>size_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a43b47014ee422d9c269d69894d4213d3" kind="function"><name>Rectangle</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a5ce503dcf2e1293c8696b7c2378d3032" kind="function"><name>Rectangle</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ab86b08b39f06aba4a9e6eb234b0dc083" kind="function"><name>position</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a72a8895aebd7e16b268fe9e3f775cac2" kind="function"><name>size</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ad86add8b196d9be9ddb8c3fc54621f12" kind="function"><name>x</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a3900fbd4d4862473d67d616de4040214" kind="function"><name>y</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1ae111405fb889ef5160d7770c948ee70a" kind="function"><name>width</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a99ff055762656be5bf98489be57f5f11" kind="function"><name>height</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1aee942cad0f0d464e8113b5be00226b52" kind="function"><name>contains</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a3bbd480247c5c5b02ff674ca3ab1a23f" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case" kind="class"><name>UILib::Application::ResizeWindowUseCase</name>
+    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a891199a1997991ca4087d302660e56e2" kind="variable"><name>platform_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1acd038500815a2fad26b7dab7097c1344" kind="variable"><name>repository_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a7839a199cd52114659a4fbd867a7d6d9" kind="function"><name>ResizeWindowUseCase</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a29bdc8bd9b0b737bc34ac130a0467136" kind="function"><name>execute</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_application_1_1_show_window_use_case" kind="class"><name>UILib::Application::ShowWindowUseCase</name>
+    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1a39c52929e0369b6a8468d56dcb85b229" kind="variable"><name>platform_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1afcf576005a903c1690c750af208858d0" kind="variable"><name>repository_</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1ac8a191e98a6c1ae820759b89904e5663" kind="function"><name>ShowWindowUseCase</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" kind="function"><name>execute</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_size" kind="class"><name>UILib::Domain::Size</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1a4b811b000a82edd46dca494a601fa0ac" kind="variable"><name>width_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1ab137077f6e2417397ec8ec6e021951f7" kind="variable"><name>height_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1aaf898978ac970c40fd432f5a98c4940e" kind="function"><name>Size</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1a2ff9e46d7bcc9731d10ad51a75caf747" kind="function"><name>width</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1a40eacf546f7a858a3f470a023ae69e3f" kind="function"><name>height</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1ab7c5456a5f3299904cfd3ef7114324c3" kind="function"><name>operator==</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_size_1a6bdf68fcc9f472ff305077b6aee1ca1a" kind="function"><name>operator&lt;=&gt;</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler" kind="struct"><name>UILib::Domain::Events::EventDispatcher::TypedHandler</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" kind="variable"><name>handler</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" kind="function"><name>TypedHandler</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a49bcca56b1b13563689881882d10bd69" kind="function"><name>dispatch</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade" kind="class"><name>UILib::Presentation::UIFacade</name>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae8d8250312102ddd9226cc7c65254392" kind="variable"><name>platform_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a31b0a67fe9fad90eca2d570c5584aacf" kind="variable"><name>repository_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a2997275426929b99f1175b5b39bbb1b3" kind="variable"><name>create_window_use_case_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a1e9a603254b2ba1b3d95e069c2122767" kind="variable"><name>show_window_use_case_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a4ae59bdefde083e0973b46ad1231624e" kind="variable"><name>close_window_use_case_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a54fff69da15f776f20cfb54b9a8216d4" kind="variable"><name>resize_window_use_case_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adc75cdb8b18ee9a8bdd1bef758a73c1a" kind="function"><name>UIFacade</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1af71a9a30d158c89eea95e61463bd077c" kind="function"><name>create_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" kind="function"><name>create_and_show_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a985a71995426a2f6b6267f5a517d7afc" kind="function"><name>show_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae1435d3697f23976704ec0de938f072f" kind="function"><name>close_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" kind="function"><name>resize_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1afb2c290dd60b5df978d06f26788e102a" kind="function"><name>all_windows</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9f06a8c2b831be673359d24da9f0093c" kind="function"><name>run</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1aff891d69293eb6c71542db29a83b3b7b" kind="function"><name>process_events</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae833bcafb952c31fa3d303ff2576de1a" kind="function"><name>builder</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_window" kind="class"><name>UILib::Domain::Window</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4dc0add7bb5db1da51d631b9cb645304" kind="variable"><name>id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" kind="variable"><name>title_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" kind="variable"><name>bounds_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" kind="variable"><name>state_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" kind="variable"><name>visible_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" kind="variable"><name>event_dispatcher_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" kind="function"><name>Window</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7bf473d73eacb66d27666cd5a9952ac4" kind="function"><name>id</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" kind="function"><name>title</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" kind="function"><name>bounds</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" kind="function"><name>size</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" kind="function"><name>position</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a3e37f15e4168a32a1d1423d4dc3c44e7" kind="function"><name>state</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" kind="function"><name>is_visible</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" kind="function"><name>is_closed</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" kind="function"><name>show</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" kind="function"><name>hide</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" kind="function"><name>close</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" kind="function"><name>resize</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" kind="function"><name>move</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a61a6a85211d5d4c301d222c0a9e32c6d" kind="function"><name>minimize</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a3db274bec45828a3cc9053f8b8f42517" kind="function"><name>maximize</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a31c52b9881c5798497e7e2e4a6234406" kind="function"><name>restore</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7e867a38b64dad9873eb9f440ecece89" kind="function"><name>set_title</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1ae7d5af97c492dc34803c4935f23f7f03" kind="function"><name>subscribe_event</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1aab1c3c2a08beba0865b90d9a2b41022e" kind="function"><name>event_dispatcher</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_presentation_1_1_window_builder" kind="class"><name>UILib::Presentation::WindowBuilder</name>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a1d53db9a738202d4cdc42bab9709b225" kind="variable"><name>dto_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a4a3187c536f16be642b8dd91da50e550" kind="function"><name>WindowBuilder</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a8b1ffdbda5afad328aa7a6c959e1226b" kind="function"><name>with_title</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1aae387649f7c1bc3d38fdb97025fb7fa2" kind="function"><name>with_size</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a6ec21fb5a96951f09e04ff0c114353d8" kind="function"><name>at_position</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a0be1c949ef461c1fcc2a21202c4ce65f" kind="function"><name>centered</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a7866bd47edd46a235c5f6eb6c18ad5bc" kind="function"><name>build</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" kind="struct"><name>UILib::Domain::Events::WindowClosedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event_1a90c65c841e502e3121410af771d9bd6d" kind="variable"><name>window_id</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" kind="struct"><name>UILib::Domain::Events::WindowCreatedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a788779387fed1ef1aa3f96e339d39f7e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1ada66f026519249b7be92559b404ff6b9" kind="variable"><name>size</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a4f552fc1d23c5d9eb86fef8e8495005a" kind="variable"><name>position</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o" kind="struct"><name>UILib::Application::WindowDTO</name>
+    <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a5bd87ee87751b63bfa52a107cf63e73c" kind="variable"><name>title</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a42be1868cff734c680b99c1d57d71ed7" kind="variable"><name>width</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a91b9b09af8f9484aa6d0d027c24f73d1" kind="variable"><name>height</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1accc6c807ee536b2d5cef51f85298e83d" kind="variable"><name>x</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a73ca0a422d9e901ce208e837496ee286" kind="variable"><name>y</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event" kind="struct"><name>UILib::Domain::Events::WindowFocusEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ac3f2da4632c108a8321888bade2afc4e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1a0bde9e1ee8231c5f4780f04bea3ea088" kind="variable"><name>gained</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_window_id" kind="class"><name>UILib::Domain::WindowId</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kind="variable"><name>id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad82dc71432f472d2567c2c034c8009a0" kind="variable"><name>next_id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kind="function"><name>WindowId</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a560185cb70fb02c7621f827eaed649c8" kind="function"><name>WindowId</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a0d55b2ed4f0990531421a77dd1867a77" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1aec0ae467fa1fb4c050be75731fd524dd" kind="function"><name>operator==</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a5d4d76e6d3753a08e8eeb79907154faf" kind="function"><name>operator&lt;=&gt;</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event" kind="struct"><name>UILib::Domain::Events::WindowMovedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1a2afa0317230e2b174ef86f4660221d4e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1af0f0ac22bbbea8ad1cb7a069be63b665" kind="variable"><name>old_position</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1a72bde698c5875f7d7919515917a9b0f0" kind="variable"><name>new_position</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kind="struct"><name>UILib::Infrastructure::WindowRecord</name>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a073ab0410979fac90bd9188169f6734c" kind="variable"><name>window</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a7fe9c8b5d412bf02805eb19656e29e0f" kind="variable"><name>platform_handle</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" kind="class"><name>UILib::Infrastructure::WindowRepository</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kind="variable"><name>windows_</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" kind="function"><name>add</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" kind="function"><name>find_by_id</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" kind="function"><name>remove</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" kind="function"><name>all</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" kind="struct"><name>UILib::Domain::Events::WindowResizedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a37f51b5e9e5b74a762866157766d7682" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a49f531c01355cbc269e92f054451cd65" kind="variable"><name>old_size</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a7ae8b5ab177c21cf7c71e3d8c1c37766" kind="variable"><name>new_size</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service" kind="class"><name>UILib::Domain::Services::WindowService</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a58f69ae6ed32c9f6857aa77f58b16533" kind="function"><name>~WindowService</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a95532ab1cf516aa7bab644b3af651229" kind="function"><name>can_resize</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a80ce8e79a5f7de8862bc3d66307e5c2d" kind="function"><name>can_move</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a4520df61cb342971d92d8f5d50635072" kind="function"><name>can_show</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_window_title" kind="class"><name>UILib::Domain::WindowTitle</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kind="variable"><name>title_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kind="function"><name>WindowTitle</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_title_1a3ff1ec89004a64239e992080705adc35" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_title_1ac68f9b1d38facacde4848836080080a2" kind="function"><name>view</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_title_1ad124d4c7a133fe5892df0d39f3709df7" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="concept_u_i_lib_1_1_domain_1_1_numeric" kind="concept"><name>UILib::Domain::Numeric</name>
+  </compound>
+  <compound refid="namespace_u_i_lib" kind="namespace"><name>UILib</name>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_application" kind="namespace"><name>UILib::Application</name>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_domain" kind="namespace"><name>UILib::Domain</name>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82" kind="enum"><name>WindowState</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" kind="enumvalue"><name>Normal</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a074afcc50ae51f248cbae4950845549e" kind="enumvalue"><name>Minimized</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a49d903a5c02560cf79bf6b516cc89457" kind="enumvalue"><name>Maximized</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a7acdf85c69cc3c5305456a293524386e" kind="enumvalue"><name>Hidden</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" kind="enumvalue"><name>Closed</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a3de6a3e6e4ca313bd293f6152c487f7f" kind="typedef"><name>WindowRectangle</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1aeebac7778146aa7bd1b20ea4f743bf48" kind="typedef"><name>WindowPosition</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a26a9f4a582b23f2840343114ef8c6966" kind="typedef"><name>WindowSize</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a49e30d230d90602a5c3a4c465b925ca9" kind="function"><name>unexpected</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a0a229a84d6136774d40a99e4a50d979f" kind="function"><name>unexpected_void</name></member>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_domain_1_1_events" kind="namespace"><name>UILib::Domain::Events</name>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142" kind="enum"><name>EventType</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a0eceeb45861f9585dd7a97a3e36f85c6" kind="enumvalue"><name>Created</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a03f4a47830f97377a35321051685071e" kind="enumvalue"><name>Closed</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a22995988de764d7a8cb4165fbff371cb" kind="enumvalue"><name>Resized</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a95bfdefaaf01553cbf21ccd942855c69" kind="enumvalue"><name>Moved</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a14696db38b4e50b90abffffad50ab44c" kind="enumvalue"><name>FocusGained</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142aed3925e40166423f755045b0c3882868" kind="enumvalue"><name>FocusLost</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a074afcc50ae51f248cbae4950845549e" kind="enumvalue"><name>Minimized</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a49d903a5c02560cf79bf6b516cc89457" kind="enumvalue"><name>Maximized</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a5fdf564f22be6bd901a690f1c5a6d9eb" kind="enumvalue"><name>Restored</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1aa8b9b7a38c2ff30f1df1afe397cfb167" kind="typedef"><name>EventHandler</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a2787c6428e00050faed07e9b4f85e2f1" kind="typedef"><name>WindowEvent</name></member>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_domain_1_1_services" kind="namespace"><name>UILib::Domain::Services</name>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_infrastructure" kind="namespace"><name>UILib::Infrastructure</name>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55" kind="enum"><name>PlatformError</name></member>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55ad748cd9cc870c4c5c39577d588f2169c" kind="enumvalue"><name>InitializationFailed</name></member>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55a66cb3e7dad9091d6718c2df36cf3287b" kind="enumvalue"><name>CreationFailed</name></member>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55a2d0e462e9958ce7bb443e70023241dfe" kind="enumvalue"><name>InvalidHandle</name></member>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55aa244ddc17d9605fe956fca75701b5ac2" kind="enumvalue"><name>OperationFailed</name></member>
+    <member refid="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55a9ed2d871602556951e39f3cebd08d6cb" kind="enumvalue"><name>NotSupported</name></member>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_presentation" kind="namespace"><name>UILib::Presentation</name>
+  </compound>
+  <compound refid="_window_d_t_o_8h" kind="file"><name>WindowDTO.h</name>
+  </compound>
+  <compound refid="_close_window_use_case_8h" kind="file"><name>CloseWindowUseCase.h</name>
+  </compound>
+  <compound refid="_create_window_use_case_8cpp" kind="file"><name>CreateWindowUseCase.cpp</name>
+  </compound>
+  <compound refid="_create_window_use_case_8h" kind="file"><name>CreateWindowUseCase.h</name>
+  </compound>
+  <compound refid="_resize_window_use_case_8h" kind="file"><name>ResizeWindowUseCase.h</name>
+  </compound>
+  <compound refid="_show_window_use_case_8cpp" kind="file"><name>ShowWindowUseCase.cpp</name>
+  </compound>
+  <compound refid="_show_window_use_case_8h" kind="file"><name>ShowWindowUseCase.h</name>
+  </compound>
+  <compound refid="_concepts_8h" kind="file"><name>Concepts.h</name>
+  </compound>
+  <compound refid="_expected_8h" kind="file"><name>Expected.h</name>
+  </compound>
+  <compound refid="_rectangle_8h" kind="file"><name>Rectangle.h</name>
+  </compound>
+  <compound refid="_window_8cpp" kind="file"><name>Window.cpp</name>
+  </compound>
+  <compound refid="_window_8h" kind="file"><name>Window.h</name>
+  </compound>
+  <compound refid="_window_id_8h" kind="file"><name>WindowId.h</name>
+  </compound>
+  <compound refid="_event_dispatcher_8h" kind="file"><name>EventDispatcher.h</name>
+  </compound>
+  <compound refid="_window_event_8h" kind="file"><name>WindowEvent.h</name>
+  </compound>
+  <compound refid="_window_service_8h" kind="file"><name>WindowService.h</name>
+  </compound>
+  <compound refid="_position_8h" kind="file"><name>Position.h</name>
+  </compound>
+  <compound refid="_size_8h" kind="file"><name>Size.h</name>
+  </compound>
+  <compound refid="_window_title_8h" kind="file"><name>WindowTitle.h</name>
+  </compound>
+  <compound refid="_i_window_platform_8h" kind="file"><name>IWindowPlatform.h</name>
+  </compound>
+  <compound refid="_linux_impl_8cpp" kind="file"><name>LinuxImpl.cpp</name>
+  </compound>
+  <compound refid="_linux_impl_8h" kind="file"><name>LinuxImpl.h</name>
+  </compound>
+  <compound refid="_mac_o_s_impl_8cpp" kind="file"><name>MacOSImpl.cpp</name>
+  </compound>
+  <compound refid="_mac_o_s_impl_8h" kind="file"><name>MacOSImpl.h</name>
+  </compound>
+  <compound refid="_platform_factory_8cpp" kind="file"><name>PlatformFactory.cpp</name>
+  </compound>
+  <compound refid="_windows_impl_8cpp" kind="file"><name>WindowsImpl.cpp</name>
+  </compound>
+  <compound refid="_windows_impl_8h" kind="file"><name>WindowsImpl.h</name>
+  </compound>
+  <compound refid="_i_window_repository_8h" kind="file"><name>IWindowRepository.h</name>
+  </compound>
+  <compound refid="_window_repository_8cpp" kind="file"><name>WindowRepository.cpp</name>
+  </compound>
+  <compound refid="_u_i_facade_8cpp" kind="file"><name>UIFacade.cpp</name>
+  </compound>
+  <compound refid="_u_i_facade_8h" kind="file"><name>UIFacade.h</name>
+  </compound>
+  <compound refid="_window_builder_8h" kind="file"><name>WindowBuilder.h</name>
+  </compound>
+  <compound refid="dir_378992324979dd2b2ee7a83cc14dc244" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Application</name>
+  </compound>
+  <compound refid="dir_cb9ed3ba2fb5331e8c5fee005b86759e" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/Common</name>
+  </compound>
+  <compound refid="dir_7bddcce0132bed3f5341e174952f66b9" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain</name>
+  </compound>
+  <compound refid="dir_34c8b781bfdad6570a48ef56c85f3c31" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Application/DTOs</name>
+  </compound>
+  <compound refid="dir_cb09a538f56a8055675b22cfa6aa9bd1" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/Entities</name>
+  </compound>
+  <compound refid="dir_a7667fb3790c05b6710dd198a02bb4eb" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/Events</name>
+  </compound>
+  <compound refid="dir_7433a7d98e82d2923e770867e49308bb" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Infrastructure</name>
+  </compound>
+  <compound refid="dir_cbac7e5fe88ca375d878f4de6f4eea1f" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform</name>
+  </compound>
+  <compound refid="dir_cb25d67f25a1fc71d275d352e9e4dd80" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Presentation</name>
+  </compound>
+  <compound refid="dir_792df7ca33c3f46a6053b1861d1c023a" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories</name>
+  </compound>
+  <compound refid="dir_6f8237ac14e17dca6206c4bb9d8f41ae" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/Services</name>
+  </compound>
+  <compound refid="dir_68267d1309a1af8e8297ef4c3efbcdba" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src</name>
+  </compound>
+  <compound refid="dir_e38d45ccf268fafa86fea4a8ecac3a99" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases</name>
+  </compound>
+  <compound refid="dir_6baeeee539991da5e46e1978ea088705" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects</name>
+  </compound>
+</doxygenindex>
