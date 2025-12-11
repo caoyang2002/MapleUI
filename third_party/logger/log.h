@@ -16,10 +16,8 @@
 #include <type_traits>
 #include <mutex>
 
-
-
 /**
- * @brief 日志登记枚举
+ * @brief 日志等级枚举
  */
 enum class LogLevel {
     TRACE,
