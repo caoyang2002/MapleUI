@@ -228,6 +228,11 @@
   <compound refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kind="struct"><name>UILib::Infrastructure::WindowRecord</name>
     <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a073ab0410979fac90bd9188169f6734c" kind="variable"><name>window</name></member>
     <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a7fe9c8b5d412bf02805eb19656e29e0f" kind="variable"><name>platform_handle</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a7e5ab812c0a7c21666f9dad115c9cd96" kind="function"><name>WindowRecord</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a6c287664bcf20a565ab24bb373a49e99" kind="function"><name>operator=</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1abf6bbf4999b488559c2656a2c59003b6" kind="function"><name>WindowRecord</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a9b169138ae26f6ee83f9bb87854d35d6" kind="function"><name>operator=</name></member>
+    <member refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a2b498b94f0e97575f1c522c1cac817d8" kind="function"><name>WindowRecord</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" kind="class"><name>UILib::Infrastructure::WindowRepository</name>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kind="variable"><name>windows_</name></member>

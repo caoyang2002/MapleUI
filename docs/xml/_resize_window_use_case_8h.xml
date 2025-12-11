@@ -176,6 +176,8 @@
         </childnode>
         <childnode refid="29" relation="include">
         </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
       </node>
       <node id="26">
         <label>algorithm</label>
@@ -194,6 +196,9 @@
       </node>
       <node id="24">
         <label>functional</label>
+      </node>
+      <node id="30">
+        <label>iostream</label>
       </node>
       <node id="15">
         <label>memory</label>

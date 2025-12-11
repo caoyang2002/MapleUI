@@ -20,7 +20,7 @@ var searchData=
   ['windowid_2eh_17',['WindowId.h',['../_window_id_8h.html',1,'']]],
   ['windowmovedevent_18',['WindowMovedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event.html',1,'UILib::Domain::Events']]],
   ['windowposition_19',['WindowPosition',['../namespace_u_i_lib_1_1_domain.html#aeebac7778146aa7bd1b20ea4f743bf48',1,'UILib::Domain']]],
-  ['windowrecord_20',['WindowRecord',['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html',1,'UILib::Infrastructure']]],
+  ['windowrecord_20',['WindowRecord',['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html',1,'UILib::Infrastructure::WindowRecord'],['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html#a7e5ab812c0a7c21666f9dad115c9cd96',1,'UILib::Infrastructure::WindowRecord::WindowRecord(WindowRecord &amp;&amp;other) noexcept'],['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html#abf6bbf4999b488559c2656a2c59003b6',1,'UILib::Infrastructure::WindowRecord::WindowRecord(const WindowRecord &amp;)=delete'],['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html#a2b498b94f0e97575f1c522c1cac817d8',1,'UILib::Infrastructure::WindowRecord::WindowRecord()=default']]],
   ['windowrectangle_21',['WindowRectangle',['../namespace_u_i_lib_1_1_domain.html#a3de6a3e6e4ca313bd293f6152c487f7f',1,'UILib::Domain']]],
   ['windowrepository_22',['WindowRepository',['../class_u_i_lib_1_1_infrastructure_1_1_window_repository.html',1,'UILib::Infrastructure']]],
   ['windowrepository_2ecpp_23',['WindowRepository.cpp',['../_window_repository_8cpp.html',1,'']]],
