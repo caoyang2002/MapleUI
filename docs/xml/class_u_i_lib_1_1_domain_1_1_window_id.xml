@@ -92,6 +92,7 @@
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/WindowId.h" line="20" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/WindowId.h" bodystart="20" bodyend="20"/>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" compoundref="_window_id_8h" startline="13">id_</references>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_id_1aec0ae467fa1fb4c050be75731fd524dd" prot="public" static="no" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>

@@ -90,7 +90,7 @@
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="29" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="29" bodyend="31"/>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="52" endline="52">UILib::Domain::Window::is_visible</references>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="18" endline="41">UILib::Application::ShowWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
       </memberdef>
     </sectiondef>
     <briefdescription>

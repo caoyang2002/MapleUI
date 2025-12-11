@@ -132,8 +132,8 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" line="96" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" bodystart="96" bodyend="98"/>
-        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" compoundref="_u_i_facade_8cpp" startline="33" endline="51">UILib::Presentation::UIFacade::create_and_show_window</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" compoundref="_u_i_facade_8cpp" startline="41" endline="67">UILib::Presentation::UIFacade::create_and_show_window</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1a0a229a84d6136774d40a99e4a50d979f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>
@@ -159,8 +159,8 @@
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" line="102" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" bodystart="102" bodyend="104"/>
         <referencedby refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a118a66696a3aedce91c788785700c6a7" compoundref="_close_window_use_case_8h" startline="27" endline="48">UILib::Application::CloseWindowUseCase::execute</referencedby>
         <referencedby refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a29bdc8bd9b0b737bc34ac130a0467136" compoundref="_resize_window_use_case_8h" startline="31" endline="54">UILib::Application::ResizeWindowUseCase::execute</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="18" endline="41">UILib::Application::ShowWindowUseCase::execute</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" compoundref="_u_i_facade_8cpp" startline="64" endline="73">UILib::Presentation::UIFacade::resize_window</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" compoundref="_u_i_facade_8cpp" startline="88" endline="99">UILib::Presentation::UIFacade::resize_window</referencedby>
       </memberdef>
     </sectiondef>
     <briefdescription>

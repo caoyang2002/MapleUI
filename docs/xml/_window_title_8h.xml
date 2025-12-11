@@ -4,6 +4,7 @@
     <compoundname>WindowTitle.h</compoundname>
     <includes local="no">string</includes>
     <includes local="no">string_view</includes>
+    <includes local="no">stdexcept</includes>
     <includedby refid="_window_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h</includedby>
     <incdepgraph>
       <node id="1">
@@ -13,6 +14,11 @@
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="4">
+        <label>stdexcept</label>
       </node>
       <node id="2">
         <label>string</label>
@@ -143,38 +149,37 @@
     <detaileddescription>
     </detaileddescription>
     <programlisting>
-<codeline lineno="1"><highlight class="normal"></highlight></codeline>
-<codeline lineno="2"><highlight class="normal"></highlight></codeline>
+<codeline lineno="1"><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="2"><highlight class="normal"></highlight><highlight class="comment">//<sp/>src/Domain/ValueObjects/WindowTitle.h</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="3"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="4"><highlight class="normal"></highlight><highlight class="comment">//<sp/>src/Domain/ValueObjects/WindowTitle.h</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="5"><highlight class="normal"></highlight><highlight class="comment">//<sp/>============================================================================</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string_view&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="9"><highlight class="normal"></highlight></codeline>
-<codeline lineno="10"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_u_i_lib_1_1_domain" kindref="compound">UILib::Domain</ref><sp/>{</highlight></codeline>
-<codeline lineno="11"><highlight class="normal"></highlight></codeline>
-<codeline lineno="12" refid="class_u_i_lib_1_1_domain_1_1_window_title" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref><sp/>{</highlight></codeline>
-<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="14" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;</highlight></codeline>
-<codeline lineno="15"><highlight class="normal"></highlight></codeline>
-<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="17" refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref>(std::string_view<sp/>title)<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>(title)<sp/>{</highlight></codeline>
-<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(title.empty())<sp/>{</highlight></codeline>
-<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>throw<sp/>std::invalid_argument(</highlight><highlight class="stringliteral">&quot;Window<sp/>title<sp/>cannot<sp/>be<sp/>empty&quot;</highlight><highlight class="normal">);</highlight></codeline>
-<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(title.length()<sp/>&gt;<sp/>256)<sp/>{</highlight></codeline>
-<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>throw<sp/>std::invalid_argument(</highlight><highlight class="stringliteral">&quot;Window<sp/>title<sp/>too<sp/>long&quot;</highlight><highlight class="normal">);</highlight></codeline>
-<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
-<codeline lineno="25"><highlight class="normal"></highlight></codeline>
-<codeline lineno="26" refid="class_u_i_lib_1_1_domain_1_1_window_title_1a3ff1ec89004a64239e992080705adc35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a3ff1ec89004a64239e992080705adc35" kindref="member">value</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;<sp/>}</highlight></codeline>
-<codeline lineno="27" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ac68f9b1d38facacde4848836080080a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/>std::string_view<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ac68f9b1d38facacde4848836080080a2" kindref="member">view</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;<sp/>}</highlight></codeline>
-<codeline lineno="28"><highlight class="normal"></highlight></codeline>
-<codeline lineno="29" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ad124d4c7a133fe5892df0d39f3709df7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ad124d4c7a133fe5892df0d39f3709df7" kindref="member">operator==</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref>&amp;)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="30"><highlight class="normal">};</highlight></codeline>
-<codeline lineno="31"><highlight class="normal"></highlight></codeline>
-<codeline lineno="32"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>UILib::Domain</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="4"><highlight class="normal"></highlight><highlight class="preprocessor">#pragma<sp/>once</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;string_view&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;stdexcept&gt;</highlight><highlight class="normal"><sp/><sp/></highlight><highlight class="comment">//<sp/>添加这个头文件</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_u_i_lib_1_1_domain" kindref="compound">UILib::Domain</ref><sp/>{</highlight></codeline>
+<codeline lineno="10"><highlight class="normal"></highlight></codeline>
+<codeline lineno="11" refid="class_u_i_lib_1_1_domain_1_1_window_title" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref><sp/>{</highlight></codeline>
+<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="13" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::string<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;</highlight></codeline>
+<codeline lineno="14"><highlight class="normal"></highlight></codeline>
+<codeline lineno="15"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="16" refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref>(std::string_view<sp/>title)<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>(title)<sp/>{</highlight></codeline>
+<codeline lineno="17"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(title.empty())<sp/>{</highlight></codeline>
+<codeline lineno="18"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>throw<sp/>std::invalid_argument(</highlight><highlight class="stringliteral">&quot;Window<sp/>title<sp/>cannot<sp/>be<sp/>empty&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="19"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>if<sp/>(title.length()<sp/>&gt;<sp/>256)<sp/>{</highlight></codeline>
+<codeline lineno="21"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>throw<sp/>std::invalid_argument(</highlight><highlight class="stringliteral">&quot;Window<sp/>title<sp/>too<sp/>long&quot;</highlight><highlight class="normal">);</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="23"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="24"><highlight class="normal"></highlight></codeline>
+<codeline lineno="25" refid="class_u_i_lib_1_1_domain_1_1_window_title_1a3ff1ec89004a64239e992080705adc35" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>std::string&amp;<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a3ff1ec89004a64239e992080705adc35" kindref="member">value</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="26" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ac68f9b1d38facacde4848836080080a2" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/>std::string_view<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ac68f9b1d38facacde4848836080080a2" kindref="member">view</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ab3c7a4661cfa4568761d0f193edde372" kindref="member">title_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="27"><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="class_u_i_lib_1_1_domain_1_1_window_title_1ad124d4c7a133fe5892df0d39f3709df7" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1ad124d4c7a133fe5892df0d39f3709df7" kindref="member">operator==</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_title_1a5054a6a07deebaf50a33d406b71b7a0a" kindref="member">WindowTitle</ref>&amp;)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="29"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"></highlight></codeline>
+<codeline lineno="31"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>UILib::Domain</highlight><highlight class="normal"></highlight></codeline>
     </programlisting>
     <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/WindowTitle.h"/>
   </compounddef>

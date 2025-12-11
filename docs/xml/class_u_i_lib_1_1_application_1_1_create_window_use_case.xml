@@ -17,8 +17,8 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="16" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" bodystart="16" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1abd14ecfe3699d2e9ffcbf99f1850a730" compoundref="_create_window_use_case_8cpp" startline="10" endline="15">CreateWindowUseCase</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1abd14ecfe3699d2e9ffcbf99f1850a730" compoundref="_create_window_use_case_8cpp" startline="9" endline="16">CreateWindowUseCase</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">execute</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a5016d65b28dbee860f90a985e2e29781" prot="private" static="no" mutable="no">
         <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kindref="compound">Infrastructure::IWindowRepository</ref> &gt;</type>
@@ -33,8 +33,8 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="17" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" bodystart="17" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1abd14ecfe3699d2e9ffcbf99f1850a730" compoundref="_create_window_use_case_8cpp" startline="10" endline="15">CreateWindowUseCase</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1abd14ecfe3699d2e9ffcbf99f1850a730" compoundref="_create_window_use_case_8cpp" startline="9" endline="16">CreateWindowUseCase</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">execute</referencedby>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -58,7 +58,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="20" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.cpp" bodystart="10" bodyend="15"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="20" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.cpp" bodystart="9" bodyend="16"/>
         <references refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a877b3537382e27483a03794b7e9383e5" compoundref="_create_window_use_case_8h" startline="16">platform_</references>
         <references refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a5016d65b28dbee860f90a985e2e29781" compoundref="_create_window_use_case_8h" startline="17">repository_</references>
       </memberdef>
@@ -78,7 +78,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="25" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.cpp" bodystart="18" bodyend="45"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.h" line="25" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CreateWindowUseCase.cpp" bodystart="19" bodyend="56"/>
         <references refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a91b9b09af8f9484aa6d0d027c24f73d1" compoundref="_window_d_t_o_8h" startline="13">UILib::Application::WindowDTO::height</references>
         <references refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a877b3537382e27483a03794b7e9383e5" compoundref="_create_window_use_case_8h" startline="16">platform_</references>
         <references refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a5016d65b28dbee860f90a985e2e29781" compoundref="_create_window_use_case_8h" startline="17">repository_</references>

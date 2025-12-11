@@ -17,7 +17,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" line="11" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" bodystart="11" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="variable" id="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a42be1868cff734c680b99c1d57d71ed7" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -32,7 +32,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" line="12" column="9" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" bodystart="12" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="variable" id="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a91b9b09af8f9484aa6d0d027c24f73d1" prot="public" static="no" mutable="no">
         <type>int</type>
@@ -47,7 +47,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" line="13" column="9" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" bodystart="13" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="variable" id="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1accc6c807ee536b2d5cef51f85298e83d" prot="public" static="no" mutable="no">
         <type>std::optional&lt; int &gt;</type>
@@ -62,7 +62,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" line="14" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" bodystart="14" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="variable" id="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a73ca0a422d9e901ce208e837496ee286" prot="public" static="no" mutable="no">
         <type>std::optional&lt; int &gt;</type>
@@ -77,7 +77,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" line="15" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Application/DTOs/WindowDTO.h" bodystart="15" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="18" endline="45">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
     </sectiondef>
     <briefdescription>
