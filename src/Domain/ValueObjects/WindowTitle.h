@@ -1,11 +1,10 @@
-
-
 // ============================================================================
 // src/Domain/ValueObjects/WindowTitle.h
 // ============================================================================
 #pragma once
 #include <string>
 #include <string_view>
+#include <stdexcept>  // 添加这个头文件
 
 namespace UILib::Domain {
 

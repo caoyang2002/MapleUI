@@ -19,7 +19,7 @@ int main() {
         std::cout << "创建窗口1..." << std::endl;
         auto window1_result = ui.create_and_show_window(
             Presentation::UIFacade::builder()
-                .with_title("DDD架构演示窗口")
+                .with_title("演示窗口")
                 .with_size(800, 600)
                 .at_position(100, 100)
                 .build()

@@ -31,25 +31,25 @@ public:
     WindowsPlatform();
     ~WindowsPlatform() override = default;
 
-    std::expected<std::unique_ptr<PlatformWindowHandle>, PlatformErrorInfo>
+    Domain::Expected<std::unique_ptr<PlatformWindowHandle>, PlatformErrorInfo>
     create_window(const Domain::Window& window) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     show_window(PlatformWindowHandle& handle) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     hide_window(PlatformWindowHandle& handle) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     close_window(PlatformWindowHandle& handle) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     resize_window(PlatformWindowHandle& handle, Domain::WindowSize size) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     move_window(PlatformWindowHandle& handle, Domain::WindowPosition position) override;
 
-    std::expected<void, PlatformErrorInfo>
+    Domain::Expected<void, PlatformErrorInfo>
     set_title(PlatformWindowHandle& handle, const Domain::WindowTitle& title) override;
 
     void run_event_loop() override;

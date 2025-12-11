@@ -1,5 +1,4 @@
 
-
 // ============================================================================
 // src/Infrastructure/Platform/WindowsImpl.cpp
 // ============================================================================
@@ -55,26 +54,22 @@ LRESULT CALLBACK WindowsPlatform::window_proc(HWND hwnd, UINT msg, WPARAM wparam
         }
 
         case WM_SIZE:
-            // 可以在这里触发resize事件
             return 0;
 
         case WM_MOVE:
-            // 可以在这里触发move事件
             return 0;
     }
 
     return DefWindowProcW(hwnd, msg, wparam, lparam);
 }
 
-std::expected<std::unique_ptr<PlatformWindowHandle>, PlatformErrorInfo>
+Domain::Expected<std::unique_ptr<PlatformWindowHandle>, PlatformErrorInfo>
 WindowsPlatform::create_window(const Domain::Window& window) {
-    // 转换标题为宽字符
     const auto& title = window.title().value();
     int title_len = MultiByteToWideChar(CP_UTF8, 0, title.c_str(), -1, nullptr, 0);
     auto w_title = std::make_unique<wchar_t[]>(title_len);
     MultiByteToWideChar(CP_UTF8, 0, title.c_str(), -1, w_title.get(), title_len);
 
-    // 创建窗口
     HWND hwnd = CreateWindowExW(
         0,
         L"UILibWindowClass",
@@ -91,20 +86,23 @@ WindowsPlatform::create_window(const Domain::Window& window) {
     );
 
     if (!hwnd) {
-        return std::unexpected(PlatformErrorInfo{
-            .error = PlatformError::CreationFailed,
-            .message = "Failed to create Windows window"
-        });
+        return Domain::unexpected<std::unique_ptr<PlatformWindowHandle>, PlatformErrorInfo>(
+            PlatformErrorInfo{
+                .error = PlatformError::CreationFailed,
+                .message = "Failed to create Windows window"
+            }
+        );
     }
 
-    return std::make_unique<WindowsWindowHandle>(hwnd);
+    std::unique_ptr<PlatformWindowHandle> handle = std::make_unique<WindowsWindowHandle>(hwnd);
+    return handle;
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::show_window(PlatformWindowHandle& handle) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
@@ -115,11 +113,11 @@ WindowsPlatform::show_window(PlatformWindowHandle& handle) {
     return {};
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::hide_window(PlatformWindowHandle& handle) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
@@ -129,11 +127,11 @@ WindowsPlatform::hide_window(PlatformWindowHandle& handle) {
     return {};
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::close_window(PlatformWindowHandle& handle) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
@@ -143,11 +141,11 @@ WindowsPlatform::close_window(PlatformWindowHandle& handle) {
     return {};
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::resize_window(PlatformWindowHandle& handle, Domain::WindowSize size) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
@@ -159,11 +157,11 @@ WindowsPlatform::resize_window(PlatformWindowHandle& handle, Domain::WindowSize 
     return {};
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::move_window(PlatformWindowHandle& handle, Domain::WindowPosition position) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
@@ -175,11 +173,11 @@ WindowsPlatform::move_window(PlatformWindowHandle& handle, Domain::WindowPositio
     return {};
 }
 
-std::expected<void, PlatformErrorInfo>
+Domain::Expected<void, PlatformErrorInfo>
 WindowsPlatform::set_title(PlatformWindowHandle& handle, const Domain::WindowTitle& title) {
     auto* win_handle = dynamic_cast<WindowsWindowHandle*>(&handle);
     if (!win_handle || !win_handle->hwnd) {
-        return std::unexpected(PlatformErrorInfo{
+        return Domain::unexpected_void<PlatformErrorInfo>(PlatformErrorInfo{
             .error = PlatformError::InvalidHandle,
             .message = "Invalid window handle"
         });
