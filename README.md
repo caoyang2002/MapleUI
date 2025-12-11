@@ -17,7 +17,7 @@
 ## 📁 项目结构
 
 ```
-UILibDDD/
+MapleUI/
 ├── CMakeLists.txt                          # CMake构建配置
 ├── build.sh                                # Linux/macOS构建脚本
 ├── build.bat                               # Windows构建脚本
@@ -124,13 +124,13 @@ sudo apt-get install build-essential cmake libx11-dev
 ```bash
 chmod +x build.sh
 ./build.sh
-./build/bin/UILibDDD
+./build/bin/MapleUI
 ```
 
 **Windows:**
 ```cmd
 build.bat
-build\bin\Release\UILibDDD.exe
+build\bin\Release\MapleUI.exe
 ```
 
 **手动构建:**
@@ -138,7 +138,7 @@ build\bin\Release\UILibDDD.exe
 mkdir build && cd build
 cmake ..
 cmake --build .
-./bin/UILibDDD
+./bin/MapleUI
 ```
 
 ## 💡 使用示例
@@ -319,7 +319,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ..
 cmake --build . --config Release -j$(nproc 2>/dev/null || sysctl -n hw.ncpu)
 
 echo "=== 构建完成 ==="
-echo "运行程序: ./bin/UILibDDD"
+echo "运行程序: ./bin/MapleUI"
 ```
 
 `build.bat` (Windows):
@@ -334,6 +334,6 @@ cmake -G "Visual Studio 16 2019" -A x64 ..
 cmake --build . --config Release
 
 echo === 构建完成 ===
-echo 运行程序: build\bin\Release\UILibDDD.exe
+echo 运行程序: build\bin\Release\MapleUI.exe
 cd ..
 ```

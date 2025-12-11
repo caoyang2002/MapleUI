@@ -16,6 +16,43 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+# ============================================================================
+# C++标准配置
+# ============================================================================
+# 首先检查编译器支持
+if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang")
+    # Clang 编译器
+    if(CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
+        set(CMAKE_CXX_STANDARD 20)
+        set(CMAKE_CXX_STANDARD_REQUIRED ON)
+        set(CMAKE_CXX_EXTENSIONS OFF)
+        add_compile_options(-std=c++20 -stdlib=libc++)
+        add_link_options(-stdlib=libc++)
+        message(STATUS "使用 Clang，启用 C++20 标准")
+    else()
+        message(FATAL_ERROR "Clang 版本过低，需要 10.0 或更高版本以支持 C++20")
+    endif()
+
+elseif(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    # GCC 编译器
+    if(CMAKE_CXX_COMPILER_VERSION VERSION_GREATER_EQUAL 10.0)
+        set(CMAKE_CXX_STANDARD 20)
+        set(CMAKE_CXX_STANDARD_REQUIRED ON)
+        set(CMAKE_CXX_EXTENSIONS OFF)
+        add_compile_options(-std=c++20)
+        message(STATUS "使用 GCC，启用 C++20 标准")
+    else()
+        message(FATAL_ERROR "GCC 版本过低，需要 10.0 或更高版本以支持 C++20")
+    endif()
+
+elseif(CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
+    # MSVC 编译器
+    set(CMAKE_CXX_STANDARD 20)
+    set(CMAKE_CXX_STANDARD_REQUIRED ON)
+    add_compile_options(/std:c++20)
+    message(STATUS "使用 MSVC，启用 C++20 标准")
+endif()
+
 # 输出目录
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)

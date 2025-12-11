@@ -1,0 +1,16 @@
+# .clangd
+CompileFlags:
+  Add: [-std=c++20, -stdlib=libc++, -Wno-bad-variable-name, -Wno-c++17-extensions]
+  Remove: []
+
+Diagnostics:
+  Suppress:
+    - bad-variable-name
+    - c++17-extensions
+
+ClangTidy:
+  Checks: >
+    -*
+    ,clang-diagnostic-*
+    ,clang-analyzer-*
+    ,-readability-identifier-naming
