@@ -16,28 +16,28 @@
     <includedby refid="_show_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ShowWindowUseCase.h</includedby>
     <includedby refid="_u_i_facade_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Presentation/UIFacade.h</includedby>
     <incdepgraph>
-      <node id="14">
+      <node id="15">
         <label>../Common/Concepts.h</label>
         <link refid="_concepts_8h"/>
-        <childnode refid="15" relation="include">
-        </childnode>
-      </node>
-      <node id="25">
-        <label>../../Domain/Common/Expected.h</label>
-        <link refid="_expected_8h"/>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="17">
-        <label>Rectangle.h</label>
-        <link refid="_rectangle_8h"/>
         <childnode refid="16" relation="include">
         </childnode>
+      </node>
+      <node id="26">
+        <label>../../Domain/Common/Expected.h</label>
+        <link refid="_expected_8h"/>
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
         <childnode refid="13" relation="include">
+        </childnode>
+      </node>
+      <node id="18">
+        <label>Rectangle.h</label>
+        <link refid="_rectangle_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -49,17 +49,17 @@
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="9" relation="include">
+        <childnode refid="10" relation="include">
         </childnode>
-        <childnode refid="13" relation="include">
-        </childnode>
-        <childnode refid="16" relation="include">
+        <childnode refid="14" relation="include">
         </childnode>
         <childnode refid="17" relation="include">
         </childnode>
         <childnode refid="18" relation="include">
         </childnode>
-        <childnode refid="20" relation="include">
+        <childnode refid="19" relation="include">
+        </childnode>
+        <childnode refid="21" relation="include">
         </childnode>
       </node>
       <node id="5">
@@ -71,71 +71,77 @@
         </childnode>
         <childnode refid="8" relation="include">
         </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
       </node>
-      <node id="20">
+      <node id="21">
         <label>../Events/EventDispatcher.h</label>
         <link refid="_event_dispatcher_8h"/>
-        <childnode refid="18" relation="include">
-        </childnode>
-        <childnode refid="21" relation="include">
+        <childnode refid="19" relation="include">
         </childnode>
         <childnode refid="22" relation="include">
         </childnode>
-        <childnode refid="3" relation="include">
-        </childnode>
         <childnode refid="23" relation="include">
         </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
       </node>
-      <node id="18">
+      <node id="19">
         <label>../Events/WindowEvent.h</label>
         <link refid="_window_event_8h"/>
-        <childnode refid="19" relation="include">
+        <childnode refid="20" relation="include">
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="13" relation="include">
+        <childnode refid="14" relation="include">
         </childnode>
-        <childnode refid="16" relation="include">
+        <childnode refid="17" relation="include">
         </childnode>
       </node>
-      <node id="16">
+      <node id="17">
         <label>../ValueObjects/Position.h</label>
         <link refid="_position_8h"/>
-        <childnode refid="14" relation="include">
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="9" relation="include">
         </childnode>
       </node>
-      <node id="13">
+      <node id="14">
         <label>../ValueObjects/Size.h</label>
         <link refid="_size_8h"/>
-        <childnode refid="14" relation="include">
+        <childnode refid="15" relation="include">
         </childnode>
-        <childnode refid="12" relation="include">
+        <childnode refid="13" relation="include">
         </childnode>
       </node>
-      <node id="9">
+      <node id="10">
         <label>../ValueObjects/WindowTitle.h</label>
         <link refid="_window_title_8h"/>
-        <childnode refid="10" relation="include">
-        </childnode>
         <childnode refid="11" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
+        <childnode refid="13" relation="include">
+        </childnode>
       </node>
-      <node id="24">
+      <node id="25">
         <label>../Platform/IWindowPlatform.h</label>
         <link refid="_i_window_platform_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="10" relation="include">
+        <childnode refid="11" relation="include">
         </childnode>
       </node>
       <node id="1">
@@ -145,20 +151,20 @@
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="24" relation="include">
+        <childnode refid="25" relation="include">
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
-        <childnode refid="22" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="23" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
         </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
       </node>
-      <node id="23">
+      <node id="24">
         <label>algorithm</label>
       </node>
       <node id="7">
@@ -167,16 +173,16 @@
       <node id="8">
         <label>compare</label>
       </node>
-      <node id="15">
+      <node id="16">
         <label>concepts</label>
       </node>
       <node id="6">
         <label>cstdint</label>
       </node>
-      <node id="21">
+      <node id="22">
         <label>functional</label>
       </node>
-      <node id="28">
+      <node id="29">
         <label>iostream</label>
       </node>
       <node id="3">
@@ -185,25 +191,28 @@
       <node id="4">
         <label>optional</label>
       </node>
-      <node id="12">
+      <node id="13">
         <label>stdexcept</label>
       </node>
-      <node id="10">
+      <node id="11">
         <label>string</label>
       </node>
-      <node id="11">
+      <node id="12">
         <label>string_view</label>
       </node>
-      <node id="27">
+      <node id="9">
+        <label>type_traits</label>
+      </node>
+      <node id="28">
         <label>unordered_map</label>
       </node>
-      <node id="26">
+      <node id="27">
         <label>utility</label>
       </node>
-      <node id="19">
+      <node id="20">
         <label>variant</label>
       </node>
-      <node id="22">
+      <node id="23">
         <label>vector</label>
       </node>
     </incdepgraph>
@@ -331,9 +340,9 @@
 <codeline lineno="50" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" kindref="member">add</ref>(std::shared_ptr&lt;Domain::Window&gt;<sp/>window,</highlight></codeline>
 <codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::unique_ptr&lt;PlatformWindowHandle&gt;<sp/>handle)<sp/>=<sp/>0;</highlight></codeline>
 <codeline lineno="52"><highlight class="normal"></highlight></codeline>
-<codeline lineno="53" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="53" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a3328692f669b5706721065fb02bb84ee" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a3328692f669b5706721065fb02bb84ee" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
 <codeline lineno="54"><highlight class="normal"></highlight></codeline>
-<codeline lineno="55" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
+<codeline lineno="55" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1ac04da06714f4f155b16290dc8fe9eb1f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1ac04da06714f4f155b16290dc8fe9eb1f" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>=<sp/>0;</highlight></codeline>
 <codeline lineno="56"><highlight class="normal"></highlight></codeline>
 <codeline lineno="57" refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">virtual</highlight><highlight class="normal"><sp/>std::vector&lt;std::shared_ptr&lt;Domain::Window&gt;&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" kindref="member">all</ref>()<sp/>=<sp/>0;</highlight></codeline>
 <codeline lineno="58"><highlight class="normal">};</highlight></codeline>
@@ -363,7 +372,7 @@
 <codeline lineno="82"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.size()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="84"><highlight class="normal"></highlight></codeline>
-<codeline lineno="85" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="85" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>std::optional&lt;WindowRecord*&gt;<sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" kindref="member">find_by_id</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
 <codeline lineno="86"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[WindowRepository]<sp/>find_by_id()<sp/>called<sp/>for<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="87"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.value()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="88"><highlight class="normal"></highlight></codeline>
@@ -377,7 +386,7 @@
 <codeline lineno="96"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/>std::nullopt;</highlight></codeline>
 <codeline lineno="97"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
 <codeline lineno="98"><highlight class="normal"></highlight></codeline>
-<codeline lineno="99" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
+<codeline lineno="99" refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" kindref="member">remove</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
 <codeline lineno="100"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[WindowRepository]<sp/>remove()<sp/>called<sp/>for<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="101"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>&lt;&lt;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.value()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="102"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kindref="member">windows_</ref>.erase(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.value());</highlight></codeline>

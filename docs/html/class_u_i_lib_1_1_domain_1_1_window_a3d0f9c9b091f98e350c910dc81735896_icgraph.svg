@@ -89,7 +89,7 @@
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a29bdc8bd9b0b737bc34ac130a0467136" target="_top" xlink:title=" ">
+<g id="a_Node000004"><a xlink:href="class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a8c8317454daf49675760c4facd0e865c" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="129.25,-101.75 0,-101.75 0,-60 129.25,-60 129.25,-101.75"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-88.25" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Application</text>
 <text xml:space="preserve" text-anchor="start" x="8" y="-77" font-family="Helvetica,sans-Serif" font-size="10.00">::ResizeWindowUseCase</text>
@@ -109,7 +109,7 @@
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="class_u_i_lib_1_1_application_1_1_show_window_use_case.html#aedce3a3492256b16b2389899fab46bf2" target="_top" xlink:title=" ">
+<g id="a_Node000006"><a xlink:href="class_u_i_lib_1_1_application_1_1_show_window_use_case.html#a915f6d3427b497ee90aefe18b3cf2b0b" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="126.25,-41.75 3,-41.75 3,0 126.25,0 126.25,-41.75"/>
 <text xml:space="preserve" text-anchor="start" x="11" y="-28.25" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Application</text>
 <text xml:space="preserve" text-anchor="start" x="11" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">::ShowWindowUseCase</text>

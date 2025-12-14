@@ -5,10 +5,12 @@
     <includes local="no">cstdint</includes>
     <includes local="no">atomic</includes>
     <includes local="no">compare</includes>
+    <includes local="no">type_traits</includes>
     <includedby refid="_close_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CloseWindowUseCase.h</includedby>
     <includedby refid="_resize_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ResizeWindowUseCase.h</includedby>
     <includedby refid="_show_window_use_case_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/ShowWindowUseCase.h</includedby>
     <includedby refid="_window_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h</includedby>
+    <includedby refid="_keyboard_event_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h</includedby>
     <includedby refid="_window_event_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h</includedby>
     <includedby refid="_i_window_platform_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h</includedby>
     <includedby refid="_i_window_repository_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h</includedby>
@@ -23,6 +25,8 @@
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
+        <childnode refid="5" relation="include">
+        </childnode>
       </node>
       <node id="3">
         <label>atomic</label>
@@ -33,8 +37,15 @@
       <node id="2">
         <label>cstdint</label>
       </node>
+      <node id="5">
+        <label>type_traits</label>
+      </node>
     </incdepgraph>
     <invincdepgraph>
+      <node id="16">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Application/Services/KeyActionHandler.h</label>
+        <link refid="_key_action_handler_8h"/>
+      </node>
       <node id="2">
         <label>/Users/simons/Documents/Github/MapleUI/src/Application/UseCases/CloseWindowUseCase.h</label>
         <link refid="_close_window_use_case_8h"/>
@@ -100,6 +111,8 @@
         </childnode>
         <childnode refid="15" relation="include">
         </childnode>
+        <childnode refid="17" relation="include">
+        </childnode>
         <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="14" relation="include">
@@ -107,18 +120,24 @@
         <childnode refid="3" relation="include">
         </childnode>
       </node>
-      <node id="16">
+      <node id="18">
         <label>/Users/simons/Documents/Github/MapleUI/src/Domain/Events/EventDispatcher.h</label>
         <link refid="_event_dispatcher_8h"/>
         <childnode refid="8" relation="include">
         </childnode>
       </node>
       <node id="15">
+        <label>/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h</label>
+        <link refid="_keyboard_event_8h"/>
+        <childnode refid="16" relation="include">
+        </childnode>
+      </node>
+      <node id="17">
         <label>/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h</label>
         <link refid="_window_event_8h"/>
         <childnode refid="8" relation="include">
         </childnode>
-        <childnode refid="16" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
       </node>
       <node id="11">
@@ -176,9 +195,10 @@
         </childnode>
       </node>
     </invincdepgraph>
-    <innerclass refid="class_u_i_lib_1_1_domain_1_1_window_id" prot="public">UILib::Domain::WindowId</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" prot="public">UILib::Domain::Entities::WindowId</innerclass>
     <innernamespace refid="namespace_u_i_lib">UILib</innernamespace>
     <innernamespace refid="namespace_u_i_lib_1_1_domain">UILib::Domain</innernamespace>
+    <innernamespace refid="namespace_u_i_lib_1_1_domain_1_1_entities">UILib::Domain::Entities</innernamespace>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
@@ -191,25 +211,53 @@
 <codeline lineno="5"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;cstdint&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="6"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;atomic&gt;</highlight><highlight class="normal"></highlight></codeline>
 <codeline lineno="7"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;compare&gt;</highlight><highlight class="normal"></highlight></codeline>
-<codeline lineno="8"><highlight class="normal"></highlight></codeline>
-<codeline lineno="9"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_u_i_lib_1_1_domain" kindref="compound">UILib::Domain</ref><sp/>{</highlight></codeline>
-<codeline lineno="10"><highlight class="normal"></highlight></codeline>
-<codeline lineno="11" refid="class_u_i_lib_1_1_domain_1_1_window_id" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kindref="member">WindowId</ref><sp/>{</highlight></codeline>
-<codeline lineno="12"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="13" refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint64_t<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kindref="member">id_</ref>;</highlight></codeline>
-<codeline lineno="14" refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad82dc71432f472d2567c2c034c8009a0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>std::atomic&lt;uint64_t&gt;<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad82dc71432f472d2567c2c034c8009a0" kindref="member">next_id_</ref>{1};</highlight></codeline>
-<codeline lineno="15"><highlight class="normal"></highlight></codeline>
-<codeline lineno="16"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
-<codeline lineno="17" refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kindref="member">WindowId</ref>()<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kindref="member">id_</ref>(<ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad82dc71432f472d2567c2c034c8009a0" kindref="member">next_id_</ref>.fetch_add(1,<sp/>std::memory_order_relaxed))<sp/>{}</highlight></codeline>
-<codeline lineno="18" refid="class_u_i_lib_1_1_domain_1_1_window_id_1a560185cb70fb02c7621f827eaed649c8" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1a560185cb70fb02c7621f827eaed649c8" kindref="member">WindowId</ref>(uint64_t<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kindref="member">id_</ref>(id)<sp/>{}</highlight></codeline>
-<codeline lineno="19"><highlight class="normal"></highlight></codeline>
-<codeline lineno="20" refid="class_u_i_lib_1_1_domain_1_1_window_id_1a0d55b2ed4f0990531421a77dd1867a77" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/>uint64_t<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1a0d55b2ed4f0990531421a77dd1867a77" kindref="member">value</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kindref="member">id_</ref>;<sp/>}</highlight></codeline>
-<codeline lineno="21"><highlight class="normal"></highlight></codeline>
-<codeline lineno="22" refid="class_u_i_lib_1_1_domain_1_1_window_id_1aec0ae467fa1fb4c050be75731fd524dd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1aec0ae467fa1fb4c050be75731fd524dd" kindref="member">operator==</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kindref="member">WindowId</ref>&amp;)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="23" refid="class_u_i_lib_1_1_domain_1_1_window_id_1a5d4d76e6d3753a08e8eeb79907154faf" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1a5d4d76e6d3753a08e8eeb79907154faf" kindref="member">operator&lt;=&gt;</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kindref="member">WindowId</ref>&amp;)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
-<codeline lineno="24"><highlight class="normal">};</highlight></codeline>
-<codeline lineno="25"><highlight class="normal"></highlight></codeline>
-<codeline lineno="26"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>UILib::Domain</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="8"><highlight class="normal"></highlight><highlight class="preprocessor">#include<sp/>&lt;type_traits&gt;</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="9"><highlight class="normal"></highlight></codeline>
+<codeline lineno="10" refid="namespace_u_i_lib_1_1_domain_1_1_entities" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">namespace<sp/></highlight><highlight class="normal"><ref refid="namespace_u_i_lib_1_1_domain_1_1_entities" kindref="compound">UILib::Domain::Entities</ref><sp/>{</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"></highlight></codeline>
+<codeline lineno="12" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" refkind="compound"><highlight class="normal"></highlight><highlight class="keyword">class<sp/></highlight><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref><sp/>{</highlight></codeline>
+<codeline lineno="13"><highlight class="normal"></highlight><highlight class="keyword">private</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="14" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>uint64_t<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref>;</highlight></codeline>
+<codeline lineno="15" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aea0b14be087f9f53c56eb7562b3c8e07" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">static</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">inline</highlight><highlight class="normal"><sp/>std::atomic&lt;uint64_t&gt;<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aea0b14be087f9f53c56eb7562b3c8e07" kindref="member">next_id_</ref>{1};</highlight></codeline>
+<codeline lineno="16"><highlight class="normal"></highlight></codeline>
+<codeline lineno="17"><highlight class="normal"></highlight><highlight class="keyword">public</highlight><highlight class="normal">:</highlight></codeline>
+<codeline lineno="18" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>()<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref>(<ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aea0b14be087f9f53c56eb7562b3c8e07" kindref="member">next_id_</ref>.fetch_add(1,<sp/><ref refid="namespacestd" kindref="compound">std</ref>::memory_order_relaxed))<sp/>{}</highlight></codeline>
+<codeline lineno="19" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aa73825406eb8a9cb13ddca986c7ddf2c" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aa73825406eb8a9cb13ddca986c7ddf2c" kindref="member">WindowId</ref>(uint64_t<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>:<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref>(id)<sp/>{}</highlight></codeline>
+<codeline lineno="20"><highlight class="normal"></highlight></codeline>
+<codeline lineno="21" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a117542ee6a15fd7422839c1b65b76d47" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/>[[nodiscard]]<sp/>uint64_t<sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a117542ee6a15fd7422839c1b65b76d47" kindref="member">value</ref>()<sp/>const<sp/>noexcept<sp/>{<sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref>;<sp/>}</highlight></codeline>
+<codeline lineno="22"><highlight class="normal"></highlight></codeline>
+<codeline lineno="23"><highlight class="normal"></highlight><highlight class="preprocessor">#if<sp/>__cplusplus<sp/>&gt;=<sp/>202002L<sp/>&amp;&amp;<sp/>(!defined(_MSC_VER)<sp/>||<sp/>_MSC_VER<sp/>&gt;=<sp/>1929)</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="24"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>C++20<sp/>三路比较运算符</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="25"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>operator&lt;=&gt;(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">WindowId</ref>&amp;)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/>=<sp/></highlight><highlight class="keywordflow">default</highlight><highlight class="normal">;</highlight></codeline>
+<codeline lineno="26"><highlight class="normal"></highlight><highlight class="preprocessor">#else</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="27"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="comment">//<sp/>C++17<sp/>及以下的传统实现</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="28" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a5f96513e69dea521643b95bd244eee2e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a5f96513e69dea521643b95bd244eee2e" kindref="member">operator==</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="29"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>==<sp/>other.id_;</highlight></codeline>
+<codeline lineno="30"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="31"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="32" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a521f3f84f23e60296ae5a324ccd30ed0" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a521f3f84f23e60296ae5a324ccd30ed0" kindref="member">operator!=</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="33"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>!=<sp/>other.id_;</highlight></codeline>
+<codeline lineno="34"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="35"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="36" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ae199b6686a511ce443bb8a65320b4496" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ae199b6686a511ce443bb8a65320b4496" kindref="member">operator&lt;</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="37"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>&lt;<sp/>other.id_;</highlight></codeline>
+<codeline lineno="38"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="39"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="40" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a1feb8fa4f7636106400c7b12bf0ba149" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a1feb8fa4f7636106400c7b12bf0ba149" kindref="member">operator&lt;=</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="41"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>&lt;=<sp/>other.id_;</highlight></codeline>
+<codeline lineno="42"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="43"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="44" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1af6865995fecf24316d788c3e728f3ffd" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1af6865995fecf24316d788c3e728f3ffd" kindref="member">operator&gt;</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="45"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>&gt;<sp/>other.id_;</highlight></codeline>
+<codeline lineno="46"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="47"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight></codeline>
+<codeline lineno="48" refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ab76405d7021486e5d1609a257325726e" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">bool</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ab76405d7021486e5d1609a257325726e" kindref="member">operator&gt;=</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kindref="member">WindowId</ref>&amp;<sp/>other)<sp/></highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/></highlight><highlight class="keyword">noexcept</highlight><highlight class="normal"><sp/>{</highlight></codeline>
+<codeline lineno="49"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kindref="member">id_</ref><sp/>&gt;=<sp/>other.id_;</highlight></codeline>
+<codeline lineno="50"><highlight class="normal"><sp/><sp/><sp/><sp/>}</highlight></codeline>
+<codeline lineno="51"><highlight class="normal"></highlight><highlight class="preprocessor">#endif</highlight><highlight class="normal"></highlight></codeline>
+<codeline lineno="52"><highlight class="normal">};</highlight></codeline>
+<codeline lineno="53"><highlight class="normal"></highlight></codeline>
+<codeline lineno="54"><highlight class="normal">}<sp/></highlight><highlight class="comment">//<sp/>namespace<sp/>UILib::Domain</highlight><highlight class="normal"></highlight></codeline>
     </programlisting>
     <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/WindowId.h"/>
   </compounddef>

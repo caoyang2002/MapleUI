@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['title_0',['title',['../struct_u_i_lib_1_1_application_1_1_window_d_t_o.html#a5bd87ee87751b63bfa52a107cf63e73c',1,'UILib::Application::WindowDTO']]],
-  ['title_5f_1',['title_',['../class_u_i_lib_1_1_domain_1_1_window.html#af8a30f6c0f824f53ab748bb04da1dee5',1,'UILib::Domain::Window::title_'],['../class_u_i_lib_1_1_domain_1_1_window_title.html#ab3c7a4661cfa4568761d0f193edde372',1,'UILib::Domain::WindowTitle::title_']]]
+  ['show_5fwindow_5fuse_5fcase_5f_0',['show_window_use_case_',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a1e9a603254b2ba1b3d95e069c2122767',1,'UILib::Presentation::UIFacade']]],
+  ['size_1',['size',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html#ada66f026519249b7be92559b404ff6b9',1,'UILib::Domain::Events::WindowCreatedEvent']]],
+  ['size_5f_2',['size_',['../class_u_i_lib_1_1_domain_1_1_rectangle.html#a025c6ac762372b9453fa7aa95068937e',1,'UILib::Domain::Rectangle']]],
+  ['state_5f_3',['state_',['../class_u_i_lib_1_1_domain_1_1_window.html#a7625c91f0bb433f4c2f6fb52f23c5dc6',1,'UILib::Domain::Window']]]
 ];

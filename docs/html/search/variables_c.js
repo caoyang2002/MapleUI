@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['show_5fwindow_5fuse_5fcase_5f_0',['show_window_use_case_',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a1e9a603254b2ba1b3d95e069c2122767',1,'UILib::Presentation::UIFacade']]],
-  ['size_1',['size',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html#ada66f026519249b7be92559b404ff6b9',1,'UILib::Domain::Events::WindowCreatedEvent']]],
-  ['size_5f_2',['size_',['../class_u_i_lib_1_1_domain_1_1_rectangle.html#a025c6ac762372b9453fa7aa95068937e',1,'UILib::Domain::Rectangle']]],
-  ['state_5f_3',['state_',['../class_u_i_lib_1_1_domain_1_1_window.html#a7625c91f0bb433f4c2f6fb52f23c5dc6',1,'UILib::Domain::Window']]]
+  ['repository_5f_0',['repository_',['../class_u_i_lib_1_1_application_1_1_close_window_use_case.html#a674246bceaa2b33d34c3563e0c631368',1,'UILib::Application::CloseWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_create_window_use_case.html#a5016d65b28dbee860f90a985e2e29781',1,'UILib::Application::CreateWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#acd038500815a2fad26b7dab7097c1344',1,'UILib::Application::ResizeWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_show_window_use_case.html#afcf576005a903c1690c750af208858d0',1,'UILib::Application::ShowWindowUseCase::repository_'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a31b0a67fe9fad90eca2d570c5584aacf',1,'UILib::Presentation::UIFacade::repository_']]],
+  ['resize_5fwindow_5fuse_5fcase_5f_1',['resize_window_use_case_',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a54fff69da15f776f20cfb54b9a8216d4',1,'UILib::Presentation::UIFacade']]]
 ];

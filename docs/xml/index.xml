@@ -4,7 +4,7 @@
     <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a0ae6d09cd44e62fcee934943aefa50a6" kind="variable"><name>platform_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a674246bceaa2b33d34c3563e0c631368" kind="variable"><name>repository_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1ae56ec1f09c793fef1b25039ae470e767" kind="function"><name>CloseWindowUseCase</name></member>
-    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a118a66696a3aedce91c788785700c6a7" kind="function"><name>execute</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_close_window_use_case_1a1068617836b4826adad906891e619743" kind="function"><name>execute</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_application_1_1_create_window_use_case" kind="class"><name>UILib::Application::CreateWindowUseCase</name>
     <member refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1a877b3537382e27483a03794b7e9383e5" kind="variable"><name>platform_</name></member>
@@ -59,6 +59,9 @@
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base_1a94d33f6a04b10bb0b4c8528dd02aceec" kind="function"><name>~HandlerBase</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base_1aad2d6ed9b612ffc24467c26bfa63a7dc" kind="function"><name>dispatch</name></member>
   </compound>
+  <compound refid="structstd_1_1hash_3_01_u_i_lib_1_1_application_1_1_services_1_1_key_combination_01_4" kind="struct"><name>std::hash&lt; UILib::Application::Services::KeyCombination &gt;</name>
+    <member refid="structstd_1_1hash_3_01_u_i_lib_1_1_application_1_1_services_1_1_key_combination_01_4_1a7e88ddf21f86e390fd3bfb796b4e1d91" kind="function"><name>operator()</name></member>
+  </compound>
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kind="class"><name>UILib::Infrastructure::IWindowPlatform</name>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" kind="function"><name>~IWindowPlatform</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" kind="function"><name>create_window</name></member>
@@ -74,9 +77,40 @@
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kind="class"><name>UILib::Infrastructure::IWindowRepository</name>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" kind="function"><name>~IWindowRepository</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a2c6d3bb2480ed835c1f7675c12b59ee4" kind="function"><name>add</name></member>
-    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829" kind="function"><name>find_by_id</name></member>
-    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067" kind="function"><name>remove</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a3328692f669b5706721065fb02bb84ee" kind="function"><name>find_by_id</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1ac04da06714f4f155b16290dc8fe9eb1f" kind="function"><name>remove</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1acba8a1bc358fe86f6c7fd64c094a6f9f" kind="function"><name>all</name></member>
+  </compound>
+  <compound refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler" kind="class"><name>UILib::Application::Services::KeyActionHandler</name>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1aef47039db2f3c43d19b6053729380f6f" kind="typedef"><name>ActionCallback</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a98ef781ad8d6a3c86e611b79b6b83657" kind="variable"><name>m_actions</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a6fae6c193c21bc2608e82a266b78004e" kind="function"><name>KeyActionHandler</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1aac57f0233fdcba610223993ca94b9d02" kind="function"><name>register_action</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a6f225dd5939563da8c59b69db7d4b409" kind="function"><name>register_action</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a4e74a1a133738c3841ed57afbf70ec60" kind="function"><name>handle_key_press</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a63e525aa23abe1f336e5ca7800155f96" kind="function"><name>unregister_action</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a66a1da76833142ab578c388f54b0096c" kind="function"><name>clear_actions</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a2ee91d4050c84f770e375b9b992b91b3" kind="function"><name>get_registered_keys</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1aeebd2b163f2e0ca31be352625a86afdc" kind="function"><name>register_default_actions</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination" kind="struct"><name>UILib::Application::Services::KeyCombination</name>
+    <member refid="struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination_1a942c6e6bc8d8a191616235a418bea73b" kind="variable"><name>key</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination_1a972403be80b6826b5bdbc66664f5b535" kind="variable"><name>modifiers</name></member>
+    <member refid="struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination_1a297d6f34781841e7b0b139f56fc277eb" kind="function"><name>operator==</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" kind="struct"><name>UILib::Domain::Events::KeyPressedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1a860dc83940e9db2e32db2d9516fc3d40" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1a5a1524451d4e7163f3c109ff46807d86" kind="variable"><name>key</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1a8d8e40967868a08ad1e565aa8ddc5a5f" kind="variable"><name>modifiers</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1ad156f00c64aac94b675fb60cb1c1f21b" kind="variable"><name>unicode_char</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1abcc476dff6ee7d6fc143895bd46d2c1d" kind="variable"><name>is_repeat</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event_1a2edc3589b44fca378d8cc9e3f692ee31" kind="function"><name>KeyPressedEvent</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" kind="struct"><name>UILib::Domain::Events::KeyReleasedEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event_1afc74fc389e73e8bb9eceecf5ed39569b" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event_1acbc40c0c5d10f9fd122f94bc23072fb9" kind="variable"><name>key</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event_1a7b9802397479c3b4dba98d7b9695154f" kind="variable"><name>modifiers</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event_1a9d52a447e607aeb3c93175aa0569d7ce" kind="function"><name>KeyReleasedEvent</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kind="struct"><name>UILib::Infrastructure::PlatformErrorInfo</name>
     <member refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info_1af5b489acf912d5bb8ca5d721880f23bf" kind="variable"><name>error</name></member>
@@ -91,11 +125,30 @@
   <compound refid="class_u_i_lib_1_1_domain_1_1_position" kind="class"><name>UILib::Domain::Position</name>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a15f9b822cc0c8d082dd820a1e4a157f5" kind="variable"><name>x_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a06c58b815f045419566d90de7b7be02b" kind="variable"><name>y_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kind="function"><name>Position</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" kind="function"><name>Position</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" kind="function"><name>x</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" kind="function"><name>y</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1aad6324c30794deed0cdb4eebfb9b4316" kind="function"><name>with_x</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1ae4779cdf4da800169672777592803411" kind="function"><name>with_y</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a5a1a3f1ddad6357f80c01d4c75ca7bad" kind="function"><name>operator+</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a6dd9fd536d0c8de3628778d36d4f2852" kind="function"><name>operator-</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a54ee666c165e4a2d12b2153cb5a6f380" kind="function"><name>operator*</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a2dee281525d464f286119985bd4b86fa" kind="function"><name>operator/</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_position_1a37b78bbcbc5be7a0d91581338faa95b8" kind="function"><name>operator==</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_position_1added619800a134fbe97dda3dae1340c2" kind="function"><name>operator&lt;=&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1ab80595dc5090e52b40217f57c0f53282" kind="function"><name>operator!=</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a9cee9db4621eb632eeccd9079ee5f4c2" kind="function"><name>operator&lt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1af18a6b9ca35703a225c1060eb00dc27f" kind="function"><name>operator&lt;=</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1ad1790c3061471c87c193bcaff29f3fad" kind="function"><name>operator&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a2bedf27d213fa444939f3179122e2464" kind="function"><name>operator&gt;=</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a1d230fc216018078d90ee29eb6d269ff" kind="function"><name>dot</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1acc2de2caca8960ce8df50f74fdcfda2b" kind="function"><name>length_squared</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a6bbe59f9a5d95d7e4f1f7adca8e71712" kind="function"><name>distance_squared</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a204a25747201a23986c0ba3dd99a7a9d" kind="function"><name>to_string</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1af0929fc0559fc7c98b4fe97cc5d8fad1" kind="function"><name>to_tuple</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a57b127f57f29513760bd39bfcd14dd41" kind="function"><name>zero</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a0f62c4cf8ac87cf4343f855ab59d94d0" kind="function"><name>one</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_position_1a3b560b53f64a6e802f6e489140070a19" kind="function"><name>from_tuple</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_domain_1_1_rectangle" kind="class"><name>UILib::Domain::Rectangle</name>
     <member refid="class_u_i_lib_1_1_domain_1_1_rectangle_1a74955da2906ca26164947ded64e446e1" kind="variable"><name>position_</name></member>
@@ -115,13 +168,13 @@
     <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a891199a1997991ca4087d302660e56e2" kind="variable"><name>platform_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1acd038500815a2fad26b7dab7097c1344" kind="variable"><name>repository_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a7839a199cd52114659a4fbd867a7d6d9" kind="function"><name>ResizeWindowUseCase</name></member>
-    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a29bdc8bd9b0b737bc34ac130a0467136" kind="function"><name>execute</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a8c8317454daf49675760c4facd0e865c" kind="function"><name>execute</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_application_1_1_show_window_use_case" kind="class"><name>UILib::Application::ShowWindowUseCase</name>
     <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1a39c52929e0369b6a8468d56dcb85b229" kind="variable"><name>platform_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1afcf576005a903c1690c750af208858d0" kind="variable"><name>repository_</name></member>
     <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1ac8a191e98a6c1ae820759b89904e5663" kind="function"><name>ShowWindowUseCase</name></member>
-    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" kind="function"><name>execute</name></member>
+    <member refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1a915f6d3427b497ee90aefe18b3cf2b0b" kind="function"><name>execute</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_domain_1_1_size" kind="class"><name>UILib::Domain::Size</name>
     <member refid="class_u_i_lib_1_1_domain_1_1_size_1a4b811b000a82edd46dca494a601fa0ac" kind="variable"><name>width_</name></member>
@@ -131,6 +184,11 @@
     <member refid="class_u_i_lib_1_1_domain_1_1_size_1a40eacf546f7a858a3f470a023ae69e3f" kind="function"><name>height</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_size_1ab7c5456a5f3299904cfd3ef7114324c3" kind="function"><name>operator==</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_size_1a6bdf68fcc9f472ff305077b6aee1ca1a" kind="function"><name>operator&lt;=&gt;</name></member>
+  </compound>
+  <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" kind="struct"><name>UILib::Domain::Events::TextInputEvent</name>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event_1ab08280dcb25c14f19ca609377792dbdc" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event_1a2f662d8ddcddd55127ba67032d602d72" kind="variable"><name>text</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event_1adda3f16a1d4dce7848bc419dadd690e8" kind="function"><name>TextInputEvent</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler" kind="struct"><name>UILib::Domain::Events::EventDispatcher::TypedHandler</name>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" kind="variable"><name>handler</name></member>
@@ -147,23 +205,23 @@
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adc75cdb8b18ee9a8bdd1bef758a73c1a" kind="function"><name>UIFacade</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1af71a9a30d158c89eea95e61463bd077c" kind="function"><name>create_window</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" kind="function"><name>create_and_show_window</name></member>
-    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a985a71995426a2f6b6267f5a517d7afc" kind="function"><name>show_window</name></member>
-    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae1435d3697f23976704ec0de938f072f" kind="function"><name>close_window</name></member>
-    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" kind="function"><name>resize_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a7e36dfa8d4e1464573d4d7b5ec57b6e1" kind="function"><name>show_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5bc8cfc5872fe3e2c370ef9a819e6cbb" kind="function"><name>close_window</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a579cd707e528f606d1d4fd300999b475" kind="function"><name>resize_window</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1afb2c290dd60b5df978d06f26788e102a" kind="function"><name>all_windows</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9f06a8c2b831be673359d24da9f0093c" kind="function"><name>run</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1aff891d69293eb6c71542db29a83b3b7b" kind="function"><name>process_events</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae833bcafb952c31fa3d303ff2576de1a" kind="function"><name>builder</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_domain_1_1_window" kind="class"><name>UILib::Domain::Window</name>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4dc0add7bb5db1da51d631b9cb645304" kind="variable"><name>id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" kind="variable"><name>id_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" kind="variable"><name>title_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" kind="variable"><name>bounds_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" kind="variable"><name>state_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" kind="variable"><name>visible_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" kind="variable"><name>event_dispatcher_</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" kind="function"><name>Window</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7bf473d73eacb66d27666cd5a9952ac4" kind="function"><name>id</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_window_1aad9c34a5df08f1b55400d8c53d3dd352" kind="function"><name>id</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" kind="function"><name>title</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" kind="function"><name>bounds</name></member>
     <member refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" kind="function"><name>size</name></member>
@@ -193,10 +251,10 @@
     <member refid="class_u_i_lib_1_1_presentation_1_1_window_builder_1a7866bd47edd46a235c5f6eb6c18ad5bc" kind="function"><name>build</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" kind="struct"><name>UILib::Domain::Events::WindowClosedEvent</name>
-    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event_1a90c65c841e502e3121410af771d9bd6d" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event_1afee6ac8a32a3dfafd3e785e4c48c1eb2" kind="variable"><name>window_id</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" kind="struct"><name>UILib::Domain::Events::WindowCreatedEvent</name>
-    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a788779387fed1ef1aa3f96e339d39f7e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a01651ae20d1f0524d74c1f9774c5aa79" kind="variable"><name>window_id</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1ada66f026519249b7be92559b404ff6b9" kind="variable"><name>size</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event_1a4f552fc1d23c5d9eb86fef8e8495005a" kind="variable"><name>position</name></member>
   </compound>
@@ -208,20 +266,24 @@
     <member refid="struct_u_i_lib_1_1_application_1_1_window_d_t_o_1a73ca0a422d9e901ce208e837496ee286" kind="variable"><name>y</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event" kind="struct"><name>UILib::Domain::Events::WindowFocusEvent</name>
-    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ac3f2da4632c108a8321888bade2afc4e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ad47f18ecd37b39295c65490064ee72e9" kind="variable"><name>window_id</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1a0bde9e1ee8231c5f4780f04bea3ea088" kind="variable"><name>gained</name></member>
   </compound>
-  <compound refid="class_u_i_lib_1_1_domain_1_1_window_id" kind="class"><name>UILib::Domain::WindowId</name>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ab974d5cfca5cb55383779b648baa99c6" kind="variable"><name>id_</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad82dc71432f472d2567c2c034c8009a0" kind="variable"><name>next_id_</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1ad5bfefc37ef530dd5ce714a39fdff0f8" kind="function"><name>WindowId</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a560185cb70fb02c7621f827eaed649c8" kind="function"><name>WindowId</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a0d55b2ed4f0990531421a77dd1867a77" kind="function"><name>value</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1aec0ae467fa1fb4c050be75731fd524dd" kind="function"><name>operator==</name></member>
-    <member refid="class_u_i_lib_1_1_domain_1_1_window_id_1a5d4d76e6d3753a08e8eeb79907154faf" kind="function"><name>operator&lt;=&gt;</name></member>
+  <compound refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kind="class"><name>UILib::Domain::Entities::WindowId</name>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a0a2ad0abc9b15cf9ca043cc70b24b898" kind="variable"><name>id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aea0b14be087f9f53c56eb7562b3c8e07" kind="variable"><name>next_id_</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a3c2958a45f5198b28c023b8abafacf31" kind="function"><name>WindowId</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1aa73825406eb8a9cb13ddca986c7ddf2c" kind="function"><name>WindowId</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a117542ee6a15fd7422839c1b65b76d47" kind="function"><name>value</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a5f96513e69dea521643b95bd244eee2e" kind="function"><name>operator==</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a521f3f84f23e60296ae5a324ccd30ed0" kind="function"><name>operator!=</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ae199b6686a511ce443bb8a65320b4496" kind="function"><name>operator&lt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1a1feb8fa4f7636106400c7b12bf0ba149" kind="function"><name>operator&lt;=</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1af6865995fecf24316d788c3e728f3ffd" kind="function"><name>operator&gt;</name></member>
+    <member refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id_1ab76405d7021486e5d1609a257325726e" kind="function"><name>operator&gt;=</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event" kind="struct"><name>UILib::Domain::Events::WindowMovedEvent</name>
-    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1a2afa0317230e2b174ef86f4660221d4e" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1a7035f7dd0a800b117c0d0951b435b4d4" kind="variable"><name>window_id</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1af0f0ac22bbbea8ad1cb7a069be63b665" kind="variable"><name>old_position</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event_1a72bde698c5875f7d7919515917a9b0f0" kind="variable"><name>new_position</name></member>
   </compound>
@@ -237,12 +299,12 @@
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" kind="class"><name>UILib::Infrastructure::WindowRepository</name>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" kind="variable"><name>windows_</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" kind="function"><name>add</name></member>
-    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" kind="function"><name>find_by_id</name></member>
-    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" kind="function"><name>remove</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" kind="function"><name>find_by_id</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" kind="function"><name>remove</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" kind="function"><name>all</name></member>
   </compound>
   <compound refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" kind="struct"><name>UILib::Domain::Events::WindowResizedEvent</name>
-    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a37f51b5e9e5b74a762866157766d7682" kind="variable"><name>window_id</name></member>
+    <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1ad008dbfbcb7bc2d31b177713cfc2d0e5" kind="variable"><name>window_id</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a49f531c01355cbc269e92f054451cd65" kind="variable"><name>old_size</name></member>
     <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event_1a7ae8b5ab177c21cf7c71e3d8c1c37766" kind="variable"><name>new_size</name></member>
   </compound>
@@ -261,9 +323,20 @@
   </compound>
   <compound refid="concept_u_i_lib_1_1_domain_1_1_numeric" kind="concept"><name>UILib::Domain::Numeric</name>
   </compound>
+  <compound refid="namespacestd" kind="namespace"><name>std</name>
+  </compound>
   <compound refid="namespace_u_i_lib" kind="namespace"><name>UILib</name>
   </compound>
   <compound refid="namespace_u_i_lib_1_1_application" kind="namespace"><name>UILib::Application</name>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_application_1_1_services" kind="namespace"><name>UILib::Application::Services</name>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfe" kind="enum"><name>KeyActionType</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfeadf8926d323575ff8bd70d3f23d6b2e64" kind="enumvalue"><name>CloseWindow</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfead5769cb9029c2d70a19d173b583064c5" kind="enumvalue"><name>ResizeWindow</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfea87292ced8b3a747a7632c89ac28a7f7a" kind="enumvalue"><name>MoveWindow</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfea184daff6df672355761e2f48e4c0ac0c" kind="enumvalue"><name>MinimizeWindow</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfea80b3ea6f368177ca0543295e73263a34" kind="enumvalue"><name>MaximizeWindow</name></member>
+    <member refid="namespace_u_i_lib_1_1_application_1_1_services_1ad5ced48263d9c028f5bd1e7f853e1dfea90589c47f06eb971d548591f23c285af" kind="enumvalue"><name>Custom</name></member>
   </compound>
   <compound refid="namespace_u_i_lib_1_1_domain" kind="namespace"><name>UILib::Domain</name>
     <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82" kind="enum"><name>WindowState</name></member>
@@ -273,12 +346,93 @@
     <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a7acdf85c69cc3c5305456a293524386e" kind="enumvalue"><name>Hidden</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" kind="enumvalue"><name>Closed</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1a3de6a3e6e4ca313bd293f6152c487f7f" kind="typedef"><name>WindowRectangle</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a647feefc0cdcb5d415199593bd4e3458" kind="typedef"><name>PositionI</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a88a67b6a89bc923d8aa96608325e7c1e" kind="typedef"><name>PositionF</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1aa091f83e6af7ff776eadaa15e7d55598" kind="typedef"><name>PositionD</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1aeebac7778146aa7bd1b20ea4f743bf48" kind="typedef"><name>WindowPosition</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1a26a9f4a582b23f2840343114ef8c6966" kind="typedef"><name>WindowSize</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1a49e30d230d90602a5c3a4c465b925ca9" kind="function"><name>unexpected</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1a0a229a84d6136774d40a99e4a50d979f" kind="function"><name>unexpected_void</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1a516c8e70015ce2048e3dc0866d2b1520" kind="function"><name>operator&lt;&lt;</name></member>
+  </compound>
+  <compound refid="namespace_u_i_lib_1_1_domain_1_1_entities" kind="namespace"><name>UILib::Domain::Entities</name>
   </compound>
   <compound refid="namespace_u_i_lib_1_1_domain_1_1_events" kind="namespace"><name>UILib::Domain::Events</name>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfd" kind="enum"><name>Key</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda7fc56270e7a70fa81a5935b72eacbe29" kind="enumvalue"><name>A</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda9d5ed678fe57bcca610140957afab571" kind="enumvalue"><name>B</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0d61f8370cad1d412f80b84d143e1257" kind="enumvalue"><name>C</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf623e75af30e62bbd73d6df5b50bb7b5" kind="enumvalue"><name>D</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda3a3ea00cfc35332cedf6e5e9a32e94da" kind="enumvalue"><name>E</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda800618943025315f869e4e1f09471012" kind="enumvalue"><name>F</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdadfcf28d0734569a6a693bc8194de62bf" kind="enumvalue"><name>G</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdac1d9f50f86825a1a2302ec2449c17196" kind="enumvalue"><name>H</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdadd7536794b63bf90eccfd37f9b147d7f" kind="enumvalue"><name>I</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaff44570aca8241914870afbc310cdb85" kind="enumvalue"><name>J</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa5f3c6a11b03839d46af9fb43c97c188" kind="enumvalue"><name>K</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad20caec3b48a1eef164cb4ca81ba2587" kind="enumvalue"><name>L</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda69691c7bdcc3ce6d5d8a1361f22d04ac" kind="enumvalue"><name>M</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda8d9c307cb7f3c4a32822a51922d1ceaa" kind="enumvalue"><name>N</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf186217753c37b9b9f958d906208506e" kind="enumvalue"><name>O</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda44c29edb103a2872f519ad0c9a0fdaaa" kind="enumvalue"><name>P</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf09564c9ca56850d4cd6b3319e541aee" kind="enumvalue"><name>Q</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae1e1d3d40573127e9ee0480caf1283d6" kind="enumvalue"><name>R</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5dbc98dcc983a70728bd082d1a47546e" kind="enumvalue"><name>S</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdab9ece18c950afbfa6b0fdbfa4ff731d3" kind="enumvalue"><name>T</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4c614360da93c0a041b22e537de151eb" kind="enumvalue"><name>U</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5206560a306a2e085a437fd258eb57ce" kind="enumvalue"><name>V</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda61e9c06ea9a85a5088a499df6458d276" kind="enumvalue"><name>W</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda02129bb861061d1a052c592e2dc6b383" kind="enumvalue"><name>X</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda57cec4137b614c87cb4e24a3d003a3e0" kind="enumvalue"><name>Y</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda21c2e59531c8710156d34a3c30ac81d5" kind="enumvalue"><name>Z</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda845787798a45b48e825e9b99a338537a" kind="enumvalue"><name>Num0</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdabacb69a042a9fdc268a672919052d1f2" kind="enumvalue"><name>Num1</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda72bd76d6e2b68a539c8d1a77b564ed72" kind="enumvalue"><name>Num2</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa3a965b443a13522aa59fbdea31d00ce" kind="enumvalue"><name>Num3</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae0af89b5f83c670e4cc584c73c4732ca" kind="enumvalue"><name>Num4</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda7e89a79bbb017bfcaff80ff820a15d8a" kind="enumvalue"><name>Num5</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0581cd1de881a0f697f3b46741fb326b" kind="enumvalue"><name>Num6</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4911ceac5c68b5a3f1499d68b27b0938" kind="enumvalue"><name>Num7</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda894e7d9b7dcced78e8007ba2d38b8dd2" kind="enumvalue"><name>Num8</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad7b1dbe22119bc7acf6e4a1afcc06e46" kind="enumvalue"><name>Num9</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae1dffc8709f31a4987c8a88334107e89" kind="enumvalue"><name>F1</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdafe5c3684dce76cdd9f7f42430868aa74" kind="enumvalue"><name>F2</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4b6bf4b531770872d4328ce69bef5627" kind="enumvalue"><name>F3</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae7e0e72401a9f2718ed0f39f2861d702" kind="enumvalue"><name>F4</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda37f438df6a6d5ba4c17ef8ca58562f00" kind="enumvalue"><name>F5</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda1faf42f2823f184eb2c9f0dffe5d73f2" kind="enumvalue"><name>F6</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda47489eb597b7db34caa24b1fc78fc839" kind="enumvalue"><name>F7</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4787509ad9f9d747a81a30e9dde3d4a7" kind="enumvalue"><name>F8</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda892a245e287c163080b23db737d3c4c9" kind="enumvalue"><name>F9</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdab213ce22ca6ad4eda8db82966b9b6e5a" kind="enumvalue"><name>F10</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda643b0662422d1d0dffa3fca2e2bf28a8" kind="enumvalue"><name>F11</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae902674982fc99aa343cdd94da7476c3" kind="enumvalue"><name>F12</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf1851d5600eae616ee802a31ac74701b" kind="enumvalue"><name>Enter</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda013ec032d3460d4be4431c6ab1f8f224" kind="enumvalue"><name>Escape</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdacd7d13ceea728b08555f7c818cfb13ef" kind="enumvalue"><name>Backspace</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5c6ba25104401c9ee0650230fc6ba413" kind="enumvalue"><name>Tab</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad511f8439ecde36647437fbba67a4394" kind="enumvalue"><name>Space</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda945d5e233cf7d6240f6b783b36a374ff" kind="enumvalue"><name>Left</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda92b09c7c48c520c3c55e497875da437c" kind="enumvalue"><name>Right</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa" kind="enumvalue"><name>Up</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda08a38277b0309070706f6652eeae9a53" kind="enumvalue"><name>Down</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda825a3d98017bab11815ad2817201324c" kind="enumvalue"><name>Shift</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa1595abbb4c3a326636dd178757cd6c1" kind="enumvalue"><name>Control</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa2e92861b757ab878312dd57993d60cf" kind="enumvalue"><name>Alt</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0ce3266d4eb71ad50f7a90aee6d21dcd" kind="enumvalue"><name>Super</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf2a6c498fb90ee345d997f888fce3b18" kind="enumvalue"><name>Delete</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda8cf04a9734132302f96da8e113e80ce5" kind="enumvalue"><name>Home</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda87557f11575c0ad78e4e28abedc13b6e" kind="enumvalue"><name>End</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda9b869c510c75c5827ac82e49d4340927" kind="enumvalue"><name>PageUp</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaee3677bcca83ece9384b01e43952bf33" kind="enumvalue"><name>PageDown</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa458be0f08b7e4ff3c0f633c100176c0" kind="enumvalue"><name>Insert</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda88183b946cc5f0e8c96b2e66e1c74a7e" kind="enumvalue"><name>Unknown</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kind="enum"><name>KeyModifier</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea6adf97f83acf6453d4a6a4b1070f3754" kind="enumvalue"><name>None</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea825a3d98017bab11815ad2817201324c" kind="enumvalue"><name>Shift</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa1595abbb4c3a326636dd178757cd6c1" kind="enumvalue"><name>Control</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa2e92861b757ab878312dd57993d60cf" kind="enumvalue"><name>Alt</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea0ce3266d4eb71ad50f7a90aee6d21dcd" kind="enumvalue"><name>Super</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142" kind="enum"><name>EventType</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a0eceeb45861f9585dd7a97a3e36f85c6" kind="enumvalue"><name>Created</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a03f4a47830f97377a35321051685071e" kind="enumvalue"><name>Closed</name></member>
@@ -291,6 +445,11 @@
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142a5fdf564f22be6bd901a690f1c5a6d9eb" kind="enumvalue"><name>Restored</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1aa8b9b7a38c2ff30f1df1afe397cfb167" kind="typedef"><name>EventHandler</name></member>
     <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a2787c6428e00050faed07e9b4f85e2f1" kind="typedef"><name>WindowEvent</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a3417343fbe3536367b0b2107516affc5" kind="function"><name>operator|</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a80e07e72bbaf12ee59b19092d0f21cc6" kind="function"><name>operator&amp;</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a778dd9cc0037764f56e030082863ac46" kind="function"><name>has_modifier</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1aef50875018b78762170b240a0471ae31" kind="function"><name>key_to_string</name></member>
+    <member refid="namespace_u_i_lib_1_1_domain_1_1_events_1a85b450d212d014373a259b0aaa255a9f" kind="function"><name>modifiers_to_string</name></member>
   </compound>
   <compound refid="namespace_u_i_lib_1_1_domain_1_1_services" kind="namespace"><name>UILib::Domain::Services</name>
   </compound>
@@ -305,6 +464,8 @@
   <compound refid="namespace_u_i_lib_1_1_presentation" kind="namespace"><name>UILib::Presentation</name>
   </compound>
   <compound refid="_window_d_t_o_8h" kind="file"><name>WindowDTO.h</name>
+  </compound>
+  <compound refid="_key_action_handler_8h" kind="file"><name>KeyActionHandler.h</name>
   </compound>
   <compound refid="_close_window_use_case_8h" kind="file"><name>CloseWindowUseCase.h</name>
   </compound>
@@ -331,6 +492,8 @@
   <compound refid="_window_id_8h" kind="file"><name>WindowId.h</name>
   </compound>
   <compound refid="_event_dispatcher_8h" kind="file"><name>EventDispatcher.h</name>
+  </compound>
+  <compound refid="_keyboard_event_8h" kind="file"><name>KeyboardEvent.h</name>
   </compound>
   <compound refid="_window_event_8h" kind="file"><name>WindowEvent.h</name>
   </compound>
@@ -387,6 +550,8 @@
   <compound refid="dir_cb25d67f25a1fc71d275d352e9e4dd80" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Presentation</name>
   </compound>
   <compound refid="dir_792df7ca33c3f46a6053b1861d1c023a" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories</name>
+  </compound>
+  <compound refid="dir_63b9cd977333a771089607cb366d998b" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Application/Services</name>
   </compound>
   <compound refid="dir_6f8237ac14e17dca6206c4bb9d8f41ae" kind="dir"><name>/Users/simons/Documents/Github/MapleUI/src/Domain/Services</name>
   </compound>

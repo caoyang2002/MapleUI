@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['operationfailed_0',['OperationFailed',['../namespace_u_i_lib_1_1_infrastructure.html#ae290593a8cd72b6ffead001baf97fd55aa244ddc17d9605fe956fca75701b5ac2',1,'UILib::Infrastructure']]]
+  ['g_0',['G',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdadfcf28d0734569a6a693bc8194de62bf',1,'UILib::Domain::Events']]]
 ];

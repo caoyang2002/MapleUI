@@ -17,7 +17,7 @@ ShowWindowUseCase::ShowWindowUseCase(
 }
 
 Domain::Expected<void, std::string>
-ShowWindowUseCase::execute(const Domain::WindowId& window_id) {
+ShowWindowUseCase::execute(const Domain::Entities::WindowId& window_id) {
     std::cout << "[ShowWindowUseCase] Executing for window ID: " << window_id.value() << std::endl;
 
     std::cout << "[ShowWindowUseCase] Finding window in repository..." << std::endl;

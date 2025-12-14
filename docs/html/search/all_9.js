@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['linuximpl_2ecpp_0',['LinuxImpl.cpp',['../_linux_impl_8cpp.html',1,'']]],
-  ['linuximpl_2eh_1',['LinuxImpl.h',['../_linux_impl_8h.html',1,'']]]
+  ['j_0',['J',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdaff44570aca8241914870afbc310cdb85',1,'UILib::Domain::Events']]]
 ];

@@ -50,9 +50,9 @@ public:
     virtual void add(std::shared_ptr<Domain::Window> window,
                     std::unique_ptr<PlatformWindowHandle> handle) = 0;
 
-    virtual std::optional<WindowRecord*> find_by_id(const Domain::WindowId& id) = 0;
+    virtual std::optional<WindowRecord*> find_by_id(const Domain::Entities::WindowId& id) = 0;
 
-    virtual void remove(const Domain::WindowId& id) = 0;
+    virtual void remove(const Domain::Entities::WindowId& id) = 0;
 
     virtual std::vector<std::shared_ptr<Domain::Window>> all() = 0;
 };
@@ -82,7 +82,7 @@ public:
                   << windows_.size() << std::endl;
     }
 
-    std::optional<WindowRecord*> find_by_id(const Domain::WindowId& id) override {
+    std::optional<WindowRecord*> find_by_id(const Domain::Entities::WindowId& id) override {
         std::cout << "[WindowRepository] find_by_id() called for ID: "
                   << id.value() << std::endl;
 
@@ -96,7 +96,7 @@ public:
         return std::nullopt;
     }
 
-    void remove(const Domain::WindowId& id) override {
+    void remove(const Domain::Entities::WindowId& id) override {
         std::cout << "[WindowRepository] remove() called for ID: "
                   << id.value() << std::endl;
         windows_.erase(id.value());

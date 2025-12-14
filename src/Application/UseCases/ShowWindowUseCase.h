@@ -25,7 +25,7 @@ public:
         std::shared_ptr<Infrastructure::IWindowRepository> repository);
 
     Domain::Expected<void, std::string>
-    execute(const Domain::WindowId& window_id);
+    execute(const Domain::Entities::WindowId& window_id);
 };
 
 } // namespace UILib::Application

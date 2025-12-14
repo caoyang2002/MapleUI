@@ -44,7 +44,7 @@
         <references refid="class_u_i_lib_1_1_domain_1_1_size_1a40eacf546f7a858a3f470a023ae69e3f" compoundref="_size_8h" startline="24" endline="24">UILib::Domain::Size&lt; T &gt;::height</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_size_1a2ff9e46d7bcc9731d10ad51a75caf747" compoundref="_size_8h" startline="23" endline="23">UILib::Domain::Size&lt; T &gt;::width</references>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a29bdc8bd9b0b737bc34ac130a0467136" compoundref="_resize_window_use_case_8h" startline="31" endline="54">UILib::Application::ResizeWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a8c8317454daf49675760c4facd0e865c" compoundref="_resize_window_use_case_8h" startline="31" endline="54">UILib::Application::ResizeWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a80ce8e79a5f7de8862bc3d66307e5c2d" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -68,8 +68,8 @@
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="23" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="23" bodyend="27"/>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" compoundref="_position_8h" startline="20" endline="20">UILib::Domain::Position&lt; T &gt;::x</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" compoundref="_position_8h" startline="21" endline="21">UILib::Domain::Position&lt; T &gt;::y</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" compoundref="_position_8h" startline="23" endline="23">UILib::Domain::Position&lt; T &gt;::x</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" compoundref="_position_8h" startline="24" endline="24">UILib::Domain::Position&lt; T &gt;::y</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a4520df61cb342971d92d8f5d50635072" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>bool</type>
@@ -90,7 +90,7 @@
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="29" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="29" bodyend="31"/>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="52" endline="52">UILib::Domain::Window::is_visible</references>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1aedce3a3492256b16b2389899fab46bf2" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1a915f6d3427b497ee90aefe18b3cf2b0b" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
       </memberdef>
     </sectiondef>
     <briefdescription>

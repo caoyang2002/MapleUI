@@ -40,9 +40,10 @@ var NAVTREE =
       [ "类索引", "classes.html", null ],
       [ "类继承关系", "hierarchy.html", "hierarchy" ],
       [ "类成员", "functions.html", [
-        [ "全部", "functions.html", null ],
+        [ "全部", "functions.html", "functions_dup" ],
         [ "函数", "functions_func.html", null ],
-        [ "变量", "functions_vars.html", null ]
+        [ "变量", "functions_vars.html", null ],
+        [ "类型定义", "functions_type.html", null ]
       ] ]
     ] ],
     [ "文件", "files.html", [
@@ -54,8 +55,9 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "_close_window_use_case_8h.html",
-"class_u_i_lib_1_1_domain_1_1_window.html#a3db274bec45828a3cc9053f8b8f42517",
-"struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base.html"
+"class_u_i_lib_1_1_domain_1_1_position.html#a8bd62e9b5092a24e9e5bf218e9eadf57",
+"dir_63b9cd977333a771089607cb366d998b.html",
+"struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event.html#afee6ac8a32a3dfafd3e785e4c48c1eb2"
 ];
 
 var SYNCONMSG = '点击 关闭 面板同步';

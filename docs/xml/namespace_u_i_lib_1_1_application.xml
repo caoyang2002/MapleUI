@@ -7,6 +7,7 @@
     <innerclass refid="class_u_i_lib_1_1_application_1_1_create_window_use_case" prot="public">UILib::Application::CreateWindowUseCase</innerclass>
     <innerclass refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case" prot="public">UILib::Application::ResizeWindowUseCase</innerclass>
     <innerclass refid="class_u_i_lib_1_1_application_1_1_show_window_use_case" prot="public">UILib::Application::ShowWindowUseCase</innerclass>
+    <innernamespace refid="namespace_u_i_lib_1_1_application_1_1_services">UILib::Application::Services</innernamespace>
     <briefdescription>
     </briefdescription>
     <detaileddescription>

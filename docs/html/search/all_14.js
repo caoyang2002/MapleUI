@@ -1,5 +1,22 @@
 var searchData=
 [
-  ['x_0',['x',['../struct_u_i_lib_1_1_application_1_1_window_d_t_o.html#accc6c807ee536b2d5cef51f85298e83d',1,'UILib::Application::WindowDTO::x'],['../class_u_i_lib_1_1_domain_1_1_rectangle.html#ad86add8b196d9be9ddb8c3fc54621f12',1,'UILib::Domain::Rectangle::x()'],['../class_u_i_lib_1_1_domain_1_1_position.html#a8fa2eee1af7fe806bfa15dff1e788a26',1,'UILib::Domain::Position::x() const noexcept']]],
-  ['x_5f_1',['x_',['../class_u_i_lib_1_1_domain_1_1_position.html#a15f9b822cc0c8d082dd820a1e4a157f5',1,'UILib::Domain::Position']]]
+  ['u_0',['U',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda4c614360da93c0a041b22e537de151eb',1,'UILib::Domain::Events']]],
+  ['uifacade_1',['UIFacade',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html',1,'UILib::Presentation::UIFacade'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#adc75cdb8b18ee9a8bdd1bef758a73c1a',1,'UILib::Presentation::UIFacade::UIFacade()']]],
+  ['uifacade_2ecpp_2',['UIFacade.cpp',['../_u_i_facade_8cpp.html',1,'']]],
+  ['uifacade_2eh_3',['UIFacade.h',['../_u_i_facade_8h.html',1,'']]],
+  ['uilib_4',['UILib',['../namespace_u_i_lib.html',1,'']]],
+  ['uilib_3a_3aapplication_5',['Application',['../namespace_u_i_lib_1_1_application.html',1,'UILib']]],
+  ['uilib_3a_3aapplication_3a_3aservices_6',['Services',['../namespace_u_i_lib_1_1_application_1_1_services.html',1,'UILib::Application']]],
+  ['uilib_3a_3adomain_7',['Domain',['../namespace_u_i_lib_1_1_domain.html',1,'UILib']]],
+  ['uilib_3a_3adomain_3a_3aentities_8',['Entities',['../namespace_u_i_lib_1_1_domain_1_1_entities.html',1,'UILib::Domain']]],
+  ['uilib_3a_3adomain_3a_3aevents_9',['Events',['../namespace_u_i_lib_1_1_domain_1_1_events.html',1,'UILib::Domain']]],
+  ['uilib_3a_3adomain_3a_3aservices_10',['Services',['../namespace_u_i_lib_1_1_domain_1_1_services.html',1,'UILib::Domain']]],
+  ['uilib_3a_3ainfrastructure_11',['Infrastructure',['../namespace_u_i_lib_1_1_infrastructure.html',1,'UILib']]],
+  ['uilib_3a_3apresentation_12',['Presentation',['../namespace_u_i_lib_1_1_presentation.html',1,'UILib']]],
+  ['unexpected_13',['unexpected',['../namespace_u_i_lib_1_1_domain.html#a49e30d230d90602a5c3a4c465b925ca9',1,'UILib::Domain']]],
+  ['unexpected_5fvoid_14',['unexpected_void',['../namespace_u_i_lib_1_1_domain.html#a0a229a84d6136774d40a99e4a50d979f',1,'UILib::Domain']]],
+  ['unicode_5fchar_15',['unicode_char',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html#ad156f00c64aac94b675fb60cb1c1f21b',1,'UILib::Domain::Events::KeyPressedEvent']]],
+  ['unknown_16',['Unknown',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda88183b946cc5f0e8c96b2e66e1c74a7e',1,'UILib::Domain::Events']]],
+  ['unregister_5faction_17',['unregister_action',['../class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler.html#a63e525aa23abe1f336e5ca7800155f96',1,'UILib::Application::Services::KeyActionHandler']]],
+  ['up_18',['Up',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa',1,'UILib::Domain::Events']]]
 ];

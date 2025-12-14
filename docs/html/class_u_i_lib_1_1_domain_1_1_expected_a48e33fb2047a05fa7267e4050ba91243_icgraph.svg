@@ -32,7 +32,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae1435d3697f23976704ec0de938f072f" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a5bc8cfc5872fe3e2c370ef9a819e6cbb" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="288.5,-422.5 156.25,-422.5 156.25,-392 288.5,-392 288.5,-422.5"/>
 <text xml:space="preserve" text-anchor="start" x="164.25" y="-409" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Presentation</text>
 <text xml:space="preserve" text-anchor="middle" x="222.38" y="-397.75" font-family="Helvetica,sans-Serif" font-size="10.00">::UIFacade::close_window</text>
@@ -165,7 +165,7 @@
 <!-- Node10 -->
 <g id="Node000010" class="node">
 <title>Node10</title>
-<g id="a_Node000010"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a589d8431a1d52622eb08727ece34436c" target="_top" xlink:title=" ">
+<g id="a_Node000010"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a579cd707e528f606d1d4fd300999b475" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="290,-79.5 154.75,-79.5 154.75,-49 290,-49 290,-79.5"/>
 <text xml:space="preserve" text-anchor="start" x="162.75" y="-66" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Presentation</text>
 <text xml:space="preserve" text-anchor="middle" x="222.38" y="-54.75" font-family="Helvetica,sans-Serif" font-size="10.00">::UIFacade::resize_window</text>
@@ -184,7 +184,7 @@
 <!-- Node11 -->
 <g id="Node000011" class="node">
 <title>Node11</title>
-<g id="a_Node000011"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a985a71995426a2f6b6267f5a517d7afc" target="_top" xlink:title=" ">
+<g id="a_Node000011"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a7e36dfa8d4e1464573d4d7b5ec57b6e1" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="288.5,-30.5 156.25,-30.5 156.25,0 288.5,0 288.5,-30.5"/>
 <text xml:space="preserve" text-anchor="start" x="164.25" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Presentation</text>
 <text xml:space="preserve" text-anchor="middle" x="222.38" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">::UIFacade::show_window</text>

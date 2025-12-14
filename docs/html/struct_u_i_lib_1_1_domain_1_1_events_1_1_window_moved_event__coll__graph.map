@@ -1,7 +1,7 @@
 <map id="UILib::Domain::Events::WindowMovedEvent" name="UILib::Domain::Events::WindowMovedEvent">
-<area shape="rect" id="Node000001" title=" " alt="" coords="108,137,263,178"/>
-<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_window_id.html" title=" " alt="" coords="5,13,177,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="111,50,174,135,169,139,107,53"/>
-<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_position.html" title=" " alt="" coords="200,5,360,46"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="265,61,229,115,208,139,204,135,225,112,260,58"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="98,137,252,178"/>
+<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id.html" title=" " alt="" coords="5,5,163,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,57,163,135,159,138,104,60"/>
+<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_position.html" title=" " alt="" coords="186,5,347,46"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="253,61,219,115,198,139,194,135,215,112,248,59"/>
 </map>

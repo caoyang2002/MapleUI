@@ -5,8 +5,9 @@
 #include <cstdint>
 #include <atomic>
 #include <compare>
+#include <type_traits>
 
-namespace UILib::Domain {
+namespace UILib::Domain::Entities {
 
 class WindowId {
 private:
@@ -19,8 +20,35 @@ public:
 
     [[nodiscard]] uint64_t value() const noexcept { return id_; }
 
-    bool operator==(const WindowId&) const = default;
+#if __cplusplus >= 202002L && (!defined(_MSC_VER) || _MSC_VER >= 1929)
+    // C++20 三路比较运算符
     auto operator<=>(const WindowId&) const = default;
+#else
+    // C++17 及以下的传统实现
+    bool operator==(const WindowId& other) const noexcept {
+        return id_ == other.id_;
+    }
+    
+    bool operator!=(const WindowId& other) const noexcept {
+        return id_ != other.id_;
+    }
+    
+    bool operator<(const WindowId& other) const noexcept {
+        return id_ < other.id_;
+    }
+    
+    bool operator<=(const WindowId& other) const noexcept {
+        return id_ <= other.id_;
+    }
+    
+    bool operator>(const WindowId& other) const noexcept {
+        return id_ > other.id_;
+    }
+    
+    bool operator>=(const WindowId& other) const noexcept {
+        return id_ >= other.id_;
+    }
+#endif
 };
 
 } // namespace UILib::Domain

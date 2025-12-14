@@ -4,9 +4,9 @@
     <compoundname>UILib::Domain::Events::WindowFocusEvent</compoundname>
     <includes refid="_window_event_8h" local="no">WindowEvent.h</includes>
     <sectiondef kind="public-attrib">
-      <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ac3f2da4632c108a8321888bade2afc4e" prot="public" static="no" mutable="no">
-        <type><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">WindowId</ref></type>
-        <definition>WindowId UILib::Domain::Events::WindowFocusEvent::window_id</definition>
+      <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ad47f18ecd37b39295c65490064ee72e9" prot="public" static="no" mutable="no">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">UILib::Domain::Entities::WindowId</ref></type>
+        <definition>UILib::Domain::Entities::WindowId UILib::Domain::Events::WindowFocusEvent::window_id</definition>
         <argsstring></argsstring>
         <name>window_id</name>
         <qualifiedname>UILib::Domain::Events::WindowFocusEvent::window_id</qualifiedname>
@@ -16,7 +16,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="50" column="14" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="50" bodyend="-1"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="50" column="40" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="50" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1a0bde9e1ee8231c5f4780f04bea3ea088" prot="public" static="no" mutable="no">
         <type>bool</type>
@@ -38,6 +38,10 @@
     <detaileddescription>
     </detaileddescription>
     <collaborationgraph>
+      <node id="2">
+        <label>UILib::Domain::Entities::WindowId</label>
+        <link refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id"/>
+      </node>
       <node id="1">
         <label>UILib::Domain::Events::WindowFocusEvent</label>
         <link refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event"/>
@@ -45,15 +49,11 @@
           <edgelabel>window_id</edgelabel>
         </childnode>
       </node>
-      <node id="2">
-        <label>UILib::Domain::WindowId</label>
-        <link refid="class_u_i_lib_1_1_domain_1_1_window_id"/>
-      </node>
     </collaborationgraph>
     <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="49" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="49" bodyend="52"/>
     <listofallmembers>
       <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1a0bde9e1ee8231c5f4780f04bea3ea088" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowFocusEvent</scope><name>gained</name></member>
-      <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ac3f2da4632c108a8321888bade2afc4e" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowFocusEvent</scope><name>window_id</name></member>
+      <member refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event_1ad47f18ecd37b39295c65490064ee72e9" prot="public" virt="non-virtual"><scope>UILib::Domain::Events::WindowFocusEvent</scope><name>window_id</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

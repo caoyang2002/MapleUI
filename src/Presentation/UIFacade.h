@@ -36,13 +36,13 @@ public:
     create_and_show_window(const Application::WindowDTO& dto);
 
     Domain::Expected<void, std::string>
-    show_window(const Domain::WindowId& id);
+    show_window(const Domain::Entities::WindowId& id);
 
     Domain::Expected<void, std::string>
-    close_window(const Domain::WindowId& id);
+    close_window(const Domain::Entities::WindowId& id);
 
     Domain::Expected<void, std::string>
-    resize_window(const Domain::WindowId& id, int width, int height);
+    resize_window(const Domain::Entities::WindowId& id, int width, int height);
 
     std::vector<std::shared_ptr<Domain::Window>> all_windows();
 

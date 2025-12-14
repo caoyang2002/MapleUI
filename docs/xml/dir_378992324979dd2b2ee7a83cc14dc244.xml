@@ -3,6 +3,7 @@
   <compounddef id="dir_378992324979dd2b2ee7a83cc14dc244" kind="dir">
     <compoundname>/Users/simons/Documents/Github/MapleUI/src/Application</compoundname>
     <innerdir refid="dir_34c8b781bfdad6570a48ef56c85f3c31">/Users/simons/Documents/Github/MapleUI/src/Application/DTOs</innerdir>
+    <innerdir refid="dir_63b9cd977333a771089607cb366d998b">/Users/simons/Documents/Github/MapleUI/src/Application/Services</innerdir>
     <innerdir refid="dir_e38d45ccf268fafa86fea4a8ecac3a99">/Users/simons/Documents/Github/MapleUI/src/Application/UseCases</innerdir>
     <briefdescription>
     </briefdescription>

@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['maximize_0',['maximize',['../class_u_i_lib_1_1_domain_1_1_window.html#a3db274bec45828a3cc9053f8b8f42517',1,'UILib::Domain::Window']]],
-  ['minimize_1',['minimize',['../class_u_i_lib_1_1_domain_1_1_window.html#a61a6a85211d5d4c301d222c0a9e32c6d',1,'UILib::Domain::Window']]],
-  ['move_2',['move',['../class_u_i_lib_1_1_domain_1_1_window.html#a49142a1fd226d4e9263508d8e40b045d',1,'UILib::Domain::Window']]],
-  ['move_5fwindow_3',['move_window',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a9007543c73b4bf9b55193fa12b99f1bb',1,'UILib::Infrastructure::IWindowPlatform']]]
+  ['id_0',['id',['../class_u_i_lib_1_1_domain_1_1_window.html#aad9c34a5df08f1b55400d8c53d3dd352',1,'UILib::Domain::Window']]],
+  ['is_5fclosed_1',['is_closed',['../class_u_i_lib_1_1_domain_1_1_window.html#a3d0f9c9b091f98e350c910dc81735896',1,'UILib::Domain::Window']]],
+  ['is_5fvisible_2',['is_visible',['../class_u_i_lib_1_1_domain_1_1_window.html#a13c40ded25c33844c6eacc7d59c6c2c5',1,'UILib::Domain::Window']]]
 ];

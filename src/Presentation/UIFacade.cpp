@@ -67,7 +67,7 @@ UIFacade::create_and_show_window(const Application::WindowDTO& dto) {
 }
 
 Domain::Expected<void, std::string>
-UIFacade::show_window(const Domain::WindowId& id) {
+UIFacade::show_window(const Domain::Entities::WindowId& id) {
     std::cout << "[UIFacade] show_window called for ID: " << id.value() << std::endl;
     auto result = show_window_use_case_->execute(id);
     std::cout << "[UIFacade] show_window result: "
@@ -79,13 +79,13 @@ UIFacade::show_window(const Domain::WindowId& id) {
 }
 
 Domain::Expected<void, std::string>
-UIFacade::close_window(const Domain::WindowId& id) {
+UIFacade::close_window(const Domain::Entities::WindowId& id) {
     std::cout << "[UIFacade] close_window called for ID: " << id.value() << std::endl;
     return close_window_use_case_->execute(id);
 }
 
 Domain::Expected<void, std::string>
-UIFacade::resize_window(const Domain::WindowId& id, int width, int height) {
+UIFacade::resize_window(const Domain::Entities::WindowId& id, int width, int height) {
     std::cout << "[UIFacade] resize_window called for ID: " << id.value() << std::endl;
     try {
         return resize_window_use_case_->execute(

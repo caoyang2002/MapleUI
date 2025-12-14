@@ -24,7 +24,7 @@ enum class WindowState {
 
 class Window {
 private:
-    WindowId id_;
+    Entities::WindowId id_;
     WindowTitle title_;
     WindowRectangle bounds_;
     WindowState state_;
@@ -41,7 +41,7 @@ public:
     {}
 
     // 身份标识
-    [[nodiscard]] const WindowId& id() const noexcept { return id_; }
+    [[nodiscard]] const Entities::WindowId& id() const noexcept { return id_; }
 
     // 属性访问
     [[nodiscard]] const WindowTitle& title() const noexcept { return title_; }

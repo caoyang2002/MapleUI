@@ -25,29 +25,29 @@ enum class EventType {
 };
 
 struct WindowCreatedEvent {
-    WindowId window_id;
+    UILib::Domain::Entities::WindowId  window_id;
     WindowSize size;
     WindowPosition position;
 };
 
 struct WindowClosedEvent {
-    WindowId window_id;
+    UILib::Domain::Entities::WindowId  window_id;
 };
 
 struct WindowResizedEvent {
-    WindowId window_id;
+    UILib::Domain::Entities::WindowId  window_id;
     WindowSize old_size;
     WindowSize new_size;
 };
 
 struct WindowMovedEvent {
-    WindowId window_id;
+    UILib::Domain::Entities::WindowId window_id;
     WindowPosition old_position;
     WindowPosition new_position;
 };
 
 struct WindowFocusEvent {
-    WindowId window_id;
+    UILib::Domain::Entities::WindowId  window_id;
     bool gained;
 };
 

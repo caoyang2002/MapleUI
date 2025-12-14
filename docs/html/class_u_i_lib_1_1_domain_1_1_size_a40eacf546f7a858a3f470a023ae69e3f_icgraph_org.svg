@@ -40,7 +40,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a29bdc8bd9b0b737bc34ac130a0467136" target="_top" xlink:title=" ">
+<g id="a_Node000003"><a xlink:href="class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a8c8317454daf49675760c4facd0e865c" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="129.25,-41.75 0,-41.75 0,0 129.25,0 129.25,-41.75"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-28.25" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Application</text>
 <text xml:space="preserve" text-anchor="start" x="8" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">::ResizeWindowUseCase</text>

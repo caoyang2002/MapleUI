@@ -9,10 +9,10 @@
     <includes local="no">algorithm</includes>
     <includedby refid="_window_8h" local="yes">/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h</includedby>
     <incdepgraph>
-      <node id="10">
+      <node id="11">
         <label>../Common/Concepts.h</label>
         <link refid="_concepts_8h"/>
-        <childnode refid="11" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
       </node>
       <node id="5">
@@ -24,19 +24,21 @@
         </childnode>
         <childnode refid="8" relation="include">
         </childnode>
+        <childnode refid="9" relation="include">
+        </childnode>
       </node>
       <node id="1">
         <label>/Users/simons/Documents/Github/MapleUI/src/Domain/Events/EventDispatcher.h</label>
         <link refid="_event_dispatcher_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
+        <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="15" relation="include">
+        <childnode refid="17" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
-        <childnode refid="16" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -48,26 +50,30 @@
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="14">
+        <label>../ValueObjects/Position.h</label>
+        <link refid="_position_8h"/>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
         <childnode refid="9" relation="include">
+        </childnode>
+      </node>
+      <node id="10">
+        <label>../ValueObjects/Size.h</label>
+        <link refid="_size_8h"/>
+        <childnode refid="11" relation="include">
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
       </node>
-      <node id="13">
-        <label>../ValueObjects/Position.h</label>
-        <link refid="_position_8h"/>
-        <childnode refid="10" relation="include">
-        </childnode>
-      </node>
-      <node id="9">
-        <label>../ValueObjects/Size.h</label>
-        <link refid="_size_8h"/>
-        <childnode refid="10" relation="include">
-        </childnode>
-        <childnode refid="12" relation="include">
-        </childnode>
-      </node>
-      <node id="16">
+      <node id="18">
         <label>algorithm</label>
       </node>
       <node id="7">
@@ -76,25 +82,31 @@
       <node id="8">
         <label>compare</label>
       </node>
-      <node id="11">
+      <node id="12">
         <label>concepts</label>
       </node>
       <node id="6">
         <label>cstdint</label>
       </node>
-      <node id="14">
+      <node id="16">
         <label>functional</label>
       </node>
       <node id="4">
         <label>memory</label>
       </node>
-      <node id="12">
+      <node id="13">
         <label>stdexcept</label>
+      </node>
+      <node id="15">
+        <label>string</label>
+      </node>
+      <node id="9">
+        <label>type_traits</label>
       </node>
       <node id="3">
         <label>variant</label>
       </node>
-      <node id="15">
+      <node id="17">
         <label>vector</label>
       </node>
     </incdepgraph>
@@ -251,7 +263,7 @@
 <codeline lineno="26" refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler" refkind="compound"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">struct<sp/></highlight><highlight class="normal"><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" kindref="member">TypedHandler</ref><sp/>:<sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_handler_base" kindref="compound">HandlerBase</ref><sp/>{</highlight></codeline>
 <codeline lineno="27" refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1aa8b9b7a38c2ff30f1df1afe397cfb167" kindref="member">EventHandler&lt;Event&gt;</ref><sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" kindref="member">handler</ref>;</highlight></codeline>
 <codeline lineno="28"><highlight class="normal"></highlight></codeline>
-<codeline lineno="29" refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" kindref="member">TypedHandler</ref>(<ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1aa8b9b7a38c2ff30f1df1afe397cfb167" kindref="member">EventHandler&lt;Event&gt;</ref><sp/>h)<sp/>:<sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" kindref="member">handler</ref>(std::move(h))<sp/>{}</highlight></codeline>
+<codeline lineno="29" refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">explicit</highlight><highlight class="normal"><sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a55720d7e45216846e98a1cf75016856b" kindref="member">TypedHandler</ref>(<ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1aa8b9b7a38c2ff30f1df1afe397cfb167" kindref="member">EventHandler&lt;Event&gt;</ref><sp/>h)<sp/>:<sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a7d86a6160bcf10138ba9e121cb47dcb5" kindref="member">handler</ref>(<ref refid="namespacestd" kindref="compound">std</ref>::move(h))<sp/>{}</highlight></codeline>
 <codeline lineno="30"><highlight class="normal"></highlight></codeline>
 <codeline lineno="31" refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a49bcca56b1b13563689881882d10bd69" refkind="member"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordtype">void</highlight><highlight class="normal"><sp/><ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler_1a49bcca56b1b13563689881882d10bd69" kindref="member">dispatch</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a2787c6428e00050faed07e9b4f85e2f1" kindref="member">WindowEvent</ref>&amp;<sp/>event)</highlight><highlight class="keyword"><sp/>override<sp/></highlight><highlight class="normal">{</highlight></codeline>
 <codeline lineno="32"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(</highlight><highlight class="keyword">auto</highlight><highlight class="normal">*<sp/>typed_event<sp/>=<sp/>std::get_if&lt;Event&gt;(&amp;event))<sp/>{</highlight></codeline>

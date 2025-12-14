@@ -28,7 +28,7 @@ public:
     {}
 
     Domain::Expected<void, std::string>
-    execute(const Domain::WindowId& window_id, Domain::WindowSize new_size) {
+    execute(const Domain::Entities::WindowId& window_id, Domain::WindowSize new_size) {
         auto record = repository_->find_by_id(window_id);
         if (!record) {
             return Domain::unexpected_void<std::string>("Window not found");

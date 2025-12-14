@@ -23,7 +23,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="14" column="7" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="14" bodyend="-1"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="15" column="7" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="15" bodyend="-1"/>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_position_1a06c58b815f045419566d90de7b7be02b" prot="private" static="no" mutable="no">
         <type>T</type>
@@ -37,10 +37,33 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="15" column="7" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="15" bodyend="-1"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="16" column="7" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="16" bodyend="-1"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>constexpr</type>
+        <definition>UILib::Domain::Position&lt; T &gt;::Position</definition>
+        <argsstring>()</argsstring>
+        <name>Position</name>
+        <qualifiedname>UILib::Domain::Position::Position</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="19" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="19" bodyend="19"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a3b560b53f64a6e802f6e489140070a19" compoundref="_position_8h" startline="122" endline="124">UILib::Domain::Position&lt; int &gt;::from_tuple</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a0f62c4cf8ac87cf4343f855ab59d94d0" compoundref="_position_8h" startline="117" endline="119">UILib::Domain::Position&lt; int &gt;::one</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a54ee666c165e4a2d12b2153cb5a6f380" compoundref="_position_8h" startline="44" endline="46">UILib::Domain::Position&lt; int &gt;::operator*</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a5a1a3f1ddad6357f80c01d4c75ca7bad" compoundref="_position_8h" startline="36" endline="38">UILib::Domain::Position&lt; int &gt;::operator+</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a6dd9fd536d0c8de3628778d36d4f2852" compoundref="_position_8h" startline="40" endline="42">UILib::Domain::Position&lt; int &gt;::operator-</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a2dee281525d464f286119985bd4b86fa" compoundref="_position_8h" startline="48" endline="50">UILib::Domain::Position&lt; int &gt;::operator/</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1aad6324c30794deed0cdb4eebfb9b4316" compoundref="_position_8h" startline="27" endline="29">UILib::Domain::Position&lt; int &gt;::with_x</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1ae4779cdf4da800169672777592803411" compoundref="_position_8h" startline="31" endline="33">UILib::Domain::Position&lt; int &gt;::with_y</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_position_1a57b127f57f29513760bd39bfcd14dd41" compoundref="_position_8h" startline="113" endline="115">UILib::Domain::Position&lt; int &gt;::zero</referencedby>
+      </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" prot="public" static="no" constexpr="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>constexpr</type>
         <definition>UILib::Domain::Position&lt; T &gt;::Position</definition>
@@ -61,9 +84,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="18" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="18" bodyend="18"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="20" column="15" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="20" bodyend="20"/>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>T</type>
         <definition>T UILib::Domain::Position&lt; T &gt;::x</definition>
         <argsstring>() const noexcept</argsstring>
@@ -75,10 +98,10 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="20" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="20" bodyend="20"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="23" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="23" bodyend="23"/>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a80ce8e79a5f7de8862bc3d66307e5c2d" compoundref="_window_service_8h" startline="23" endline="27">UILib::Domain::Services::WindowService::can_move</referencedby>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>T</type>
         <definition>T UILib::Domain::Position&lt; T &gt;::y</definition>
         <argsstring>() const noexcept</argsstring>
@@ -90,17 +113,125 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="21" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="21" bodyend="21"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="24" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="24" bodyend="24"/>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a80ce8e79a5f7de8862bc3d66307e5c2d" compoundref="_window_service_8h" startline="23" endline="27">UILib::Domain::Services::WindowService::can_move</referencedby>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a37b78bbcbc5be7a0d91581338faa95b8" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1aad6324c30794deed0cdb4eebfb9b4316" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::with_x</definition>
+        <argsstring>(T new_x) const noexcept</argsstring>
+        <name>with_x</name>
+        <qualifiedname>UILib::Domain::Position::with_x</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>new_x</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="27" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="27" bodyend="29"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1ae4779cdf4da800169672777592803411" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::with_y</definition>
+        <argsstring>(T new_y) const noexcept</argsstring>
+        <name>with_y</name>
+        <qualifiedname>UILib::Domain::Position::with_y</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>new_y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="31" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="31" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a5a1a3f1ddad6357f80c01d4c75ca7bad" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::operator+</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator+</name>
+        <qualifiedname>UILib::Domain::Position::operator+</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="36" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="36" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a6dd9fd536d0c8de3628778d36d4f2852" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::operator-</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator-</name>
+        <qualifiedname>UILib::Domain::Position::operator-</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="40" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="40" bodyend="42"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a54ee666c165e4a2d12b2153cb5a6f380" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::operator*</definition>
+        <argsstring>(T scalar) const noexcept</argsstring>
+        <name>operator*</name>
+        <qualifiedname>UILib::Domain::Position::operator*</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="44" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="44" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a2dee281525d464f286119985bd4b86fa" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>Position UILib::Domain::Position&lt; T &gt;::operator/</definition>
+        <argsstring>(T scalar) const noexcept</argsstring>
+        <name>operator/</name>
+        <qualifiedname>UILib::Domain::Position::operator/</qualifiedname>
+        <param>
+          <type>T</type>
+          <declname>scalar</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="48" column="25" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="48" bodyend="50"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a37b78bbcbc5be7a0d91581338faa95b8" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
         <type>bool</type>
         <definition>bool UILib::Domain::Position&lt; T &gt;::operator==</definition>
         <argsstring>(const Position &amp;) const =default</argsstring>
         <name>operator==</name>
         <qualifiedname>UILib::Domain::Position::operator==</qualifiedname>
         <param>
-          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" kindref="member">Position</ref> &amp;</type>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
         </param>
         <briefdescription>
         </briefdescription>
@@ -108,16 +239,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="23" column="20"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="53" column="21"/>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1added619800a134fbe97dda3dae1340c2" prot="public" static="no" constexpr="yes" const="yes" explicit="no" inline="no" virt="non-virtual">
-        <type>auto</type>
-        <definition>auto UILib::Domain::Position&lt; T &gt;::operator&lt;=&gt;</definition>
-        <argsstring>(const Position &amp;) const =default</argsstring>
-        <name>operator&lt;=&gt;</name>
-        <qualifiedname>UILib::Domain::Position::operator&lt;=&gt;</qualifiedname>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1ab80595dc5090e52b40217f57c0f53282" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Position&lt; T &gt;::operator!=</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator!=</name>
+        <qualifiedname>UILib::Domain::Position::operator!=</qualifiedname>
         <param>
-          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" kindref="member">Position</ref> &amp;</type>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
         </param>
         <briefdescription>
         </briefdescription>
@@ -125,7 +257,206 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="24" column="15"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="59" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="59" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a9cee9db4621eb632eeccd9079ee5f4c2" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Position&lt; T &gt;::operator&lt;</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator&lt;</name>
+        <qualifiedname>UILib::Domain::Position::operator&lt;</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="63" column="16" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="63" bodyend="65"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1af18a6b9ca35703a225c1060eb00dc27f" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Position&lt; T &gt;::operator&lt;=</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator&lt;=</name>
+        <qualifiedname>UILib::Domain::Position::operator&lt;=</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="67" column="16" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="67" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1ad1790c3061471c87c193bcaff29f3fad" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Position&lt; T &gt;::operator&gt;</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator&gt;</name>
+        <qualifiedname>UILib::Domain::Position::operator&gt;</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="71" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="71" bodyend="73"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a2bedf27d213fa444939f3179122e2464" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Position&lt; T &gt;::operator&gt;=</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>operator&gt;=</name>
+        <qualifiedname>UILib::Domain::Position::operator&gt;=</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="75" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="75" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a1d230fc216018078d90ee29eb6d269ff" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Position&lt; T &gt;::dot</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>dot</name>
+        <qualifiedname>UILib::Domain::Position::dot</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="81" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="81" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1acc2de2caca8960ce8df50f74fdcfda2b" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Position&lt; T &gt;::length_squared</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>length_squared</name>
+        <qualifiedname>UILib::Domain::Position::length_squared</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="86" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="86" bodyend="88"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a6bbe59f9a5d95d7e4f1f7adca8e71712" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>T</type>
+        <definition>T UILib::Domain::Position&lt; T &gt;::distance_squared</definition>
+        <argsstring>(const Position &amp;other) const noexcept</argsstring>
+        <name>distance_squared</name>
+        <qualifiedname>UILib::Domain::Position::distance_squared</qualifiedname>
+        <param>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref> &amp;</type>
+          <declname>other</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="91" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="91" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a204a25747201a23986c0ba3dd99a7a9d" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string UILib::Domain::Position&lt; T &gt;::to_string</definition>
+        <argsstring>() const</argsstring>
+        <name>to_string</name>
+        <qualifiedname>UILib::Domain::Position::to_string</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="98" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="98" bodyend="110"/>
+        <referencedby refid="namespace_u_i_lib_1_1_domain_1a516c8e70015ce2048e3dc0866d2b1520" compoundref="_position_8h" startline="140" endline="142">UILib::Domain::operator&lt;&lt;</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1af0929fc0559fc7c98b4fe97cc5d8fad1" prot="public" static="no" nodiscard="yes" constexpr="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>std::tuple&lt; T, T &gt;</type>
+        <definition>std::tuple&lt; T, T &gt; UILib::Domain::Position&lt; T &gt;::to_tuple</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>to_tuple</name>
+        <qualifiedname>UILib::Domain::Position::to_tuple</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="127" column="27" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="127" bodyend="129"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a57b127f57f29513760bd39bfcd14dd41" prot="public" static="yes" nodiscard="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>static constexpr Position UILib::Domain::Position&lt; T &gt;::zero</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>zero</name>
+        <qualifiedname>UILib::Domain::Position::zero</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="113" column="32" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="113" bodyend="115"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a0f62c4cf8ac87cf4343f855ab59d94d0" prot="public" static="yes" nodiscard="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>static constexpr Position UILib::Domain::Position&lt; T &gt;::one</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>one</name>
+        <qualifiedname>UILib::Domain::Position::one</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="117" column="32" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="117" bodyend="119"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_position_1a3b560b53f64a6e802f6e489140070a19" prot="public" static="yes" nodiscard="yes" constexpr="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type><ref refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" kindref="member">Position</ref></type>
+        <definition>static constexpr Position UILib::Domain::Position&lt; T &gt;::from_tuple</definition>
+        <argsstring>(std::tuple&lt; T, T &gt; tuple) noexcept</argsstring>
+        <name>from_tuple</name>
+        <qualifiedname>UILib::Domain::Position::from_tuple</qualifiedname>
+        <param>
+          <type>std::tuple&lt; T, T &gt;</type>
+          <declname>tuple</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="122" column="32" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="122" bodyend="124"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
@@ -145,15 +476,34 @@
         </childnode>
       </node>
     </collaborationgraph>
-    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="12" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="12" bodyend="25"/>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" line="13" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/ValueObjects/Position.h" bodystart="13" bodyend="130"/>
     <listofallmembers>
-      <member refid="class_u_i_lib_1_1_domain_1_1_position_1added619800a134fbe97dda3dae1340c2" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator&lt;=&gt;</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a6bbe59f9a5d95d7e4f1f7adca8e71712" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>distance_squared</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a1d230fc216018078d90ee29eb6d269ff" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>dot</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a3b560b53f64a6e802f6e489140070a19" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>from_tuple</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1acc2de2caca8960ce8df50f74fdcfda2b" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>length_squared</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a0f62c4cf8ac87cf4343f855ab59d94d0" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>one</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1ab80595dc5090e52b40217f57c0f53282" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator!=</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a54ee666c165e4a2d12b2153cb5a6f380" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator*</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a5a1a3f1ddad6357f80c01d4c75ca7bad" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator+</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a6dd9fd536d0c8de3628778d36d4f2852" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator-</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a2dee281525d464f286119985bd4b86fa" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator/</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a9cee9db4621eb632eeccd9079ee5f4c2" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator&lt;</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1af18a6b9ca35703a225c1060eb00dc27f" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator&lt;=</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a37b78bbcbc5be7a0d91581338faa95b8" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator==</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1ad1790c3061471c87c193bcaff29f3fad" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator&gt;</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a2bedf27d213fa444939f3179122e2464" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>operator&gt;=</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1adfd0032104d1d878a56f19ead63c8971" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>Position</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8190cc0119c722dc22af8b1470175aee" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>Position</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a204a25747201a23986c0ba3dd99a7a9d" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>to_string</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1af0929fc0559fc7c98b4fe97cc5d8fad1" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>to_tuple</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1aad6324c30794deed0cdb4eebfb9b4316" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>with_x</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1ae4779cdf4da800169672777592803411" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>with_y</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>x</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a15f9b822cc0c8d082dd820a1e4a157f5" prot="private" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>x_</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>y</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_position_1a06c58b815f045419566d90de7b7be02b" prot="private" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>y_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_position_1a57b127f57f29513760bd39bfcd14dd41" prot="public" virt="non-virtual"><scope>UILib::Domain::Position</scope><name>zero</name></member>
     </listofallmembers>
   </compounddef>
 </doxygen>

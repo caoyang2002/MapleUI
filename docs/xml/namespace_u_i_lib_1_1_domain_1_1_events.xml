@@ -3,12 +3,600 @@
   <compounddef id="namespace_u_i_lib_1_1_domain_1_1_events" kind="namespace" language="C++">
     <compoundname>UILib::Domain::Events</compoundname>
     <innerclass refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher" prot="public">UILib::Domain::Events::EventDispatcher</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" prot="public">UILib::Domain::Events::KeyPressedEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" prot="public">UILib::Domain::Events::KeyReleasedEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" prot="public">UILib::Domain::Events::TextInputEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" prot="public">UILib::Domain::Events::WindowCreatedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" prot="public">UILib::Domain::Events::WindowClosedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" prot="public">UILib::Domain::Events::WindowResizedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event" prot="public">UILib::Domain::Events::WindowMovedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event" prot="public">UILib::Domain::Events::WindowFocusEvent</innerclass>
     <sectiondef kind="enum">
+      <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfd" prot="public" static="no" strong="yes">
+        <type>uint32_t</type>
+        <name>Key</name>
+        <qualifiedname>UILib::Domain::Events::Key</qualifiedname>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda7fc56270e7a70fa81a5935b72eacbe29" prot="public">
+          <name>A</name>
+          <initializer>= &apos;A&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda9d5ed678fe57bcca610140957afab571" prot="public">
+          <name>B</name>
+          <initializer>= &apos;B&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0d61f8370cad1d412f80b84d143e1257" prot="public">
+          <name>C</name>
+          <initializer>= &apos;C&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf623e75af30e62bbd73d6df5b50bb7b5" prot="public">
+          <name>D</name>
+          <initializer>= &apos;D&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda3a3ea00cfc35332cedf6e5e9a32e94da" prot="public">
+          <name>E</name>
+          <initializer>= &apos;E&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda800618943025315f869e4e1f09471012" prot="public">
+          <name>F</name>
+          <initializer>= &apos;F&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdadfcf28d0734569a6a693bc8194de62bf" prot="public">
+          <name>G</name>
+          <initializer>= &apos;G&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdac1d9f50f86825a1a2302ec2449c17196" prot="public">
+          <name>H</name>
+          <initializer>= &apos;H&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdadd7536794b63bf90eccfd37f9b147d7f" prot="public">
+          <name>I</name>
+          <initializer>= &apos;I&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaff44570aca8241914870afbc310cdb85" prot="public">
+          <name>J</name>
+          <initializer>= &apos;J&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa5f3c6a11b03839d46af9fb43c97c188" prot="public">
+          <name>K</name>
+          <initializer>= &apos;K&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad20caec3b48a1eef164cb4ca81ba2587" prot="public">
+          <name>L</name>
+          <initializer>= &apos;L&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda69691c7bdcc3ce6d5d8a1361f22d04ac" prot="public">
+          <name>M</name>
+          <initializer>= &apos;M&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda8d9c307cb7f3c4a32822a51922d1ceaa" prot="public">
+          <name>N</name>
+          <initializer>= &apos;N&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf186217753c37b9b9f958d906208506e" prot="public">
+          <name>O</name>
+          <initializer>= &apos;O&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda44c29edb103a2872f519ad0c9a0fdaaa" prot="public">
+          <name>P</name>
+          <initializer>= &apos;P&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf09564c9ca56850d4cd6b3319e541aee" prot="public">
+          <name>Q</name>
+          <initializer>= &apos;Q&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae1e1d3d40573127e9ee0480caf1283d6" prot="public">
+          <name>R</name>
+          <initializer>= &apos;R&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5dbc98dcc983a70728bd082d1a47546e" prot="public">
+          <name>S</name>
+          <initializer>= &apos;S&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdab9ece18c950afbfa6b0fdbfa4ff731d3" prot="public">
+          <name>T</name>
+          <initializer>= &apos;T&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4c614360da93c0a041b22e537de151eb" prot="public">
+          <name>U</name>
+          <initializer>= &apos;U&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5206560a306a2e085a437fd258eb57ce" prot="public">
+          <name>V</name>
+          <initializer>= &apos;V&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda61e9c06ea9a85a5088a499df6458d276" prot="public">
+          <name>W</name>
+          <initializer>= &apos;W&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda02129bb861061d1a052c592e2dc6b383" prot="public">
+          <name>X</name>
+          <initializer>= &apos;X&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda57cec4137b614c87cb4e24a3d003a3e0" prot="public">
+          <name>Y</name>
+          <initializer>= &apos;Y&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda21c2e59531c8710156d34a3c30ac81d5" prot="public">
+          <name>Z</name>
+          <initializer>= &apos;Z&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda845787798a45b48e825e9b99a338537a" prot="public">
+          <name>Num0</name>
+          <initializer>= &apos;0&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdabacb69a042a9fdc268a672919052d1f2" prot="public">
+          <name>Num1</name>
+          <initializer>= &apos;1&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda72bd76d6e2b68a539c8d1a77b564ed72" prot="public">
+          <name>Num2</name>
+          <initializer>= &apos;2&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa3a965b443a13522aa59fbdea31d00ce" prot="public">
+          <name>Num3</name>
+          <initializer>= &apos;3&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae0af89b5f83c670e4cc584c73c4732ca" prot="public">
+          <name>Num4</name>
+          <initializer>= &apos;4&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda7e89a79bbb017bfcaff80ff820a15d8a" prot="public">
+          <name>Num5</name>
+          <initializer>= &apos;5&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0581cd1de881a0f697f3b46741fb326b" prot="public">
+          <name>Num6</name>
+          <initializer>= &apos;6&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4911ceac5c68b5a3f1499d68b27b0938" prot="public">
+          <name>Num7</name>
+          <initializer>= &apos;7&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda894e7d9b7dcced78e8007ba2d38b8dd2" prot="public">
+          <name>Num8</name>
+          <initializer>= &apos;8&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad7b1dbe22119bc7acf6e4a1afcc06e46" prot="public">
+          <name>Num9</name>
+          <initializer>= &apos;9&apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae1dffc8709f31a4987c8a88334107e89" prot="public">
+          <name>F1</name>
+          <initializer>= 0x1000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdafe5c3684dce76cdd9f7f42430868aa74" prot="public">
+          <name>F2</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4b6bf4b531770872d4328ce69bef5627" prot="public">
+          <name>F3</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae7e0e72401a9f2718ed0f39f2861d702" prot="public">
+          <name>F4</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda37f438df6a6d5ba4c17ef8ca58562f00" prot="public">
+          <name>F5</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda1faf42f2823f184eb2c9f0dffe5d73f2" prot="public">
+          <name>F6</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda47489eb597b7db34caa24b1fc78fc839" prot="public">
+          <name>F7</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4787509ad9f9d747a81a30e9dde3d4a7" prot="public">
+          <name>F8</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda892a245e287c163080b23db737d3c4c9" prot="public">
+          <name>F9</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdab213ce22ca6ad4eda8db82966b9b6e5a" prot="public">
+          <name>F10</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda643b0662422d1d0dffa3fca2e2bf28a8" prot="public">
+          <name>F11</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae902674982fc99aa343cdd94da7476c3" prot="public">
+          <name>F12</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf1851d5600eae616ee802a31ac74701b" prot="public">
+          <name>Enter</name>
+          <initializer>= 0x2000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda013ec032d3460d4be4431c6ab1f8f224" prot="public">
+          <name>Escape</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdacd7d13ceea728b08555f7c818cfb13ef" prot="public">
+          <name>Backspace</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5c6ba25104401c9ee0650230fc6ba413" prot="public">
+          <name>Tab</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad511f8439ecde36647437fbba67a4394" prot="public">
+          <name>Space</name>
+          <initializer>= &apos; &apos;</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda945d5e233cf7d6240f6b783b36a374ff" prot="public">
+          <name>Left</name>
+          <initializer>= 0x3000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda92b09c7c48c520c3c55e497875da437c" prot="public">
+          <name>Right</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa" prot="public">
+          <name>Up</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda08a38277b0309070706f6652eeae9a53" prot="public">
+          <name>Down</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda825a3d98017bab11815ad2817201324c" prot="public">
+          <name>Shift</name>
+          <initializer>= 0x4000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa1595abbb4c3a326636dd178757cd6c1" prot="public">
+          <name>Control</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa2e92861b757ab878312dd57993d60cf" prot="public">
+          <name>Alt</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0ce3266d4eb71ad50f7a90aee6d21dcd" prot="public">
+          <name>Super</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf2a6c498fb90ee345d997f888fce3b18" prot="public">
+          <name>Delete</name>
+          <initializer>= 0x5000</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda8cf04a9734132302f96da8e113e80ce5" prot="public">
+          <name>Home</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda87557f11575c0ad78e4e28abedc13b6e" prot="public">
+          <name>End</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda9b869c510c75c5827ac82e49d4340927" prot="public">
+          <name>PageUp</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaee3677bcca83ece9384b01e43952bf33" prot="public">
+          <name>PageDown</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa458be0f08b7e4ff3c0f633c100176c0" prot="public">
+          <name>Insert</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda88183b946cc5f0e8c96b2e66e1c74a7e" prot="public">
+          <name>Unknown</name>
+          <initializer>= 0xFFFF</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>键盘按键枚举 </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="17" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="17" bodyend="59"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" prot="public" static="no" strong="yes">
+        <type>uint8_t</type>
+        <name>KeyModifier</name>
+        <qualifiedname>UILib::Domain::Events::KeyModifier</qualifiedname>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea6adf97f83acf6453d4a6a4b1070f3754" prot="public">
+          <name>None</name>
+          <initializer>= 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea825a3d98017bab11815ad2817201324c" prot="public">
+          <name>Shift</name>
+          <initializer>= 1 &lt;&lt; 0</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa1595abbb4c3a326636dd178757cd6c1" prot="public">
+          <name>Control</name>
+          <initializer>= 1 &lt;&lt; 1</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa2e92861b757ab878312dd57993d60cf" prot="public">
+          <name>Alt</name>
+          <initializer>= 1 &lt;&lt; 2</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea0ce3266d4eb71ad50f7a90aee6d21dcd" prot="public">
+          <name>Super</name>
+          <initializer>= 1 &lt;&lt; 3</initializer>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>按键修饰符（可以组合） </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="64" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="64" bodyend="70"/>
+      </memberdef>
       <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142" prot="public" static="no" strong="yes">
         <type></type>
         <name>EventType</name>
@@ -124,6 +712,155 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" line="54" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/WindowEvent.h" bodystart="54" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="func">
+      <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1_1_events_1a3417343fbe3536367b0b2107516affc5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+        <definition>KeyModifier UILib::Domain::Events::operator|</definition>
+        <argsstring>(KeyModifier a, KeyModifier b)</argsstring>
+        <name>operator|</name>
+        <qualifiedname>UILib::Domain::Events::operator|</qualifiedname>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="73" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="73" bodyend="77"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1_1_events_1a80e07e72bbaf12ee59b19092d0f21cc6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+        <definition>KeyModifier UILib::Domain::Events::operator&amp;</definition>
+        <argsstring>(KeyModifier a, KeyModifier b)</argsstring>
+        <name>operator&amp;</name>
+        <qualifiedname>UILib::Domain::Events::operator&amp;</qualifiedname>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>a</declname>
+        </param>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>b</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="79" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="79" bodyend="83"/>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1_1_events_1a778dd9cc0037764f56e030082863ac46" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Events::has_modifier</definition>
+        <argsstring>(KeyModifier mods, KeyModifier check)</argsstring>
+        <name>has_modifier</name>
+        <qualifiedname>UILib::Domain::Events::has_modifier</qualifiedname>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>mods</declname>
+        </param>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>check</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="85" column="13" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="85" bodyend="87"/>
+        <referencedby refid="namespace_u_i_lib_1_1_domain_1_1_events_1a85b450d212d014373a259b0aaa255a9f" compoundref="_keyboard_event_8h" startline="185" endline="197">modifiers_to_string</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1_1_events_1aef50875018b78762170b240a0471ae31" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string UILib::Domain::Events::key_to_string</definition>
+        <argsstring>(Key key)</argsstring>
+        <name>key_to_string</name>
+        <qualifiedname>UILib::Domain::Events::key_to_string</qualifiedname>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfd" kindref="member">Key</ref></type>
+          <declname>key</declname>
+        </param>
+        <briefdescription>
+<para>将按键转换为字符串（用于调试） </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="138" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="138" bodyend="180"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda7fc56270e7a70fa81a5935b72eacbe29" compoundref="_keyboard_event_8h" startline="19">A</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa2e92861b757ab878312dd57993d60cf" compoundref="_keyboard_event_8h" startline="47">Alt</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdacd7d13ceea728b08555f7c818cfb13ef" compoundref="_keyboard_event_8h" startline="34">Backspace</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa1595abbb4c3a326636dd178757cd6c1" compoundref="_keyboard_event_8h" startline="46">Control</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf2a6c498fb90ee345d997f888fce3b18" compoundref="_keyboard_event_8h" startline="51">Delete</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda08a38277b0309070706f6652eeae9a53" compoundref="_keyboard_event_8h" startline="42">Down</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda87557f11575c0ad78e4e28abedc13b6e" compoundref="_keyboard_event_8h" startline="53">End</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaf1851d5600eae616ee802a31ac74701b" compoundref="_keyboard_event_8h" startline="32">Enter</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda013ec032d3460d4be4431c6ab1f8f224" compoundref="_keyboard_event_8h" startline="33">Escape</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae1dffc8709f31a4987c8a88334107e89" compoundref="_keyboard_event_8h" startline="29">F1</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdab213ce22ca6ad4eda8db82966b9b6e5a" compoundref="_keyboard_event_8h" startline="29">F10</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda643b0662422d1d0dffa3fca2e2bf28a8" compoundref="_keyboard_event_8h" startline="29">F11</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae902674982fc99aa343cdd94da7476c3" compoundref="_keyboard_event_8h" startline="29">F12</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdafe5c3684dce76cdd9f7f42430868aa74" compoundref="_keyboard_event_8h" startline="29">F2</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4b6bf4b531770872d4328ce69bef5627" compoundref="_keyboard_event_8h" startline="29">F3</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdae7e0e72401a9f2718ed0f39f2861d702" compoundref="_keyboard_event_8h" startline="29">F4</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda37f438df6a6d5ba4c17ef8ca58562f00" compoundref="_keyboard_event_8h" startline="29">F5</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda1faf42f2823f184eb2c9f0dffe5d73f2" compoundref="_keyboard_event_8h" startline="29">F6</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda47489eb597b7db34caa24b1fc78fc839" compoundref="_keyboard_event_8h" startline="29">F7</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda4787509ad9f9d747a81a30e9dde3d4a7" compoundref="_keyboard_event_8h" startline="29">F8</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda892a245e287c163080b23db737d3c4c9" compoundref="_keyboard_event_8h" startline="29">F9</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda8cf04a9734132302f96da8e113e80ce5" compoundref="_keyboard_event_8h" startline="52">Home</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaa458be0f08b7e4ff3c0f633c100176c0" compoundref="_keyboard_event_8h" startline="56">Insert</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda945d5e233cf7d6240f6b783b36a374ff" compoundref="_keyboard_event_8h" startline="39">Left</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda845787798a45b48e825e9b99a338537a" compoundref="_keyboard_event_8h" startline="25">Num0</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad7b1dbe22119bc7acf6e4a1afcc06e46" compoundref="_keyboard_event_8h" startline="26">Num9</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdaee3677bcca83ece9384b01e43952bf33" compoundref="_keyboard_event_8h" startline="55">PageDown</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda9b869c510c75c5827ac82e49d4340927" compoundref="_keyboard_event_8h" startline="54">PageUp</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda92b09c7c48c520c3c55e497875da437c" compoundref="_keyboard_event_8h" startline="40">Right</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda825a3d98017bab11815ad2817201324c" compoundref="_keyboard_event_8h" startline="45">Shift</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfdad511f8439ecde36647437fbba67a4394" compoundref="_keyboard_event_8h" startline="36">Space</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda0ce3266d4eb71ad50f7a90aee6d21dcd" compoundref="_keyboard_event_8h" startline="48">Super</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda5c6ba25104401c9ee0650230fc6ba413" compoundref="_keyboard_event_8h" startline="35">Tab</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa" compoundref="_keyboard_event_8h" startline="41">Up</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1afaf1416a6d47fed3529ebb5aaf8ebbfda21c2e59531c8710156d34a3c30ac81d5" compoundref="_keyboard_event_8h" startline="22">Z</references>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a2ee91d4050c84f770e375b9b992b91b3" compoundref="_key_action_handler_8h" startline="118" endline="126">UILib::Application::Services::KeyActionHandler::get_registered_keys</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1_1_events_1a85b450d212d014373a259b0aaa255a9f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::string</type>
+        <definition>std::string UILib::Domain::Events::modifiers_to_string</definition>
+        <argsstring>(KeyModifier mods)</argsstring>
+        <name>modifiers_to_string</name>
+        <qualifiedname>UILib::Domain::Events::modifiers_to_string</qualifiedname>
+        <param>
+          <type><ref refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39e" kindref="member">KeyModifier</ref></type>
+          <declname>mods</declname>
+        </param>
+        <briefdescription>
+<para>将修饰符转换为字符串 </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="185" column="20" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="185" bodyend="197"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa2e92861b757ab878312dd57993d60cf" compoundref="_keyboard_event_8h" startline="68">Alt</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39eaa1595abbb4c3a326636dd178757cd6c1" compoundref="_keyboard_event_8h" startline="67">Control</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1a778dd9cc0037764f56e030082863ac46" compoundref="_keyboard_event_8h" startline="85" endline="87">has_modifier</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea825a3d98017bab11815ad2817201324c" compoundref="_keyboard_event_8h" startline="66">Shift</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1_1_events_1a79dd59d0620581c2dc6282b7eedcf39ea0ce3266d4eb71ad50f7a90aee6d21dcd" compoundref="_keyboard_event_8h" startline="69">Super</references>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler_1a2ee91d4050c84f770e375b9b992b91b3" compoundref="_key_action_handler_8h" startline="118" endline="126">UILib::Application::Services::KeyActionHandler::get_registered_keys</referencedby>
       </memberdef>
     </sectiondef>
     <briefdescription>

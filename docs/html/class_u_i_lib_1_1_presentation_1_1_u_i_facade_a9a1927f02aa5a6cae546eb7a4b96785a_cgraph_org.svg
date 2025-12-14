@@ -22,7 +22,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae1435d3697f23976704ec0de938f072f" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a5bc8cfc5872fe3e2c370ef9a819e6cbb" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="288.88,-165.88 156.62,-165.88 156.62,-135.38 288.88,-135.38 288.88,-165.88"/>
 <text xml:space="preserve" text-anchor="start" x="164.62" y="-152.38" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Presentation</text>
 <text xml:space="preserve" text-anchor="middle" x="222.75" y="-141.12" font-family="Helvetica,sans-Serif" font-size="10.00">::UIFacade::close_window</text>
@@ -60,7 +60,7 @@
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a985a71995426a2f6b6267f5a517d7afc" target="_top" xlink:title=" ">
+<g id="a_Node000005"><a xlink:href="class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a7e36dfa8d4e1464573d4d7b5ec57b6e1" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="288.88,-67.88 156.62,-67.88 156.62,-37.38 288.88,-37.38 288.88,-67.88"/>
 <text xml:space="preserve" text-anchor="start" x="164.62" y="-54.38" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Presentation</text>
 <text xml:space="preserve" text-anchor="middle" x="222.75" y="-43.12" font-family="Helvetica,sans-Serif" font-size="10.00">::UIFacade::show_window</text>

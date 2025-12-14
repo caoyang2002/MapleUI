@@ -20,8 +20,8 @@
         <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="62" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="62" bodyend="-1"/>
         <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" compoundref="_i_window_repository_8h" startline="65" endline="83">add</referencedby>
         <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" compoundref="_i_window_repository_8h" startline="105" endline="117">all</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" compoundref="_i_window_repository_8h" startline="85" endline="97">find_by_id</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" compoundref="_i_window_repository_8h" startline="99" endline="103">remove</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" compoundref="_i_window_repository_8h" startline="85" endline="97">find_by_id</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" compoundref="_i_window_repository_8h" startline="99" endline="103">remove</referencedby>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -51,15 +51,15 @@
         <references refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record_1a073ab0410979fac90bd9188169f6734c" compoundref="_i_window_repository_8h" startline="17">UILib::Infrastructure::WindowRecord::window</references>
         <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="62">windows_</references>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>std::optional&lt; <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" kindref="compound">WindowRecord</ref> * &gt;</type>
         <definition>std::optional&lt; WindowRecord * &gt; UILib::Infrastructure::WindowRepository::find_by_id</definition>
-        <argsstring>(const Domain::WindowId &amp;id) override</argsstring>
+        <argsstring>(const Domain::Entities::WindowId &amp;id) override</argsstring>
         <name>find_by_id</name>
         <qualifiedname>UILib::Infrastructure::WindowRepository::find_by_id</qualifiedname>
-        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a480447cffa8400f48c09066700e48829">find_by_id</reimplements>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a3328692f669b5706721065fb02bb84ee">find_by_id</reimplements>
         <param>
-          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref> &amp;</type>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref> &amp;</type>
           <declname>id</declname>
         </param>
         <briefdescription>
@@ -71,15 +71,15 @@
         <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" line="85" column="19" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Repositories/IWindowRepository.h" bodystart="85" bodyend="97"/>
         <references refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" compoundref="_i_window_repository_8h" startline="62">windows_</references>
       </memberdef>
-      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" prot="public" static="no" const="no" explicit="no" inline="yes" virt="virtual">
         <type>void</type>
         <definition>void UILib::Infrastructure::WindowRepository::remove</definition>
-        <argsstring>(const Domain::WindowId &amp;id) override</argsstring>
+        <argsstring>(const Domain::Entities::WindowId &amp;id) override</argsstring>
         <name>remove</name>
         <qualifiedname>UILib::Infrastructure::WindowRepository::remove</qualifiedname>
-        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1aed2d0439a44c32e6a018b1d482eb0067">remove</reimplements>
+        <reimplements refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1ac04da06714f4f155b16290dc8fe9eb1f">remove</reimplements>
         <param>
-          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref> &amp;</type>
+          <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref> &amp;</type>
           <declname>id</declname>
         </param>
         <briefdescription>
@@ -140,8 +140,8 @@
     <listofallmembers>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a0c372e1df50b633b84313c89c8eba2ea" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>add</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a220db39476d0b6a3721cef2ef5089b1a" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>all</name></member>
-      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a1f9701c7b1d9e12e3eb0f0fc2e7908e9" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>find_by_id</name></member>
-      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a8ce5e1b646456264ef2d660790043634" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>remove</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1ad8e08fa7060656cb35fcf60f215dfb93" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>find_by_id</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1af520be3108145843ca7a9b099f04f128" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>remove</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository_1a9fac63cce5bd1c65b950f3de278d9e39" prot="private" virt="non-virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>windows_</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" prot="public" virt="virtual"><scope>UILib::Infrastructure::WindowRepository</scope><name>~IWindowRepository</name></member>
     </listofallmembers>

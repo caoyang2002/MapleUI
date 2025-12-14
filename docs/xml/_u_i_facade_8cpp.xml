@@ -5,102 +5,102 @@
     <includes refid="_u_i_facade_8h" local="yes">UIFacade.h</includes>
     <includes local="no">iostream</includes>
     <incdepgraph>
-      <node id="32">
+      <node id="33">
         <label>../DTOs/WindowDTO.h</label>
         <link refid="_window_d_t_o_8h"/>
-        <childnode refid="11" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
       </node>
-      <node id="35">
+      <node id="36">
         <label>../Application/UseCases/CloseWindowUseCase.h</label>
         <link refid="_close_window_use_case_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="31">
+      <node id="32">
         <label>../Application/UseCases/CreateWindowUseCase.h</label>
         <link refid="_create_window_use_case_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="33" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="36">
+      <node id="37">
         <label>../Application/UseCases/ResizeWindowUseCase.h</label>
         <link refid="_resize_window_use_case_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
+        <childnode refid="15" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="33">
+      <node id="34">
         <label>../Application/UseCases/ShowWindowUseCase.h</label>
         <link refid="_show_window_use_case_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
-        <childnode refid="34" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="15">
+      <node id="16">
         <label>../Common/Concepts.h</label>
         <link refid="_concepts_8h"/>
-        <childnode refid="16" relation="include">
-        </childnode>
-      </node>
-      <node id="25">
-        <label>../Domain/Common/Expected.h</label>
-        <link refid="_expected_8h"/>
-        <childnode refid="20" relation="include">
-        </childnode>
-        <childnode refid="26" relation="include">
-        </childnode>
-        <childnode refid="13" relation="include">
-        </childnode>
-      </node>
-      <node id="18">
-        <label>Rectangle.h</label>
-        <link refid="_rectangle_8h"/>
         <childnode refid="17" relation="include">
         </childnode>
+      </node>
+      <node id="26">
+        <label>../Domain/Common/Expected.h</label>
+        <link refid="_expected_8h"/>
+        <childnode refid="21" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
         <childnode refid="14" relation="include">
+        </childnode>
+      </node>
+      <node id="19">
+        <label>Rectangle.h</label>
+        <link refid="_rectangle_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
         </childnode>
       </node>
       <node id="3">
@@ -112,17 +112,17 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="10" relation="include">
+        <childnode refid="11" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
-        </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="15" relation="include">
         </childnode>
         <childnode refid="18" relation="include">
         </childnode>
         <childnode refid="19" relation="include">
         </childnode>
-        <childnode refid="21" relation="include">
+        <childnode refid="20" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
         </childnode>
       </node>
       <node id="6">
@@ -134,36 +134,38 @@
         </childnode>
         <childnode refid="9" relation="include">
         </childnode>
+        <childnode refid="10" relation="include">
+        </childnode>
       </node>
-      <node id="21">
+      <node id="22">
         <label>../Events/EventDispatcher.h</label>
         <link refid="_event_dispatcher_8h"/>
-        <childnode refid="19" relation="include">
-        </childnode>
-        <childnode refid="22" relation="include">
+        <childnode refid="20" relation="include">
         </childnode>
         <childnode refid="23" relation="include">
         </childnode>
-        <childnode refid="4" relation="include">
-        </childnode>
         <childnode refid="24" relation="include">
         </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
       </node>
-      <node id="19">
+      <node id="20">
         <label>../Events/WindowEvent.h</label>
         <link refid="_window_event_8h"/>
-        <childnode refid="20" relation="include">
+        <childnode refid="21" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="14" relation="include">
+        <childnode refid="15" relation="include">
         </childnode>
-        <childnode refid="17" relation="include">
+        <childnode refid="18" relation="include">
         </childnode>
       </node>
-      <node id="34">
+      <node id="35">
         <label>../../Domain/Services/WindowService.h</label>
         <link refid="_window_service_8h"/>
         <childnode refid="3" relation="include">
@@ -171,62 +173,66 @@
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="17">
+      <node id="18">
         <label>../ValueObjects/Position.h</label>
         <link refid="_position_8h"/>
-        <childnode refid="15" relation="include">
+        <childnode refid="16" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="10" relation="include">
         </childnode>
       </node>
-      <node id="14">
+      <node id="15">
         <label>../ValueObjects/Size.h</label>
         <link refid="_size_8h"/>
-        <childnode refid="15" relation="include">
+        <childnode refid="16" relation="include">
         </childnode>
-        <childnode refid="13" relation="include">
+        <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="10">
+      <node id="11">
         <label>../ValueObjects/WindowTitle.h</label>
         <link refid="_window_title_8h"/>
-        <childnode refid="11" relation="include">
-        </childnode>
         <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
       </node>
-      <node id="27">
+      <node id="28">
         <label>../Infrastructure/Platform/IWindowPlatform.h</label>
         <link refid="_i_window_platform_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
-        <childnode refid="11" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
       </node>
-      <node id="28">
+      <node id="29">
         <label>../Infrastructure/Repositories/IWindowRepository.h</label>
         <link refid="_i_window_repository_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="28" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="23" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
+        <childnode refid="24" relation="include">
         </childnode>
         <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
         </childnode>
       </node>
       <node id="1">
@@ -234,7 +240,7 @@
         <link refid="_u_i_facade_8cpp"/>
         <childnode refid="2" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="31" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -244,36 +250,36 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
-        </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="26" relation="include">
         </childnode>
         <childnode refid="28" relation="include">
         </childnode>
-        <childnode refid="31" relation="include">
+        <childnode refid="29" relation="include">
         </childnode>
-        <childnode refid="33" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="35" relation="include">
+        <childnode refid="34" relation="include">
         </childnode>
         <childnode refid="36" relation="include">
         </childnode>
         <childnode refid="37" relation="include">
         </childnode>
+        <childnode refid="38" relation="include">
+        </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="37">
+      <node id="38">
         <label>WindowBuilder.h</label>
         <link refid="_window_builder_8h"/>
-        <childnode refid="32" relation="include">
+        <childnode refid="33" relation="include">
         </childnode>
-        <childnode refid="11" relation="include">
+        <childnode refid="12" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
       </node>
-      <node id="24">
+      <node id="25">
         <label>algorithm</label>
       </node>
       <node id="8">
@@ -282,16 +288,16 @@
       <node id="9">
         <label>compare</label>
       </node>
-      <node id="16">
+      <node id="17">
         <label>concepts</label>
       </node>
       <node id="7">
         <label>cstdint</label>
       </node>
-      <node id="22">
+      <node id="23">
         <label>functional</label>
       </node>
-      <node id="30">
+      <node id="31">
         <label>iostream</label>
       </node>
       <node id="4">
@@ -300,25 +306,28 @@
       <node id="5">
         <label>optional</label>
       </node>
-      <node id="13">
+      <node id="14">
         <label>stdexcept</label>
       </node>
-      <node id="11">
+      <node id="12">
         <label>string</label>
       </node>
-      <node id="12">
+      <node id="13">
         <label>string_view</label>
       </node>
-      <node id="29">
+      <node id="10">
+        <label>type_traits</label>
+      </node>
+      <node id="30">
         <label>unordered_map</label>
       </node>
-      <node id="26">
+      <node id="27">
         <label>utility</label>
       </node>
-      <node id="20">
+      <node id="21">
         <label>variant</label>
       </node>
-      <node id="23">
+      <node id="24">
         <label>vector</label>
       </node>
     </incdepgraph>
@@ -339,7 +348,7 @@
 <codeline lineno="8"><highlight class="normal"></highlight></codeline>
 <codeline lineno="9" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adc75cdb8b18ee9a8bdd1bef758a73c1a" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adc75cdb8b18ee9a8bdd1bef758a73c1a" kindref="member">UIFacade::UIFacade</ref>()</highlight></codeline>
 <codeline lineno="10"><highlight class="normal"><sp/><sp/><sp/><sp/>:<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae8d8250312102ddd9226cc7c65254392" kindref="member">platform_</ref>(<ref refid="namespace_u_i_lib_1_1_infrastructure" kindref="compound">Infrastructure</ref>::PlatformFactory::create())</highlight></codeline>
-<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/>,<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a31b0a67fe9fad90eca2d570c5584aacf" kindref="member">repository_</ref>(std::make_shared&lt;<ref refid="namespace_u_i_lib_1_1_infrastructure" kindref="compound">Infrastructure</ref>::WindowRepository&gt;())</highlight></codeline>
+<codeline lineno="11"><highlight class="normal"><sp/><sp/><sp/><sp/>,<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a31b0a67fe9fad90eca2d570c5584aacf" kindref="member">repository_</ref>(<ref refid="namespacestd" kindref="compound">std</ref>::make_shared&lt;<ref refid="namespace_u_i_lib_1_1_infrastructure" kindref="compound">Infrastructure</ref>::WindowRepository&gt;())</highlight></codeline>
 <codeline lineno="12"><highlight class="normal">{</highlight></codeline>
 <codeline lineno="13"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>Initializing...&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="14"><highlight class="normal"></highlight></codeline>
@@ -382,11 +391,11 @@
 <codeline lineno="51"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>window<sp/>=<sp/>result.value();</highlight></codeline>
 <codeline lineno="52"><highlight class="normal"></highlight></codeline>
 <codeline lineno="53"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>Calling<sp/>show_window<sp/>with<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>window-&gt;id().value()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>show_result<sp/>=<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a985a71995426a2f6b6267f5a517d7afc" kindref="member">show_window</ref>(window-&gt;id());</highlight></codeline>
+<codeline lineno="54"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>show_result<sp/>=<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a7e36dfa8d4e1464573d4d7b5ec57b6e1" kindref="member">show_window</ref>(window-&gt;id());</highlight></codeline>
 <codeline lineno="55"><highlight class="normal"></highlight></codeline>
 <codeline lineno="56"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">if</highlight><highlight class="normal"><sp/>(!show_result)<sp/>{</highlight></codeline>
 <codeline lineno="57"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::cerr<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>Failed<sp/>to<sp/>show<sp/>window:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/>show_result.error()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
-<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae1435d3697f23976704ec0de938f072f" kindref="member">close_window</ref>(window-&gt;id());</highlight></codeline>
+<codeline lineno="58"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5bc8cfc5872fe3e2c370ef9a819e6cbb" kindref="member">close_window</ref>(window-&gt;id());</highlight></codeline>
 <codeline lineno="59"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::string<sp/>error<sp/>=<sp/>show_result.error();</highlight></codeline>
 <codeline lineno="60"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="namespace_u_i_lib_1_1_domain_1a49e30d230d90602a5c3a4c465b925ca9" kindref="member">Domain::unexpected&lt;std::shared_ptr&lt;Domain::Window&gt;</ref>,<sp/>std::string&gt;(</highlight></codeline>
 <codeline lineno="61"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/>std::move(error)</highlight></codeline>
@@ -398,7 +407,7 @@
 <codeline lineno="67"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="68"><highlight class="normal"></highlight></codeline>
 <codeline lineno="69"><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected&lt;void, std::string&gt;</ref></highlight></codeline>
-<codeline lineno="70" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a985a71995426a2f6b6267f5a517d7afc" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a985a71995426a2f6b6267f5a517d7afc" kindref="member">UIFacade::show_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="70" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a7e36dfa8d4e1464573d4d7b5ec57b6e1" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a7e36dfa8d4e1464573d4d7b5ec57b6e1" kindref="member">UIFacade::show_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
 <codeline lineno="71"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>show_window<sp/>called<sp/>for<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.<ref refid="class_u_i_lib_1_1_domain_1_1_expected_1a48e33fb2047a05fa7267e4050ba91243" kindref="member">value</ref>()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="72"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keyword">auto</highlight><highlight class="normal"><sp/>result<sp/>=<sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a1e9a603254b2ba1b3d95e069c2122767" kindref="member">show_window_use_case_</ref>-&gt;execute(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">);</highlight></codeline>
 <codeline lineno="73"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>show_window<sp/>result:<sp/>&quot;</highlight><highlight class="normal"></highlight></codeline>
@@ -410,13 +419,13 @@
 <codeline lineno="79"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="80"><highlight class="normal"></highlight></codeline>
 <codeline lineno="81"><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected&lt;void, std::string&gt;</ref></highlight></codeline>
-<codeline lineno="82" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae1435d3697f23976704ec0de938f072f" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae1435d3697f23976704ec0de938f072f" kindref="member">UIFacade::close_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
+<codeline lineno="82" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5bc8cfc5872fe3e2c370ef9a819e6cbb" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5bc8cfc5872fe3e2c370ef9a819e6cbb" kindref="member">UIFacade::close_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">)<sp/>{</highlight></codeline>
 <codeline lineno="83"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>close_window<sp/>called<sp/>for<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.<ref refid="class_u_i_lib_1_1_domain_1_1_expected_1a48e33fb2047a05fa7267e4050ba91243" kindref="member">value</ref>()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="84"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a4ae59bdefde083e0973b46ad1231624e" kindref="member">close_window_use_case_</ref>-&gt;execute(</highlight><highlight class="keywordtype">id</highlight><highlight class="normal">);</highlight></codeline>
 <codeline lineno="85"><highlight class="normal">}</highlight></codeline>
 <codeline lineno="86"><highlight class="normal"></highlight></codeline>
 <codeline lineno="87"><highlight class="normal"><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected&lt;void, std::string&gt;</ref></highlight></codeline>
-<codeline lineno="88" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a589d8431a1d52622eb08727ece34436c" kindref="member">UIFacade::resize_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_window_id" kindref="compound">Domain::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>width,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>height)<sp/>{</highlight></codeline>
+<codeline lineno="88" refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a579cd707e528f606d1d4fd300999b475" refkind="member"><highlight class="normal"><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a579cd707e528f606d1d4fd300999b475" kindref="member">UIFacade::resize_window</ref>(</highlight><highlight class="keyword">const</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Domain::Entities::WindowId</ref>&amp;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>width,<sp/></highlight><highlight class="keywordtype">int</highlight><highlight class="normal"><sp/>height)<sp/>{</highlight></codeline>
 <codeline lineno="89"><highlight class="normal"><sp/><sp/><sp/><sp/>std::cout<sp/>&lt;&lt;<sp/></highlight><highlight class="stringliteral">&quot;[UIFacade]<sp/>resize_window<sp/>called<sp/>for<sp/>ID:<sp/>&quot;</highlight><highlight class="normal"><sp/>&lt;&lt;<sp/></highlight><highlight class="keywordtype">id</highlight><highlight class="normal">.<ref refid="class_u_i_lib_1_1_domain_1_1_expected_1a48e33fb2047a05fa7267e4050ba91243" kindref="member">value</ref>()<sp/>&lt;&lt;<sp/>std::endl;</highlight></codeline>
 <codeline lineno="90"><highlight class="normal"><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">try</highlight><highlight class="normal"><sp/>{</highlight></codeline>
 <codeline lineno="91"><highlight class="normal"><sp/><sp/><sp/><sp/><sp/><sp/><sp/><sp/></highlight><highlight class="keywordflow">return</highlight><highlight class="normal"><sp/><ref refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a54fff69da15f776f20cfb54b9a8216d4" kindref="member">resize_window_use_case_</ref>-&gt;execute(</highlight></codeline>

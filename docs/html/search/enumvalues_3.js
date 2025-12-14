@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['initializationfailed_0',['InitializationFailed',['../namespace_u_i_lib_1_1_infrastructure.html#ae290593a8cd72b6ffead001baf97fd55ad748cd9cc870c4c5c39577d588f2169c',1,'UILib::Infrastructure']]],
-  ['invalidhandle_1',['InvalidHandle',['../namespace_u_i_lib_1_1_infrastructure.html#ae290593a8cd72b6ffead001baf97fd55a2d0e462e9958ce7bb443e70023241dfe',1,'UILib::Infrastructure']]]
+  ['d_0',['D',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdaf623e75af30e62bbd73d6df5b50bb7b5',1,'UILib::Domain::Events']]],
+  ['delete_1',['Delete',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdaf2a6c498fb90ee345d997f888fce3b18',1,'UILib::Domain::Events']]],
+  ['down_2',['Down',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda08a38277b0309070706f6652eeae9a53',1,'UILib::Domain::Events']]]
 ];
