@@ -5,7 +5,7 @@
 #include <iostream>
 #include <thread>
 #include <chrono>
-
+#include "logger/include.h"
 #ifdef _WIN32
 #include <windows.h>
 // 设置Windows控制台为UTF-8编码
@@ -28,8 +28,8 @@ int main() {
     try {
         // 创建UI门面
         Presentation::UIFacade ui;
-
-        std::cout << "=== DDD Architecture Cross-Platform UI Demo ===" << std::endl;
+LOG_DEBUG("UI Facade created");
+        std::cout << "=== DDD Architecture  ===" << std::endl;
         std::cout << "Using C++20 features: concepts, constexpr, expected, three-way comparison" << std::endl;
         std::cout << std::endl;
 

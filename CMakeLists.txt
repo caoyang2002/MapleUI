@@ -24,7 +24,7 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang")
         add_compile_options(-std=c++20 -stdlib=libc++)
         add_link_options(-stdlib=libc++)
         # 添加特定警告抑制
-        add_compile_options(-Wno-bad-variable-name -Wno-c++17-extensions)
+        add_compile_options(-Wno-c++17-extensions)
     else()
         # 其他平台的 Clang
         add_compile_options(-std=c++20)
@@ -48,6 +48,14 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
 set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
+
+# ============================================================================
+# 添加第三方库
+# ============================================================================
+message("添加第三方库")
+# 添加 logger 库
+message("添加 logger 库")
+add_subdirectory(third_party/logger)
 
 # ============================================================================
 # 源文件组织
@@ -109,6 +117,15 @@ add_executable(${PROJECT_NAME}
 target_include_directories(${PROJECT_NAME}
     PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}
+        ${CMAKE_CURRENT_SOURCE_DIR}/third_party
+)
+
+# ============================================================================
+# 链接 logger 库
+# ============================================================================
+target_link_libraries(${PROJECT_NAME} 
+    PRIVATE 
+        logger
 )
 
 # ============================================================================
@@ -117,7 +134,6 @@ target_include_directories(${PROJECT_NAME}
 # 添加警告抑制选项
 if(CMAKE_CXX_COMPILER_ID MATCHES "Clang|AppleClang|GNU")
     target_compile_options(${PROJECT_NAME} PRIVATE
-        -Wno-bad-variable-name
         -Wno-c++17-extensions
     )
 endif()
@@ -234,12 +250,9 @@ if(NOT CMAKE_BUILD_TYPE)
     message(STATUS "未指定构建类型，默认使用: Release")
 endif()
 
-
-
-
-# # ============================================================================
-# # Doxygen 文档
-# # ============================================================================
+# ============================================================================
+# Doxygen 文档
+# ============================================================================
 message(STATUS "查找  Doxygen...")
 find_package(Doxygen)
 
@@ -267,17 +280,17 @@ if(DOXYGEN_FOUND)
     set(DOXYGEN_OUTPUT_DIR "${PROJECT_SOURCE_DIR}/docs")
 
     configure_file(
-                "${PROJECT_SOURCE_DIR}/Doxyfile.in"
-                "${CMAKE_CURRENT_BINARY_DIR}/Doxyfile"
-                @ONLY
-        )
+        "${PROJECT_SOURCE_DIR}/Doxyfile.in"
+        "${CMAKE_CURRENT_BINARY_DIR}/Doxyfile"
+        @ONLY
+    )
 
     add_custom_target(docs
         COMMAND ${DOXYGEN_EXECUTABLE} ${CMAKE_CURRENT_BINARY_DIR}/Doxyfile
         WORKING_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
         COMMENT "生成 Doxygen 文档"
         VERBATIM
-)
+    )
 
     message(STATUS "Doxygen 文档目标已添加（运行 'make docs' 生成）")
     # 将文档生成作为默认构建目标的一部分
@@ -286,12 +299,7 @@ if(DOXYGEN_FOUND)
     message(STATUS "Doxygen 文档目标已添加，将在每次构建时自动生成")
 else()
     message(STATUS "Doxygen 未找到")
-
 endif()
-
-
-
-
 
 # ============================================================================
 # 显示构建信息

@@ -1,38 +1,19 @@
+//==========================================================
+// 文件名: log.cpp
+// 描述: 日志系统实现文件
+//       由于大部分功能在头文件中实现（模板），
+//       这个文件主要用于强制实例化和库的链接
+//==========================================================
+
 #include "log.h"
 
-// Logger::Logger() : m_logLevel(LogLevel::INFO), m_colorEnabled(true) {}
+// 此文件可以为空，或者包含一些非模板的实现
+// Logger 类的单例实例会在第一次调用 getInstance() 时自动创建
 
-// Logger& Logger::getInstance() {
-//     static Logger instance;
-//     return instance;
-// }
+// 可选：预先实例化一些常用的模板函数以减少编译时间
+// 这里可以添加显式模板实例化
 
-// void Logger::setLogLevel(LogLevel level) {
-//     std::lock_guard<std::mutex> lock(m_mutex);
-//     m_logLevel = level;
-// }
-
-// std::string Logger::levelToString(LogLevel level) {
-//     switch (level) {
-//     case LogLevel::TRACE: return "TRACE";
-//     case LogLevel::DEBUG: return "DEBUG";
-//     case LogLevel::INFO:  return "INFO";
-//     case LogLevel::WARNING:  return "WARNING";
-//     case LogLevel::ERROR: return "ERROR";
-//     case LogLevel::FATAL: return "FATAL";
-//     default: return "UNKNOWN";
-//     }
-// }
-
-// std::string Logger::getTimestamp() {
-//     auto now = std::chrono::system_clock::now();
-//     std::time_t now_time = std::chrono::system_clock::to_time_t(now);
-//     auto ms = std::chrono::duration_cast<std::chrono::milliseconds>(
-//         now.time_since_epoch() % std::chrono::seconds(1)
-//         );
-//     std::tm tm = *std::localtime(&now_time);
-//     std::stringstream ss;
-//     ss << std::put_time(&tm, "%Y-%m-%d %H:%M:%S")
-//        << "." << std::setw(3) << std::setfill('0') << ms.count();
-//     return ss.str();
-// }
+namespace {
+    // 确保单例在库加载时初始化（可选）
+    [[maybe_unused]] auto& ensure_logger_init = Logger::getInstance();
+}
