@@ -3,6 +3,50 @@
   <compounddef id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kind="class" language="C++" prot="public" abstract="yes">
     <compoundname>UILib::Infrastructure::IWindowPlatform</compoundname>
     <includes refid="_i_window_platform_8h" local="no">IWindowPlatform.h</includes>
+    <sectiondef kind="public-type">
+      <memberdef kind="typedef" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a351a549a2c5b29a45618a745688d0074" prot="public" static="no">
+        <type>std::function&lt; void(const <ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" kindref="compound">Domain::Events::KeyPressedEvent</ref> &amp;)&gt;</type>
+        <definition>using UILib::Infrastructure::IWindowPlatform::KeyCallback =  std::function&lt;void(const Domain::Events::KeyPressedEvent&amp;)&gt;</definition>
+        <argsstring></argsstring>
+        <name>KeyCallback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::KeyCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="36" column="9" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7ab4196753e389636e0fc1322c3a7439" prot="public" static="no">
+        <type>std::function&lt; void(const <ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" kindref="compound">Domain::Events::KeyReleasedEvent</ref> &amp;)&gt;</type>
+        <definition>using UILib::Infrastructure::IWindowPlatform::KeyReleaseCallback =  std::function&lt;void(const Domain::Events::KeyReleasedEvent&amp;)&gt;</definition>
+        <argsstring></argsstring>
+        <name>KeyReleaseCallback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::KeyReleaseCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="37" column="9" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="typedef" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1afe87aaa53eff61808877fae03a983842" prot="public" static="no">
+        <type>std::function&lt; void(const <ref refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" kindref="compound">Domain::Events::TextInputEvent</ref> &amp;)&gt;</type>
+        <definition>using UILib::Infrastructure::IWindowPlatform::TextInputCallback =  std::function&lt;void(const Domain::Events::TextInputEvent&amp;)&gt;</definition>
+        <argsstring></argsstring>
+        <name>TextInputCallback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::TextInputCallback</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="38" column="9" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
     <sectiondef kind="public-func">
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" prot="public" static="no" const="no" explicit="no" inline="no" virt="virtual">
         <type></type>
@@ -16,7 +60,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="35" column="13"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="40" column="17"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; std::unique_ptr&lt; <ref refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" kindref="compound">PlatformWindowHandle</ref> &gt;, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -34,7 +78,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="39" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="44" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -52,7 +96,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="43" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="48" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a1fb209001a4e47c162c03d8cde93f550" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -70,7 +114,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="47" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="52" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a3350951a151b8fdd79ad0dfb5ce2c7b9" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -88,7 +132,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="51" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="56" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1af1969a7b8093f3c4901ac9dd15805b75" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -110,7 +154,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="55" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="60" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a9007543c73b4bf9b55193fa12b99f1bb" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -132,7 +176,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="59" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="64" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_expected" kindref="compound">Domain::Expected</ref>&lt; void, <ref refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" kindref="compound">PlatformErrorInfo</ref> &gt;</type>
@@ -154,7 +198,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="63" column="5"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="68" column="9"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>void</type>
@@ -168,7 +212,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="66" column="18"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="71" column="22"/>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
         <type>bool</type>
@@ -182,24 +226,99 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="69" column="18"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="74" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a879cb17cd541dbfecc5660c37ecd780d" prot="public" static="no" const="yes" explicit="no" inline="no" virt="pure-virtual">
+        <type>bool</type>
+        <definition>virtual bool UILib::Infrastructure::IWindowPlatform::should_close</definition>
+        <argsstring>() const =0</argsstring>
+        <name>should_close</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::should_close</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="75" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a4d63c4d73ee5e4d68496695f43be2e6f" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void UILib::Infrastructure::IWindowPlatform::set_key_callback</definition>
+        <argsstring>(KeyCallback callback)=0</argsstring>
+        <name>set_key_callback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::set_key_callback</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a351a549a2c5b29a45618a745688d0074" kindref="member">KeyCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="78" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7a1a2b59af73d84e7700db68cdd94009" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void UILib::Infrastructure::IWindowPlatform::set_key_release_callback</definition>
+        <argsstring>(KeyReleaseCallback callback)=0</argsstring>
+        <name>set_key_release_callback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::set_key_release_callback</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7ab4196753e389636e0fc1322c3a7439" kindref="member">KeyReleaseCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="79" column="22"/>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1abe5017acd9b8683eb7430476de6e3689" prot="public" static="no" const="no" explicit="no" inline="no" virt="pure-virtual">
+        <type>void</type>
+        <definition>virtual void UILib::Infrastructure::IWindowPlatform::set_text_input_callback</definition>
+        <argsstring>(TextInputCallback callback)=0</argsstring>
+        <name>set_text_input_callback</name>
+        <qualifiedname>UILib::Infrastructure::IWindowPlatform::set_text_input_callback</qualifiedname>
+        <param>
+          <type><ref refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1afe87aaa53eff61808877fae03a983842" kindref="member">TextInputCallback</ref></type>
+          <declname>callback</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="80" column="22"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="33" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="33" bodyend="70"/>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="34" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="34" bodyend="81"/>
     <listofallmembers>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a3350951a151b8fdd79ad0dfb5ce2c7b9" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>close_window</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>create_window</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a1fb209001a4e47c162c03d8cde93f550" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>hide_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a351a549a2c5b29a45618a745688d0074" prot="public" virt="non-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>KeyCallback</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7ab4196753e389636e0fc1322c3a7439" prot="public" virt="non-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>KeyReleaseCallback</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a9007543c73b4bf9b55193fa12b99f1bb" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>move_window</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>process_events</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1af1969a7b8093f3c4901ac9dd15805b75" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>resize_window</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>run_event_loop</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a4d63c4d73ee5e4d68496695f43be2e6f" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>set_key_callback</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7a1a2b59af73d84e7700db68cdd94009" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>set_key_release_callback</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1abe5017acd9b8683eb7430476de6e3689" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>set_text_input_callback</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>set_title</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a879cb17cd541dbfecc5660c37ecd780d" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>should_close</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" prot="public" virt="pure-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>show_window</name></member>
+      <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1afe87aaa53eff61808877fae03a983842" prot="public" virt="non-virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>TextInputCallback</name></member>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" prot="public" virt="virtual"><scope>UILib::Infrastructure::IWindowPlatform</scope><name>~IWindowPlatform</name></member>
     </listofallmembers>
   </compounddef>

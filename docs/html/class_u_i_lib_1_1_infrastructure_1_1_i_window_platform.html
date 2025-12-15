@@ -94,6 +94,12 @@ $(function(){initNavTree('class_u_i_lib_1_1_infrastructure_1_1_i_window_platform
 
 <p><code>#include &lt;<a class="el" href="_i_window_platform_8h_source.html">IWindowPlatform.h</a>&gt;</code></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a351a549a2c5b29a45618a745688d0074" id="r_a351a549a2c5b29a45618a745688d0074"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a351a549a2c5b29a45618a745688d0074">KeyCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html">Domain::Events::KeyPressedEvent</a>&amp;)&gt;</td></tr>
+<tr class="memitem:a7ab4196753e389636e0fc1322c3a7439" id="r_a7ab4196753e389636e0fc1322c3a7439"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ab4196753e389636e0fc1322c3a7439">KeyReleaseCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html">Domain::Events::KeyReleasedEvent</a>&amp;)&gt;</td></tr>
+<tr class="memitem:afe87aaa53eff61808877fae03a983842" id="r_afe87aaa53eff61808877fae03a983842"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe87aaa53eff61808877fae03a983842">TextInputCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event.html">Domain::Events::TextInputEvent</a>&amp;)&gt;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public 成员函数</h2></td></tr>
 <tr class="memitem:a2f07690f3ad44e9f030630b995452fbb" id="r_a2f07690f3ad44e9f030630b995452fbb"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f07690f3ad44e9f030630b995452fbb">~IWindowPlatform</a> ()=default</td></tr>
@@ -106,7 +112,54 @@ Public 成员函数</h2></td></tr>
 <tr class="memitem:aa26aa88bac94badc0be240aec6d2c935" id="r_aa26aa88bac94badc0be240aec6d2c935"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="class_u_i_lib_1_1_domain_1_1_expected.html">Domain::Expected</a>&lt; void, <a class="el" href="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info.html">PlatformErrorInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa26aa88bac94badc0be240aec6d2c935">set_title</a> (<a class="el" href="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle.html">PlatformWindowHandle</a> &amp;handle, const <a class="el" href="class_u_i_lib_1_1_domain_1_1_window_title.html">Domain::WindowTitle</a> &amp;title)=0</td></tr>
 <tr class="memitem:a699d7c40e3b79bd0f1b125f247d21444" id="r_a699d7c40e3b79bd0f1b125f247d21444"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a699d7c40e3b79bd0f1b125f247d21444">run_event_loop</a> ()=0</td></tr>
 <tr class="memitem:a0e063192cdba9e96e10bf42db22fb7d4" id="r_a0e063192cdba9e96e10bf42db22fb7d4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e063192cdba9e96e10bf42db22fb7d4">process_events</a> ()=0</td></tr>
+<tr class="memitem:a879cb17cd541dbfecc5660c37ecd780d" id="r_a879cb17cd541dbfecc5660c37ecd780d"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a879cb17cd541dbfecc5660c37ecd780d">should_close</a> () const =0</td></tr>
+<tr class="memitem:a4d63c4d73ee5e4d68496695f43be2e6f" id="r_a4d63c4d73ee5e4d68496695f43be2e6f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d63c4d73ee5e4d68496695f43be2e6f">set_key_callback</a> (<a class="el" href="#a351a549a2c5b29a45618a745688d0074">KeyCallback</a> callback)=0</td></tr>
+<tr class="memitem:a7a1a2b59af73d84e7700db68cdd94009" id="r_a7a1a2b59af73d84e7700db68cdd94009"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a1a2b59af73d84e7700db68cdd94009">set_key_release_callback</a> (<a class="el" href="#a7ab4196753e389636e0fc1322c3a7439">KeyReleaseCallback</a> callback)=0</td></tr>
+<tr class="memitem:abe5017acd9b8683eb7430476de6e3689" id="r_abe5017acd9b8683eb7430476de6e3689"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe5017acd9b8683eb7430476de6e3689">set_text_input_callback</a> (<a class="el" href="#afe87aaa53eff61808877fae03a983842">TextInputCallback</a> callback)=0</td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">成员类型定义说明</h2>
+<a id="a351a549a2c5b29a45618a745688d0074" name="a351a549a2c5b29a45618a745688d0074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a351a549a2c5b29a45618a745688d0074">&#9670;&#160;</a></span>KeyCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a351a549a2c5b29a45618a745688d0074">UILib::Infrastructure::IWindowPlatform::KeyCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html">Domain::Events::KeyPressedEvent</a>&amp;)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7ab4196753e389636e0fc1322c3a7439" name="a7ab4196753e389636e0fc1322c3a7439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ab4196753e389636e0fc1322c3a7439">&#9670;&#160;</a></span>KeyReleaseCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a7ab4196753e389636e0fc1322c3a7439">UILib::Infrastructure::IWindowPlatform::KeyReleaseCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html">Domain::Events::KeyReleasedEvent</a>&amp;)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afe87aaa53eff61808877fae03a983842" name="afe87aaa53eff61808877fae03a983842"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe87aaa53eff61808877fae03a983842">&#9670;&#160;</a></span>TextInputCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#afe87aaa53eff61808877fae03a983842">UILib::Infrastructure::IWindowPlatform::TextInputCallback</a> = std::function&lt;void(const <a class="el" href="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event.html">Domain::Events::TextInputEvent</a>&amp;)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">构造及析构函数说明</h2>
 <a id="a2f07690f3ad44e9f030630b995452fbb" name="a2f07690f3ad44e9f030630b995452fbb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2f07690f3ad44e9f030630b995452fbb">&#9670;&#160;</a></span>~IWindowPlatform()</h2>
@@ -317,6 +370,81 @@ Public 成员函数</h2></td></tr>
 
 </div>
 </div>
+<a id="a4d63c4d73ee5e4d68496695f43be2e6f" name="a4d63c4d73ee5e4d68496695f43be2e6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d63c4d73ee5e4d68496695f43be2e6f">&#9670;&#160;</a></span>set_key_callback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UILib::Infrastructure::IWindowPlatform::set_key_callback </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a351a549a2c5b29a45618a745688d0074">KeyCallback</a></td>          <td class="paramname"><span class="paramname"><em>callback</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7a1a2b59af73d84e7700db68cdd94009" name="a7a1a2b59af73d84e7700db68cdd94009"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a1a2b59af73d84e7700db68cdd94009">&#9670;&#160;</a></span>set_key_release_callback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UILib::Infrastructure::IWindowPlatform::set_key_release_callback </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a7ab4196753e389636e0fc1322c3a7439">KeyReleaseCallback</a></td>          <td class="paramname"><span class="paramname"><em>callback</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abe5017acd9b8683eb7430476de6e3689" name="abe5017acd9b8683eb7430476de6e3689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe5017acd9b8683eb7430476de6e3689">&#9670;&#160;</a></span>set_text_input_callback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void UILib::Infrastructure::IWindowPlatform::set_text_input_callback </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#afe87aaa53eff61808877fae03a983842">TextInputCallback</a></td>          <td class="paramname"><span class="paramname"><em>callback</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa26aa88bac94badc0be240aec6d2c935" name="aa26aa88bac94badc0be240aec6d2c935"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa26aa88bac94badc0be240aec6d2c935">&#9670;&#160;</a></span>set_title()</h2>
 
@@ -335,6 +463,31 @@ Public 成员函数</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="class_u_i_lib_1_1_domain_1_1_window_title.html">Domain::WindowTitle</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a879cb17cd541dbfecc5660c37ecd780d" name="a879cb17cd541dbfecc5660c37ecd780d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a879cb17cd541dbfecc5660c37ecd780d">&#9670;&#160;</a></span>should_close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool UILib::Infrastructure::IWindowPlatform::should_close </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
   </td>

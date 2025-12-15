@@ -8,8 +8,10 @@ var searchData=
   ['keyactionhandler_2eh_5',['KeyActionHandler.h',['../_key_action_handler_8h.html',1,'']]],
   ['keyactiontype_6',['KeyActionType',['../namespace_u_i_lib_1_1_application_1_1_services.html#ad5ced48263d9c028f5bd1e7f853e1dfe',1,'UILib::Application::Services']]],
   ['keyboardevent_2eh_7',['KeyboardEvent.h',['../_keyboard_event_8h.html',1,'']]],
-  ['keycombination_8',['KeyCombination',['../struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination.html',1,'UILib::Application::Services']]],
-  ['keymodifier_9',['KeyModifier',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a79dd59d0620581c2dc6282b7eedcf39e',1,'UILib::Domain::Events']]],
-  ['keypressedevent_10',['KeyPressedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html',1,'UILib::Domain::Events::KeyPressedEvent'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html#a2edc3589b44fca378d8cc9e3f692ee31',1,'UILib::Domain::Events::KeyPressedEvent::KeyPressedEvent()']]],
-  ['keyreleasedevent_11',['KeyReleasedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html',1,'UILib::Domain::Events::KeyReleasedEvent'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html#a9d52a447e607aeb3c93175aa0569d7ce',1,'UILib::Domain::Events::KeyReleasedEvent::KeyReleasedEvent()']]]
+  ['keycallback_8',['KeyCallback',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a351a549a2c5b29a45618a745688d0074',1,'UILib::Infrastructure::IWindowPlatform']]],
+  ['keycombination_9',['KeyCombination',['../struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination.html',1,'UILib::Application::Services']]],
+  ['keymodifier_10',['KeyModifier',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a79dd59d0620581c2dc6282b7eedcf39e',1,'UILib::Domain::Events']]],
+  ['keypressedevent_11',['KeyPressedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html',1,'UILib::Domain::Events::KeyPressedEvent'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html#a2edc3589b44fca378d8cc9e3f692ee31',1,'UILib::Domain::Events::KeyPressedEvent::KeyPressedEvent()']]],
+  ['keyreleasecallback_12',['KeyReleaseCallback',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a7ab4196753e389636e0fc1322c3a7439',1,'UILib::Infrastructure::IWindowPlatform']]],
+  ['keyreleasedevent_13',['KeyReleasedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html',1,'UILib::Domain::Events::KeyReleasedEvent'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html#a9d52a447e607aeb3c93175aa0569d7ce',1,'UILib::Domain::Events::KeyReleasedEvent::KeyReleasedEvent()']]]
 ];

@@ -18,5 +18,6 @@ var searchData=
   ['unicode_5fchar_15',['unicode_char',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html#ad156f00c64aac94b675fb60cb1c1f21b',1,'UILib::Domain::Events::KeyPressedEvent']]],
   ['unknown_16',['Unknown',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda88183b946cc5f0e8c96b2e66e1c74a7e',1,'UILib::Domain::Events']]],
   ['unregister_5faction_17',['unregister_action',['../class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler.html#a63e525aa23abe1f336e5ca7800155f96',1,'UILib::Application::Services::KeyActionHandler']]],
-  ['up_18',['Up',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa',1,'UILib::Domain::Events']]]
+  ['unregister_5fshortcut_18',['unregister_shortcut',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae4339ff9086023af9e05d29d91d0759c',1,'UILib::Presentation::UIFacade']]],
+  ['up_19',['Up',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda258f49887ef8d14ac268c92b02503aaa',1,'UILib::Domain::Events']]]
 ];

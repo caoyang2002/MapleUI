@@ -20,5 +20,6 @@ var searchData=
   ['positiond_17',['PositionD',['../namespace_u_i_lib_1_1_domain.html#aa091f83e6af7ff776eadaa15e7d55598',1,'UILib::Domain']]],
   ['positionf_18',['PositionF',['../namespace_u_i_lib_1_1_domain.html#a88a67b6a89bc923d8aa96608325e7c1e',1,'UILib::Domain']]],
   ['positioni_19',['PositionI',['../namespace_u_i_lib_1_1_domain.html#a647feefc0cdcb5d415199593bd4e3458',1,'UILib::Domain']]],
-  ['process_5fevents_20',['process_events',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a0e063192cdba9e96e10bf42db22fb7d4',1,'UILib::Infrastructure::IWindowPlatform::process_events()'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#aff891d69293eb6c71542db29a83b3b7b',1,'UILib::Presentation::UIFacade::process_events()']]]
+  ['process_5fevents_20',['process_events',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a0e063192cdba9e96e10bf42db22fb7d4',1,'UILib::Infrastructure::IWindowPlatform::process_events()'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#aff891d69293eb6c71542db29a83b3b7b',1,'UILib::Presentation::UIFacade::process_events()']]],
+  ['process_5fkeyboard_5fevent_21',['process_keyboard_event',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a8e5ed5ceddffa8da88783b3047f3dd61',1,'UILib::Presentation::UIFacade']]]
 ];

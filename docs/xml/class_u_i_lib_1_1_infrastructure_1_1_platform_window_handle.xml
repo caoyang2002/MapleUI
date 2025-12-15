@@ -16,14 +16,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="29" column="13"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="30" column="17"/>
       </memberdef>
     </sectiondef>
     <briefdescription>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="27" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="27" bodyend="30"/>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="28" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" bodystart="28" bodyend="31"/>
     <listofallmembers>
       <member refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle_1a0d4a2d04523f383bf181bd15f56058cf" prot="public" virt="virtual"><scope>UILib::Infrastructure::PlatformWindowHandle</scope><name>~PlatformWindowHandle</name></member>
     </listofallmembers>

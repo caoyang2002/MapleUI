@@ -20,33 +20,33 @@ enum class Key : uint32_t {
     H = 'H', I = 'I', J = 'J', K = 'K', L = 'L', M = 'M', N = 'N',
     O = 'O', P = 'P', Q = 'Q', R = 'R', S = 'S', T = 'T', U = 'U',
     V = 'V', W = 'W', X = 'X', Y = 'Y', Z = 'Z',
-    
+
     // 数字键
     Num0 = '0', Num1 = '1', Num2 = '2', Num3 = '3', Num4 = '4',
     Num5 = '5', Num6 = '6', Num7 = '7', Num8 = '8', Num9 = '9',
-    
+
     // 功能键
     F1 = 0x1000, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12,
-    
+
     // 控制键
     Enter = 0x2000,
     Escape,
     Backspace,
     Tab,
     Space = ' ',
-    
+
     // 方向键
     Left = 0x3000,
     Right,
     Up,
     Down,
-    
+
     // 修饰键
     Shift = 0x4000,
     Control,
     Alt,
     Super,  // Windows键/Command键
-    
+
     // 其他
     Delete = 0x5000,
     Home,
@@ -54,7 +54,7 @@ enum class Key : uint32_t {
     PageUp,
     PageDown,
     Insert,
-    
+
     Unknown = 0xFFFF
 };
 
@@ -95,14 +95,14 @@ struct KeyPressedEvent {
     KeyModifier modifiers;
     char32_t unicode_char;  // Unicode字符（如果有）
     bool is_repeat;         // 是否是重复按键
-    
+
     KeyPressedEvent(
         Entities::WindowId id,
         Key k,
         KeyModifier mods = KeyModifier::None,
         char32_t ch = 0,
         bool repeat = false
-    ) : window_id(id), key(k), modifiers(mods), 
+    ) : window_id(id), key(k), modifiers(mods),
         unicode_char(ch), is_repeat(repeat) {}
 };
 
@@ -113,7 +113,7 @@ struct KeyReleasedEvent {
     Entities::WindowId window_id;
     Key key;
     KeyModifier modifiers;
-    
+
     KeyReleasedEvent(
         Entities::WindowId id,
         Key k,
@@ -127,7 +127,7 @@ struct KeyReleasedEvent {
 struct TextInputEvent {
     Entities::WindowId window_id;
     std::string text;  // UTF-8 编码的文本
-    
+
     TextInputEvent(Entities::WindowId id, std::string txt)
         : window_id(id), text(std::move(txt)) {}
 };
@@ -142,7 +142,7 @@ inline std::string key_to_string(Key key) {
     if (key >= Key::Num0 && key <= Key::Num9) {
         return std::string(1, static_cast<char>(key));
     }
-    
+
     switch (key) {
         case Key::F1: return "F1";
         case Key::F2: return "F2";
@@ -188,7 +188,7 @@ inline std::string modifiers_to_string(KeyModifier mods) {
     if (has_modifier(mods, KeyModifier::Control)) result += "Ctrl+";
     if (has_modifier(mods, KeyModifier::Alt)) result += "Alt+";
     if (has_modifier(mods, KeyModifier::Super)) result += "Super+";
-    
+
     // 移除末尾的 '+'
     if (!result.empty() && result.back() == '+') {
         result.pop_back();

@@ -56,8 +56,8 @@ var NAVTREEINDEX =
 [
 "_close_window_use_case_8h.html",
 "class_u_i_lib_1_1_domain_1_1_position.html#a8bd62e9b5092a24e9e5bf218e9eadf57",
-"dir_63b9cd977333a771089607cb366d998b.html",
-"struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event.html#afee6ac8a32a3dfafd3e785e4c48c1eb2"
+"class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ab06086dc79ed2dee6c75df49c5bc8a87",
+"struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler.html#a49bcca56b1b13563689881882d10bd69"
 ];
 
 var SYNCONMSG = '点击 关闭 面板同步';

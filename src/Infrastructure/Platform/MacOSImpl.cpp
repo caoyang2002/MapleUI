@@ -5,11 +5,17 @@
 
 #include "MacOSImpl.h"
 #include <iostream>
+#include <thread>
+#include <chrono>
 
 namespace UILib::Infrastructure {
 
-MacOSPlatform::MacOSPlatform() {
+MacOSPlatform::MacOSPlatform() : should_close_(false) {
     initialize_app();
+}
+
+MacOSPlatform::~MacOSPlatform() {
+    // 清理资源
 }
 
 void MacOSPlatform::initialize_app() {
@@ -112,6 +118,8 @@ MacOSPlatform::close_window(PlatformWindowHandle& handle) {
     SEL close_sel = sel_registerName("close");
     ((void(*)(id, SEL))objc_msgSend)(macos_handle->window, close_sel);
 
+    should_close_ = true;  // 标记窗口应该关闭
+
     return {};
 }
 
@@ -180,8 +188,13 @@ MacOSPlatform::set_title(PlatformWindowHandle& handle, const Domain::WindowTitle
 }
 
 void MacOSPlatform::run_event_loop() {
-    SEL run_sel = sel_registerName("run");
-    ((void(*)(id, SEL))objc_msgSend)(app_, run_sel);
+    // 不使用 NSApp 的 run 方法，因为它会阻塞
+    // 而是使用我们自己的事件循环
+    while (!should_close_) {
+        if (!process_events()) {
+            break;
+        }
+    }
 }
 
 bool MacOSPlatform::process_events() {
@@ -199,6 +212,54 @@ bool MacOSPlatform::process_events() {
     );
 
     if (event) {
+        // 检查是否是键盘事件
+        SEL type_sel = sel_registerName("type");
+        unsigned long event_type = ((unsigned long(*)(id, SEL))objc_msgSend)(event, type_sel);
+
+        // 只记录键盘事件，过滤掉鼠标移动等事件
+        // 10 = NSEventTypeKeyDown, 11 = NSEventTypeKeyUp
+        if (event_type == 10 && key_callback_) {
+            // 键盘按下事件
+            SEL keycode_sel = sel_registerName("keyCode");
+            unsigned short keycode = ((unsigned short(*)(id, SEL))objc_msgSend)(event, keycode_sel);
+
+            SEL modifiers_sel = sel_registerName("modifierFlags");
+            unsigned long modifiers = ((unsigned long(*)(id, SEL))objc_msgSend)(event, modifiers_sel);
+
+            // 转换为我们的事件格式
+            Domain::Events::Key key = convert_keycode(keycode);
+            Domain::Events::KeyModifier mods = convert_modifiers(modifiers);
+
+            Domain::Events::KeyPressedEvent key_event(
+                Domain::Entities::WindowId(0),  // TODO: 获取实际窗口ID
+                key,
+                mods,
+                0,  // unicode char
+                false  // is_repeat
+            );
+
+            key_callback_(key_event);
+        }
+        else if (event_type == 11 && key_release_callback_) {
+            // 键盘释放事件（静默处理）
+            SEL keycode_sel = sel_registerName("keyCode");
+            unsigned short keycode = ((unsigned short(*)(id, SEL))objc_msgSend)(event, keycode_sel);
+
+            SEL modifiers_sel = sel_registerName("modifierFlags");
+            unsigned long modifiers = ((unsigned long(*)(id, SEL))objc_msgSend)(event, modifiers_sel);
+
+            Domain::Events::Key key = convert_keycode(keycode);
+            Domain::Events::KeyModifier mods = convert_modifiers(modifiers);
+
+            Domain::Events::KeyReleasedEvent key_event(
+                Domain::Entities::WindowId(0),
+                key,
+                mods
+            );
+
+            key_release_callback_(key_event);
+        }
+
         SEL send_event_sel = sel_registerName("sendEvent:");
         ((void(*)(id, SEL, id))objc_msgSend)(app_, send_event_sel, event);
 
@@ -207,7 +268,137 @@ bool MacOSPlatform::process_events() {
         return true;
     }
 
+    // 短暂休眠避免 CPU 占用过高
+    std::this_thread::sleep_for(std::chrono::milliseconds(10));
     return true;
+}
+
+bool MacOSPlatform::should_close() const {
+    return should_close_;
+}
+
+void MacOSPlatform::set_key_callback(KeyCallback callback) {
+    key_callback_ = std::move(callback);
+}
+
+void MacOSPlatform::set_key_release_callback(KeyReleaseCallback callback) {
+    key_release_callback_ = std::move(callback);
+}
+
+void MacOSPlatform::set_text_input_callback(TextInputCallback callback) {
+    text_input_callback_ = std::move(callback);
+}
+
+// ============================================================================
+// 辅助函数：转换 macOS 键码到我们的 Key 枚举
+// ============================================================================
+Domain::Events::Key MacOSPlatform::convert_keycode(unsigned short keycode) {
+    // macOS 键码映射
+    // 参考：https://developer.apple.com/documentation/appkit/nsevent/1535851-keycode
+    switch (keycode) {
+        case 0x00: return Domain::Events::Key::A;
+        case 0x0B: return Domain::Events::Key::B;
+        case 0x08: return Domain::Events::Key::C;
+        case 0x02: return Domain::Events::Key::D;
+        case 0x0E: return Domain::Events::Key::E;
+        case 0x03: return Domain::Events::Key::F;
+        case 0x05: return Domain::Events::Key::G;
+        case 0x04: return Domain::Events::Key::H;
+        case 0x22: return Domain::Events::Key::I;
+        case 0x26: return Domain::Events::Key::J;
+        case 0x28: return Domain::Events::Key::K;
+        case 0x25: return Domain::Events::Key::L;
+        case 0x2E: return Domain::Events::Key::M;
+        case 0x2D: return Domain::Events::Key::N;
+        case 0x1F: return Domain::Events::Key::O;
+        case 0x23: return Domain::Events::Key::P;
+        case 0x0C: return Domain::Events::Key::Q;
+        case 0x0F: return Domain::Events::Key::R;
+        case 0x01: return Domain::Events::Key::S;
+        case 0x11: return Domain::Events::Key::T;
+        case 0x20: return Domain::Events::Key::U;
+        case 0x09: return Domain::Events::Key::V;
+        case 0x0D: return Domain::Events::Key::W;
+        case 0x07: return Domain::Events::Key::X;
+        case 0x10: return Domain::Events::Key::Y;
+        case 0x06: return Domain::Events::Key::Z;
+
+        // 数字键
+        case 0x1D: return Domain::Events::Key::Num0;
+        case 0x12: return Domain::Events::Key::Num1;
+        case 0x13: return Domain::Events::Key::Num2;
+        case 0x14: return Domain::Events::Key::Num3;
+        case 0x15: return Domain::Events::Key::Num4;
+        case 0x17: return Domain::Events::Key::Num5;
+        case 0x16: return Domain::Events::Key::Num6;
+        case 0x1A: return Domain::Events::Key::Num7;
+        case 0x1C: return Domain::Events::Key::Num8;
+        case 0x19: return Domain::Events::Key::Num9;
+
+        // 功能键
+        case 0x7A: return Domain::Events::Key::F1;
+        case 0x78: return Domain::Events::Key::F2;
+        case 0x63: return Domain::Events::Key::F3;
+        case 0x76: return Domain::Events::Key::F4;
+        case 0x60: return Domain::Events::Key::F5;
+        case 0x61: return Domain::Events::Key::F6;
+        case 0x62: return Domain::Events::Key::F7;
+        case 0x64: return Domain::Events::Key::F8;
+        case 0x65: return Domain::Events::Key::F9;
+        case 0x6D: return Domain::Events::Key::F10;
+        case 0x67: return Domain::Events::Key::F11;
+        case 0x6F: return Domain::Events::Key::F12;
+
+        // 特殊键
+        case 0x24: return Domain::Events::Key::Enter;
+        case 0x35: return Domain::Events::Key::Escape;
+        case 0x33: return Domain::Events::Key::Backspace;
+        case 0x30: return Domain::Events::Key::Tab;
+        case 0x31: return Domain::Events::Key::Space;
+
+        // 方向键
+        case 0x7B: return Domain::Events::Key::Left;
+        case 0x7C: return Domain::Events::Key::Right;
+        case 0x7E: return Domain::Events::Key::Up;
+        case 0x7D: return Domain::Events::Key::Down;
+
+        // 其他
+        case 0x75: return Domain::Events::Key::Delete;
+        case 0x73: return Domain::Events::Key::Home;
+        case 0x77: return Domain::Events::Key::End;
+        case 0x74: return Domain::Events::Key::PageUp;
+        case 0x79: return Domain::Events::Key::PageDown;
+
+        default: return Domain::Events::Key::Unknown;
+    }
+}
+
+// ============================================================================
+// 辅助函数：转换 macOS 修饰符到我们的 KeyModifier 枚举
+// ============================================================================
+Domain::Events::KeyModifier MacOSPlatform::convert_modifiers(unsigned long modifiers) {
+    Domain::Events::KeyModifier result = Domain::Events::KeyModifier::None;
+
+    // macOS 修饰符标志
+    // NSEventModifierFlagShift   = 1 << 17
+    // NSEventModifierFlagControl = 1 << 18
+    // NSEventModifierFlagOption  = 1 << 19 (Alt)
+    // NSEventModifierFlagCommand = 1 << 20 (Super)
+
+    if (modifiers & (1 << 17)) {
+        result = result | Domain::Events::KeyModifier::Shift;
+    }
+    if (modifiers & (1 << 18)) {
+        result = result | Domain::Events::KeyModifier::Control;
+    }
+    if (modifiers & (1 << 19)) {
+        result = result | Domain::Events::KeyModifier::Alt;
+    }
+    if (modifiers & (1 << 20)) {
+        result = result | Domain::Events::KeyModifier::Super;
+    }
+
+    return result;
 }
 
 } // namespace UILib::Infrastructure

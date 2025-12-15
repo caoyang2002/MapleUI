@@ -63,6 +63,9 @@
     <member refid="structstd_1_1hash_3_01_u_i_lib_1_1_application_1_1_services_1_1_key_combination_01_4_1a7e88ddf21f86e390fd3bfb796b4e1d91" kind="function"><name>operator()</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" kind="class"><name>UILib::Infrastructure::IWindowPlatform</name>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a351a549a2c5b29a45618a745688d0074" kind="typedef"><name>KeyCallback</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7ab4196753e389636e0fc1322c3a7439" kind="typedef"><name>KeyReleaseCallback</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1afe87aaa53eff61808877fae03a983842" kind="typedef"><name>TextInputCallback</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a2f07690f3ad44e9f030630b995452fbb" kind="function"><name>~IWindowPlatform</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a541a2b0d04b3c1f44eb272af0de7d78c" kind="function"><name>create_window</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a52fa0f90dcc9a02a38ef310b4121876a" kind="function"><name>show_window</name></member>
@@ -73,6 +76,10 @@
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1aa26aa88bac94badc0be240aec6d2c935" kind="function"><name>set_title</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a699d7c40e3b79bd0f1b125f247d21444" kind="function"><name>run_event_loop</name></member>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a0e063192cdba9e96e10bf42db22fb7d4" kind="function"><name>process_events</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a879cb17cd541dbfecc5660c37ecd780d" kind="function"><name>should_close</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a4d63c4d73ee5e4d68496695f43be2e6f" kind="function"><name>set_key_callback</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1a7a1a2b59af73d84e7700db68cdd94009" kind="function"><name>set_key_release_callback</name></member>
+    <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform_1abe5017acd9b8683eb7430476de6e3689" kind="function"><name>set_text_input_callback</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" kind="class"><name>UILib::Infrastructure::IWindowRepository</name>
     <member refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository_1a6887ed66df120bd766cdce316148a73a" kind="function"><name>~IWindowRepository</name></member>
@@ -202,6 +209,12 @@
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a1e9a603254b2ba1b3d95e069c2122767" kind="variable"><name>show_window_use_case_</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a4ae59bdefde083e0973b46ad1231624e" kind="variable"><name>close_window_use_case_</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a54fff69da15f776f20cfb54b9a8216d4" kind="variable"><name>resize_window_use_case_</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adad6b1a34df59ce5f878d825489d19cc" kind="variable"><name>m_key_handler</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1aa981e6894e82b12132da64392b19bce3" kind="variable"><name>m_windows</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a86a4f976afee8c00ac79a16ad9891f3d" kind="variable"><name>m_running</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5265d401f1d8eeec9d2b24ac6ca73c04" kind="variable"><name>m_default_shortcuts_enabled</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ab06086dc79ed2dee6c75df49c5bc8a87" kind="function"><name>setup_default_shortcuts</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a8e5ed5ceddffa8da88783b3047f3dd61" kind="function"><name>process_keyboard_event</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1adc75cdb8b18ee9a8bdd1bef758a73c1a" kind="function"><name>UIFacade</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1af71a9a30d158c89eea95e61463bd077c" kind="function"><name>create_window</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" kind="function"><name>create_and_show_window</name></member>
@@ -209,8 +222,15 @@
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a5bc8cfc5872fe3e2c370ef9a819e6cbb" kind="function"><name>close_window</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a579cd707e528f606d1d4fd300999b475" kind="function"><name>resize_window</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1afb2c290dd60b5df978d06f26788e102a" kind="function"><name>all_windows</name></member>
-    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9f06a8c2b831be673359d24da9f0093c" kind="function"><name>run</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1aff891d69293eb6c71542db29a83b3b7b" kind="function"><name>process_events</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1aaa259492bfb96dd921126b0f880faba9" kind="function"><name>register_shortcut</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a1fe9e5b7d5a1af0f4c99a836c0c345e2" kind="function"><name>register_shortcut</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a6a207cb52e3911b99c2c1d5026915b82" kind="function"><name>register_window_key_handler</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae4339ff9086023af9e05d29d91d0759c" kind="function"><name>unregister_shortcut</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a18bc723ff7addab516ae90f5fde91762" kind="function"><name>get_registered_shortcuts</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a1f79aff5f07e638b54f75f2bdb0bb0ad" kind="function"><name>enable_default_shortcuts</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9f06a8c2b831be673359d24da9f0093c" kind="function"><name>run</name></member>
+    <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a51e1cc487626b769a05245b1779ebcb7" kind="function"><name>stop</name></member>
     <member refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1ae833bcafb952c31fa3d303ff2576de1a" kind="function"><name>builder</name></member>
   </compound>
   <compound refid="class_u_i_lib_1_1_domain_1_1_window" kind="class"><name>UILib::Domain::Window</name>

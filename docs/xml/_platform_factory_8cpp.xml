@@ -76,6 +76,16 @@
         <childnode refid="25" relation="include">
         </childnode>
       </node>
+      <node id="28">
+        <label>../../Domain/Events/KeyboardEvent.h</label>
+        <link refid="_keyboard_event_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
       <node id="20">
         <label>../Events/WindowEvent.h</label>
         <link refid="_window_event_8h"/>
@@ -126,6 +136,8 @@
         <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
