@@ -10,7 +10,6 @@
 #include <objc/runtime.h>
 #include <objc/message.h>
 #include <CoreGraphics/CoreGraphics.h>
-#include <vector>
 #include <map>
 
 namespace UILib::Infrastructure {
@@ -81,14 +80,14 @@ public:
 
     // ========== 自定义绘制接口 ==========
 
-    void begin_draw() override {}
-    void end_draw() override {}
+    void begin_draw() override;
+    void end_draw() override;
 
-    void fill_rect(int x, int y, int width, int height, const Domain::UI::Color& color) override {}
-    void draw_rect(int x, int y, int width, int height, const Domain::UI::Color& color, int border_width) override {}
-    void draw_text(const std::string& text, int x, int y, int font_size, const Domain::UI::Color& color) override {}
-    void draw_line(int x1, int y1, int x2, int y2, const Domain::UI::Color& color, int line_width) override {}
-    void clear(const Domain::UI::Color& color) override {}
+    void fill_rect(int x, int y, int width, int height, const Domain::UI::Color& color) override;
+    void draw_rect(int x, int y, int width, int height, const Domain::UI::Color& color, int border_width) override;
+    void draw_text(const std::string& text, int x, int y, int font_size, const Domain::UI::Color& color) override;
+    void draw_line(int x1, int y1, int x2, int y2, const Domain::UI::Color& color, int line_width) override;
+    void clear(const Domain::UI::Color& color) override;
 
     Domain::WindowSize measure_text(const std::string& text, int font_size) override;
 

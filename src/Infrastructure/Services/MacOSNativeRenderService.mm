@@ -345,6 +345,156 @@ void MacOSNativeRenderService::remove_control(
     }
 }
 
+
+// ========== 自定义 ==========
+void MacOSNativeRenderService::begin_draw() {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+        [[NSGraphicsContext currentContext] saveGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::end_draw() {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+        [[NSGraphicsContext currentContext] restoreGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::fill_rect(int x, int y, int width, int height,
+                                        const Domain::UI::Color& color) {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+        CGRect rect = flip_rect(x, y, width, height);
+
+        [NSGraphicsContext saveGraphicsState];
+
+        NSColor* nsColor = [NSColor colorWithRed:color.r/255.0f
+                                           green:color.g/255.0f
+                                            blue:color.b/255.0f
+                                           alpha:color.a/255.0f];
+        [nsColor setFill];
+        NSRectFill(rect);
+
+        [NSGraphicsContext restoreGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::clear(const Domain::UI::Color& color) {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+        NSRect bounds = [view bounds];
+
+        [NSGraphicsContext saveGraphicsState];
+
+        // 假设 Color 有 r(), g(), b(), a() 方法
+        NSColor* nsColor = [NSColor colorWithRed:color.r/255.0f
+                                           green:color.g/255.0f
+                                            blue:color.b/255.0f
+                                           alpha:color.a/255.0f];
+        [nsColor setFill];
+        NSRectFill(bounds);
+
+        [NSGraphicsContext restoreGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::draw_rect(int x, int y, int width, int height,
+                                        const Domain::UI::Color& color, int border_width) {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+        CGRect rect = flip_rect(x, y, width, height);
+
+        [NSGraphicsContext saveGraphicsState];
+
+        NSColor* nsColor = [NSColor colorWithRed:color.r/255.0f
+                                           green:color.g/255.0f
+                                            blue:color.b/255.0f
+                                           alpha:color.a/255.0f];
+        [nsColor setStroke];
+
+        NSBezierPath* path = [NSBezierPath bezierPathWithRect:rect];
+        [path setLineWidth:border_width];
+        [path stroke];
+
+        [NSGraphicsContext restoreGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::draw_text(const std::string& text, int x, int y,
+                                        int font_size, const Domain::UI::Color& color) {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+
+        // 测量文本尺寸
+        NSString* nsText = @(text.c_str());
+        NSFont* font = [NSFont systemFontOfSize:font_size];
+        NSDictionary* attributes = @{NSFontAttributeName: font};
+        NSSize textSize = [nsText sizeWithAttributes:attributes];
+
+        // 翻转Y坐标
+        CGRect rect = flip_rect(x, y, textSize.width, textSize.height);
+
+        [NSGraphicsContext saveGraphicsState];
+
+        NSColor* nsColor = [NSColor colorWithRed:color.r/255.0f
+                                           green:color.g/255.0f
+                                            blue:color.b/255.0f
+                                           alpha:color.a/255.0f];
+
+        NSDictionary* drawAttributes = @{
+            NSFontAttributeName: font,
+            NSForegroundColorAttributeName: nsColor
+        };
+
+        [nsText drawAtPoint:NSMakePoint(rect.origin.x, rect.origin.y)
+             withAttributes:drawAttributes];
+
+        [NSGraphicsContext restoreGraphicsState];
+    }
+}
+
+void MacOSNativeRenderService::draw_line(int x1, int y1, int x2, int y2,
+                                        const Domain::UI::Color& color, int line_width) {
+    if (!content_view_) return;
+
+    @autoreleasepool {
+        NSView* view = (__bridge NSView*)content_view_;
+
+        CGRect rect1 = flip_rect(x1, y1, 0, 0);
+        CGRect rect2 = flip_rect(x2, y2, 0, 0);
+
+        [NSGraphicsContext saveGraphicsState];
+
+        NSColor* nsColor = [NSColor colorWithRed:color.r/255.0f
+                                           green:color.g/255.0f
+                                            blue:color.b/255.0f
+                                           alpha:color.a/255.0f];
+        [nsColor setStroke];
+
+        NSBezierPath* path = [NSBezierPath bezierPath];
+        [path moveToPoint:NSMakePoint(rect1.origin.x, rect1.origin.y)];
+        [path lineToPoint:NSMakePoint(rect2.origin.x, rect2.origin.y)];
+        [path setLineWidth:line_width];
+        [path stroke];
+
+        [NSGraphicsContext restoreGraphicsState];
+    }
+}
+
+
 // ========== 辅助方法 ==========
 
 CGRect MacOSNativeRenderService::flip_rect(int x, int y, int width, int height) {
