@@ -1,9 +1,22 @@
 var searchData=
 [
   ['b_0',['B',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda9d5ed678fe57bcca610140957afab571',1,'UILib::Domain::Events']]],
-  ['backspace_1',['Backspace',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdacd7d13ceea728b08555f7c818cfb13ef',1,'UILib::Domain::Events']]],
-  ['bounds_2',['bounds',['../class_u_i_lib_1_1_domain_1_1_window.html#a6aec8a5269946cb15f157df513757a2c',1,'UILib::Domain::Window']]],
-  ['bounds_5f_3',['bounds_',['../class_u_i_lib_1_1_domain_1_1_window.html#a9afb94d2a3de9e610726cb9856b91584',1,'UILib::Domain::Window']]],
-  ['build_4',['build',['../class_u_i_lib_1_1_presentation_1_1_window_builder.html#a7866bd47edd46a235c5f6eb6c18ad5bc',1,'UILib::Presentation::WindowBuilder']]],
-  ['builder_5',['builder',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae833bcafb952c31fa3d303ff2576de1a',1,'UILib::Presentation::UIFacade']]]
+  ['b_1',['b',['../struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color.html#a0dfd6030afb251c0fdc9f1edcf52bc2d',1,'UILib::Domain::UI::Color']]],
+  ['background_5fcolor_2',['background_color',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#afdf5cc2f3a63ba8184e9d3c1761b8bdc',1,'UILib::Domain::UI::Widget']]],
+  ['backspace_3',['Backspace',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfdacd7d13ceea728b08555f7c818cfb13ef',1,'UILib::Domain::Events']]],
+  ['begin_5fdraw_4',['begin_draw',['../class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service.html#a564372d745da8cb8bb58d91e3c7b5dd4',1,'UILib::Domain::Services::IRenderService::begin_draw()'],['../class_u_i_lib_1_1_infrastructure_1_1_i_render_platform.html#af0e48988c893c28bd8d98b1ebb724580',1,'UILib::Infrastructure::IRenderPlatform::begin_draw()'],['../class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter.html#ae2dd175a7bf6f189c64d774d4b06b01e',1,'UILib::Infrastructure::RenderServiceAdapter::begin_draw()']]],
+  ['bg_5fcolor_5f_5',['bg_color_',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#af6a2039c3880a35ca6cfd010180d9f36',1,'UILib::Domain::UI::Widget']]],
+  ['black_6',['Black',['../struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color.html#aa3d1b57685669bfbceb70e99eb37be36',1,'UILib::Domain::UI::Color']]],
+  ['blue_7',['Blue',['../struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color.html#a9d9ca067b2bb6c1a7525b2ebafb82951',1,'UILib::Domain::UI::Color']]],
+  ['border_5fcolor_8',['border_color',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#aba392cb55ab468c3399594a7b51889e3',1,'UILib::Domain::UI::Widget']]],
+  ['border_5fcolor_5f_9',['border_color_',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#aa820736c3dfa0690f0d971c3fd52e7e9',1,'UILib::Domain::UI::Widget']]],
+  ['border_5fwidth_10',['border_width',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#a9c3abda710f6c28cec3925a48e4ecb2f',1,'UILib::Domain::UI::Widget']]],
+  ['border_5fwidth_5f_11',['border_width_',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#aabbf3f2cf981461de0ec0f07b57634f1',1,'UILib::Domain::UI::Widget']]],
+  ['bounds_12',['bounds',['../class_u_i_lib_1_1_domain_1_1_window.html#a6aec8a5269946cb15f157df513757a2c',1,'UILib::Domain::Window::bounds()'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#aa76f3563fbf7ad95a5d0eddd265b989b',1,'UILib::Domain::UI::Widget::bounds()']]],
+  ['bounds_5f_13',['bounds_',['../class_u_i_lib_1_1_domain_1_1_window.html#a9afb94d2a3de9e610726cb9856b91584',1,'UILib::Domain::Window::bounds_'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#a2932c42dc95ebb30482be11cc27bd96c',1,'UILib::Domain::UI::Widget::bounds_']]],
+  ['build_14',['build',['../class_u_i_lib_1_1_presentation_1_1_window_builder.html#a7866bd47edd46a235c5f6eb6c18ad5bc',1,'UILib::Presentation::WindowBuilder']]],
+  ['builder_15',['builder',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae833bcafb952c31fa3d303ff2576de1a',1,'UILib::Presentation::UIFacade']]],
+  ['button_16',['Button',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_button.html',1,'UILib::Domain::UI::Button'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_button.html#a6a70617ab4dd5a41cb1d9824be51de3b',1,'UILib::Domain::UI::Button::Button()']]],
+  ['button_17',['button',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event.html#ab18fa0ab2ddb8de5264bce80d8106f5e',1,'UILib::Domain::Events::MousePressedEvent::button'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event.html#ab93b626ee4778cfcfd1bde8eee8ddd2b',1,'UILib::Domain::Events::MouseReleasedEvent::button']]],
+  ['button_2eh_18',['Button.h',['../_button_8h.html',1,'']]]
 ];

@@ -11,10 +11,10 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="struct_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4_1_1_error_tag.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="struct_u_i_lib_1_1_domain_1_1_expected_1_1_error_tag.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="126.25,-30.5 0,-30.5 0,0 126.25,0 126.25,-30.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Domain::Expected</text>
-<text xml:space="preserve" text-anchor="middle" x="63.12" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; void, E &gt;::ErrorTag</text>
+<text xml:space="preserve" text-anchor="middle" x="63.12" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">&lt; T, E &gt;::ErrorTag</text>
 </a>
 </g>
 </g>

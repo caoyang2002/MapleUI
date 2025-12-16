@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['keyactionhandler_0',['KeyActionHandler',['../class_u_i_lib_1_1_application_1_1_services_1_1_key_action_handler.html',1,'UILib::Application::Services']]],
-  ['keycombination_1',['KeyCombination',['../struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination.html',1,'UILib::Application::Services']]],
-  ['keypressedevent_2',['KeyPressedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html',1,'UILib::Domain::Events']]],
-  ['keyreleasedevent_3',['KeyReleasedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html',1,'UILib::Domain::Events']]]
+  ['irenderplatform_0',['IRenderPlatform',['../class_u_i_lib_1_1_infrastructure_1_1_i_render_platform.html',1,'UILib::Infrastructure']]],
+  ['irenderservice_1',['IRenderService',['../class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service.html',1,'UILib::Domain::Services']]],
+  ['iwindowplatform_2',['IWindowPlatform',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html',1,'UILib::Infrastructure']]],
+  ['iwindowrepository_3',['IWindowRepository',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_repository.html',1,'UILib::Infrastructure']]]
 ];

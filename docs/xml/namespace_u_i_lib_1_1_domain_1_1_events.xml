@@ -6,6 +6,11 @@
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" prot="public">UILib::Domain::Events::KeyPressedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" prot="public">UILib::Domain::Events::KeyReleasedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" prot="public">UILib::Domain::Events::TextInputEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event" prot="public">UILib::Domain::Events::MouseEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event" prot="public">UILib::Domain::Events::MousePressedEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event" prot="public">UILib::Domain::Events::MouseReleasedEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event" prot="public">UILib::Domain::Events::MouseMovedEvent</innerclass>
+    <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event" prot="public">UILib::Domain::Events::MouseScrollEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" prot="public">UILib::Domain::Events::WindowCreatedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" prot="public">UILib::Domain::Events::WindowClosedEvent</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" prot="public">UILib::Domain::Events::WindowResizedEvent</innerclass>
@@ -596,6 +601,47 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" line="64" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/KeyboardEvent.h" bodystart="64" bodyend="70"/>
+      </memberdef>
+      <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1_1_events_1a3b172508e66b2ec88a6a5730d8444dd2" prot="public" static="no" strong="yes">
+        <type></type>
+        <name>MouseButton</name>
+        <qualifiedname>UILib::Domain::Events::MouseButton</qualifiedname>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a3b172508e66b2ec88a6a5730d8444dd2a945d5e233cf7d6240f6b783b36a374ff" prot="public">
+          <name>Left</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a3b172508e66b2ec88a6a5730d8444dd2a92b09c7c48c520c3c55e497875da437c" prot="public">
+          <name>Right</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a3b172508e66b2ec88a6a5730d8444dd2ab1ca34f82e83c52b010f86955f264e05" prot="public">
+          <name>Middle</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <enumvalue id="namespace_u_i_lib_1_1_domain_1_1_events_1a3b172508e66b2ec88a6a5730d8444dd2a88183b946cc5f0e8c96b2e66e1c74a7e" prot="public">
+          <name>Unknown</name>
+          <briefdescription>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
+        <briefdescription>
+<para>鼠标按钮 </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/MouseEvent.h" line="16" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Events/MouseEvent.h" bodystart="16" bodyend="21"/>
       </memberdef>
       <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1_1_events_1a4524d33bc77a17bb3a422eecac519142" prot="public" static="no" strong="yes">
         <type></type>

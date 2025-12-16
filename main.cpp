@@ -1,8 +1,11 @@
 // ============================================================================
-// main.cpp - 键盘交互示例（修复线程问题）
+// main.cpp - DDD 架构使用示例
 // ============================================================================
+#include "src/Domain/UI/Label.h"
+#include "src/Domain/UI/TextInput.h"
 #include "src/Presentation/UIFacade.h"
 #include "src/Domain/Events/KeyboardEvent.h"
+#include "src/Domain/UI/Button.h"
 #include <iostream>
 #include "logger/include.h"
 
@@ -19,184 +22,143 @@ void setup_console() {}
 using namespace UILib;
 using namespace UILib::Domain::Events;
 
-// 显示帮助信息
-void print_help() {
-    std::cout << "\n=== 键盘快捷键帮助 ===" << std::endl;
-    std::cout << "Escape       - 关闭当前窗口" << std::endl;
-    std::cout << "Ctrl+Q       - 退出程序" << std::endl;
-    std::cout << "Ctrl+N       - 创建新窗口" << std::endl;
-    std::cout << "Ctrl+W       - 关闭当前窗口" << std::endl;
-    std::cout << "Ctrl+R       - 调整窗口大小" << std::endl;
-    std::cout << "F1           - 显示帮助" << std::endl;
-    std::cout << "Space        - 打印窗口信息" << std::endl;
-    std::cout << "Arrow Keys   - 移动窗口（演示）" << std::endl;
-    std::cout << "========================\n" << std::endl;
-}
-
 int main() {
     setup_console();
 
     try {
-        LOG_I("=== DDD Architecture with Keyboard Interaction ===");
+            LOG_I("=== DDD Architecture Demo ===");
 
-        // 创建 UI 门面
-        Presentation::UIFacade ui;
-        LOG_D("UI Facade created");
+            // ========== 应用层：通过 Facade 创建窗口 ==========
+            Presentation::UIFacade ui;
 
-        print_help();
+            auto main_window_result = ui.create_and_show_window(
+                Presentation::UIFacade::builder()
+                    .with_title("Login Form - DDD Architecture")
+                    .with_size(800, 600)
+                    .at_position(100, 100)
+                    .build()
+            );
 
-        // 创建主窗口
-        std::cout << "Creating main window..." << std::endl;
-        auto main_window_result = ui.create_and_show_window(
-            Presentation::UIFacade::builder()
-                .with_title("Interactive Demo - Press F1 for Help")
-                .with_size(800, 600)
-                .at_position(100, 100)
-                .build()
-        );
+            if (!main_window_result) {
+                LOG_E("Failed to create window:", main_window_result.error());
+                return 1;
+            }
 
-        if (!main_window_result) {
-            LOG_E("Failed to create main window:", main_window_result.error());
+            auto main_window = main_window_result.value();
+            LOG_S("Window created! ID:", main_window->id().value());
+
+            // ========== 重要：检查渲染服务是否已注入 ==========
+            auto canvas = main_window->canvas();
+            if (!canvas->render_service()) {
+                LOG_E("❌ Canvas render service not set!");
+                return 1;
+            } else {
+                LOG_S("✅ Canvas render service OK!");
+            }
+
+            // ========== 表示层：构建 UI 组件树 ==========
+
+            // 创建标题
+            auto title = std::make_shared<Domain::UI::Label>("Login Form");
+            title->set_position(20, 20);
+            title->set_foreground_color(Domain::UI::Color::Blue());
+            title->set_font_size(24);
+
+            // 创建用户名输入框
+            auto username = std::make_shared<Domain::UI::TextInput>("Username");
+            username->set_position(20, 60);
+            username->set_size(280, 30);
+
+            // 创建密码输入框
+            auto password = std::make_shared<Domain::UI::TextInput>("Password");
+            password->set_position(20, 100);
+            password->set_size(280, 30);
+
+            // 创建提交按钮
+            auto submit_btn = std::make_shared<Domain::UI::Button>("Submit");
+            submit_btn->set_position(20, 140);
+            submit_btn->set_size(280, 40);
+            submit_btn->set_on_click([username, password]() {
+                std::cout << "\n=== Login Attempt ===" << std::endl;
+                std::cout << "Username: " << username->text() << std::endl;
+                std::cout << "Password: " << password->text() << std::endl;
+            });
+
+            // 创建取消按钮
+            auto cancel_btn = std::make_shared<Domain::UI::Button>("Cancel");
+            cancel_btn->set_position(20, 190);
+            cancel_btn->set_size(280, 40);
+            cancel_btn->set_on_click([username, password]() {
+                username->set_text("");
+                password->set_text("");
+                std::cout << "Form cleared" << std::endl;
+            });
+
+            // ========== 通过 Canvas 聚合根添加组件 ==========
+            LOG_I("Adding widgets to canvas...");
+            canvas->add_widget(title);
+            canvas->add_widget(username);
+            canvas->add_widget(password);
+            canvas->add_widget(submit_btn);
+            canvas->add_widget(cancel_btn);
+
+            // ========== 验证组件是否获得了渲染服务 ==========
+            LOG_I("Checking widget render services...");
+            if (title->render_service()) {
+                LOG_S("✅ Title has render service");
+            } else {
+                LOG_E("❌ Title missing render service");
+            }
+
+            if (submit_btn->render_service()) {
+                LOG_S("✅ Submit button has render service");
+            } else {
+                LOG_E("❌ Submit button missing render service");
+            }
+
+            // ========== 立即渲染一次 ==========
+            LOG_I("Performing initial render...");
+            main_window->render();
+
+            // ========== 设置快捷键 ==========
+            ui.register_shortcut(Key::F1, []() {
+                std::cout << "\n=== Keyboard Shortcuts ===" << std::endl;
+                std::cout << "F1         - Show this help" << std::endl;
+                std::cout << "Ctrl+N     - New window" << std::endl;
+                std::cout << "Ctrl+Q     - Quit application" << std::endl;
+                std::cout << "Tab        - Switch between fields" << std::endl;
+                std::cout << "Enter      - Submit form" << std::endl;
+            });
+
+            ui.register_shortcut(Key::Enter, [submit_btn]() {
+                std::cout << "Enter pressed - triggering submit" << std::endl;
+                submit_btn->handle_mouse_press(25, 145);
+                submit_btn->handle_mouse_release(25, 145);
+            });
+
+            // ========== 订阅领域事件 ==========
+            main_window->subscribe_event<Domain::Events::WindowResizedEvent>(
+                [main_window](const auto& event) {
+                    LOG_I("Window resized:",
+                          event.new_size.width(), "x", event.new_size.height());
+                    // 重新渲染
+                    main_window->render();
+                }
+            );
+
+            std::cout << "\n=== Application Started ===" << std::endl;
+            std::cout << "Press F1 for help" << std::endl;
+            std::cout << "Press Ctrl+Q to exit\n" << std::endl;
+
+            // ========== 运行事件循环 ==========
+            ui.run();
+
+            LOG_S("Program exited cleanly");
+
+        } catch (const std::exception& e) {
+            LOG_E("Error:", e.what());
             return 1;
         }
 
-        auto main_window = main_window_result.value();
-        LOG_S("Main window created! ID:", main_window->id().value());
-
-        // ========== 注册全局快捷键 ==========
-
-        // F1 - 显示帮助
-        ui.register_shortcut(Key::F1, []() {
-            print_help();
-        });
-
-        // Ctrl+N - 创建新窗口
-        // 注意：这里直接在主线程中创建窗口
-        ui.register_shortcut(
-            Key::N,
-            KeyModifier::Control,
-            [&ui]() {
-                static int window_count = 1;
-                LOG_I("Creating new window...");
-
-                auto result = ui.create_and_show_window(
-                    Presentation::UIFacade::builder()
-                        .with_title("New Window " + std::to_string(++window_count))
-                        .with_size(600, 400)
-                        .at_position(150 + window_count * 30, 150 + window_count * 30)
-                        .build()
-                );
-
-                if (result) {
-                    LOG_S("New window created! ID:", result.value()->id().value());
-                } else {
-                    LOG_E("Failed to create window:", result.error());
-                }
-            }
-        );
-
-        // Ctrl+Q - 退出程序
-        ui.register_shortcut(
-            Key::Q,
-            KeyModifier::Control,
-            [&ui]() {
-                LOG_I("Exiting program...");
-                ui.stop();
-            }
-        );
-
-        // Space - 打印窗口信息
-        ui.register_shortcut(Key::Space, [&ui]() {
-            std::cout << "\n=== Current Windows ===" << std::endl;
-            auto windows = ui.all_windows();
-            if (windows.empty()) {
-                std::cout << "  No windows" << std::endl;
-            } else {
-                for (const auto& window : windows) {
-                    std::cout << "  Window ID: " << window->id().value()
-                             << " | Title: " << window->title().value()
-                             << " | Size: " << window->size().width() << "x" << window->size().height()
-                             << " | Visible: " << (window->is_visible() ? "Yes" : "No")
-                             << std::endl;
-                }
-            }
-            std::cout << "======================\n" << std::endl;
-        });
-
-        // Ctrl+R - 调整主窗口大小
-        ui.register_shortcut(
-            Key::R,
-            KeyModifier::Control,
-            [&ui, main_window]() {
-                static bool enlarged = false;
-                enlarged = !enlarged;
-
-                auto new_size = enlarged ?
-                    std::make_pair(1000, 800) :
-                    std::make_pair(800, 600);
-
-                LOG_I("Resizing window to", new_size.first, "x", new_size.second);
-                auto result = ui.resize_window(
-                    main_window->id(),
-                    new_size.first,
-                    new_size.second
-                );
-
-                if (result) {
-                    LOG_S("Window resized successfully");
-                } else {
-                    LOG_E("Resize failed:", result.error());
-                }
-            }
-        );
-
-        // 方向键 - 移动窗口（演示 - 未实现）
-        ui.register_shortcut(Key::Up, []() {
-            LOG_D("Move window up (not implemented yet)");
-        });
-
-        ui.register_shortcut(Key::Down, []() {
-            LOG_D("Move window down (not implemented yet)");
-        });
-
-        ui.register_shortcut(Key::Left, []() {
-            LOG_D("Move window left (not implemented yet)");
-        });
-
-        ui.register_shortcut(Key::Right, []() {
-            LOG_D("Move window right (not implemented yet)");
-        });
-
-        // ========== 订阅窗口事件 ==========
-
-        main_window->subscribe_event<Domain::Events::WindowClosedEvent>(
-            [](const auto& event) {
-                LOG_I("Window", event.window_id.value(), "closed");
-            }
-        );
-
-        main_window->subscribe_event<Domain::Events::WindowResizedEvent>(
-            [](const auto& event) {
-                LOG_I("Window", event.window_id.value(),
-                     "resized to", event.new_size.width(), "x", event.new_size.height());
-            }
-        );
-
-        // ========== 运行事件循环 ==========
-
-        std::cout << "\nEntering event loop..." << std::endl;
-        std::cout << "Press F1 for help" << std::endl;
-        std::cout << "Press Ctrl+N to create a new window" << std::endl;
-        std::cout << "Press Ctrl+Q to exit\n" << std::endl;
-
-        ui.run();
-
-        LOG_S("Program exited cleanly");
+        return 0;
     }
-    catch (const std::exception& e) {
-        LOG_E("Error:", e.what());
-        return 1;
-    }
-
-    return 0;
-}

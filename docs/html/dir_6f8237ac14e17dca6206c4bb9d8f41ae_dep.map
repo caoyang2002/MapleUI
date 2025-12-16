@@ -1,7 +1,10 @@
 <map id="/Users/simons/Documents/Github/MapleUI/src/Domain/Services" name="/Users/simons/Documents/Github/MapleUI/src/Domain/Services">
-<area shape="rect" id="node1" href="dir_cb09a538f56a8055675b22cfa6aa9bd1.html" title="Entities" alt="" coords="30,126,95,152"/>
-<area shape="rect" id="node2" href="dir_6f8237ac14e17dca6206c4bb9d8f41ae.html" title="Services" alt="" coords="26,52,99,78"/>
-<area shape="poly" id="edge1" href="dir_000011_000004.html" alt="" coords="65,78,65,110,60,110,60,78"/>
-<area shape="rect" id="edge1-headlabel" href="dir_000011_000004.html" title="1" alt="" coords="68,100,75,115"/>
-<area shape="rect" id="clust1" href="dir_7bddcce0132bed3f5341e174952f66b9.html" title="Domain" alt="" coords="16,16,109,162"/>
+<area shape="rect" id="node1" href="dir_6baeeee539991da5e46e1978ea088705.html" title="ValueObjects" alt="" coords="27,126,125,152"/>
+<area shape="rect" id="node2" href="dir_cb09a538f56a8055675b22cfa6aa9bd1.html" title="Entities" alt="" coords="149,126,214,152"/>
+<area shape="rect" id="node3" href="dir_6f8237ac14e17dca6206c4bb9d8f41ae.html" title="Services" alt="" coords="90,52,163,78"/>
+<area shape="poly" id="edge1" href="dir_000011_000016.html" alt="" coords="120,80,95,115,91,112,116,77"/>
+<area shape="rect" id="edge1-headlabel" href="dir_000011_000016.html" title="1" alt="" coords="98,108,105,123"/>
+<area shape="poly" id="edge2" href="dir_000011_000004.html" alt="" coords="138,77,165,112,161,115,134,80"/>
+<area shape="rect" id="edge2-headlabel" href="dir_000011_000004.html" title="1" alt="" coords="164,99,171,114"/>
+<area shape="rect" id="clust1" href="dir_7bddcce0132bed3f5341e174952f66b9.html" title="Domain" alt="" coords="16,16,225,162"/>
 </map>

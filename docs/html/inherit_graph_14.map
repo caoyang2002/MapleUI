@@ -1,3 +1,11 @@
 <map id="类继承关系图" name="类继承关系图">
-<area shape="rect" id="Node000000" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event.html" title=" " alt="" coords="5,5,160,46"/>
+<area shape="rect" id="Node000000" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event.html" title="鼠标事件基类" alt="" coords="5,104,160,145"/>
+<area shape="rect" id="Node000001" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event.html" title="鼠标移动事件" alt="" coords="209,5,364,46"/>
+<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="133,94,207,57,234,44,236,49,209,61,136,99"/>
+<area shape="rect" id="Node000002" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event.html" title="鼠标按下事件" alt="" coords="209,71,364,111"/>
+<area shape="poly" id="edge8_Node000000_Node000002" title=" " alt="" coords="175,107,208,101,209,106,175,112"/>
+<area shape="rect" id="Node000003" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event.html" title="鼠标释放事件" alt="" coords="208,136,365,177"/>
+<area shape="poly" id="edge9_Node000000_Node000003" title=" " alt="" coords="175,136,208,141,207,147,175,141"/>
+<area shape="rect" id="Node000004" href="$struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event.html" title="鼠标滚轮事件" alt="" coords="209,201,364,242"/>
+<area shape="poly" id="edge10_Node000000_Node000004" title=" " alt="" coords="137,150,209,186,236,198,234,203,207,191,134,155"/>
 </map>

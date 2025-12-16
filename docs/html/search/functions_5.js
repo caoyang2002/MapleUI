@@ -1,5 +1,9 @@
 var searchData=
 [
-  ['find_5fby_5fid_0',['find_by_id',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_repository.html#a3328692f669b5706721065fb02bb84ee',1,'UILib::Infrastructure::IWindowRepository::find_by_id()'],['../class_u_i_lib_1_1_infrastructure_1_1_window_repository.html#ad8e08fa7060656cb35fcf60f215dfb93',1,'UILib::Infrastructure::WindowRepository::find_by_id()']]],
-  ['from_5ftuple_1',['from_tuple',['../class_u_i_lib_1_1_domain_1_1_position.html#a3b560b53f64a6e802f6e489140070a19',1,'UILib::Domain::Position']]]
+  ['fill_5frect_0',['fill_rect',['../class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service.html#adade5a797999ebc486b6ea6bc119ed7c',1,'UILib::Domain::Services::IRenderService::fill_rect()'],['../class_u_i_lib_1_1_infrastructure_1_1_i_render_platform.html#a75a6235676a645f91897260646b6a785',1,'UILib::Infrastructure::IRenderPlatform::fill_rect()'],['../class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter.html#a20be5df0e6d867eae5d056c461b48e11',1,'UILib::Infrastructure::RenderServiceAdapter::fill_rect()']]],
+  ['find_5fby_5fid_1',['find_by_id',['../class_u_i_lib_1_1_infrastructure_1_1_i_window_repository.html#a3328692f669b5706721065fb02bb84ee',1,'UILib::Infrastructure::IWindowRepository::find_by_id()'],['../class_u_i_lib_1_1_infrastructure_1_1_window_repository.html#ad8e08fa7060656cb35fcf60f215dfb93',1,'UILib::Infrastructure::WindowRepository::find_by_id()']]],
+  ['find_5fwidget_2',['find_widget',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas.html#a36b3ac9724f53f9e3c7085074ec4ad1d',1,'UILib::Domain::UI::Canvas']]],
+  ['font_5fsize_3',['font_size',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_button.html#a302ea5c4d1a4946402643c0d22e99dc5',1,'UILib::Domain::UI::Button::font_size()'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_label.html#a5d2f33694943f1a5ef0237ee807dd9af',1,'UILib::Domain::UI::Label::font_size()'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_text_input.html#a13a124e61e08fd0bd14bf932bb9b5388',1,'UILib::Domain::UI::TextInput::font_size()']]],
+  ['foreground_5fcolor_4',['foreground_color',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#a32d2c7d539133423dc9cfddd0f816642',1,'UILib::Domain::UI::Widget']]],
+  ['from_5ftuple_5',['from_tuple',['../class_u_i_lib_1_1_domain_1_1_position.html#a3b560b53f64a6e802f6e489140070a19',1,'UILib::Domain::Position']]]
 ];

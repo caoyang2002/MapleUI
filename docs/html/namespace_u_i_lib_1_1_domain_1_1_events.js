@@ -4,6 +4,11 @@ var namespace_u_i_lib_1_1_domain_1_1_events =
     [ "KeyPressedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" ],
     [ "KeyReleasedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" ],
     [ "TextInputEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" ],
+    [ "MouseEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event" ],
+    [ "MousePressedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event" ],
+    [ "MouseReleasedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event" ],
+    [ "MouseMovedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event" ],
+    [ "MouseScrollEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event" ],
     [ "WindowCreatedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" ],
     [ "WindowClosedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" ],
     [ "WindowResizedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" ],
@@ -98,6 +103,12 @@ var namespace_u_i_lib_1_1_domain_1_1_events =
       [ "Control", "namespace_u_i_lib_1_1_domain_1_1_events.html#a79dd59d0620581c2dc6282b7eedcf39eaa1595abbb4c3a326636dd178757cd6c1", null ],
       [ "Alt", "namespace_u_i_lib_1_1_domain_1_1_events.html#a79dd59d0620581c2dc6282b7eedcf39eaa2e92861b757ab878312dd57993d60cf", null ],
       [ "Super", "namespace_u_i_lib_1_1_domain_1_1_events.html#a79dd59d0620581c2dc6282b7eedcf39ea0ce3266d4eb71ad50f7a90aee6d21dcd", null ]
+    ] ],
+    [ "MouseButton", "namespace_u_i_lib_1_1_domain_1_1_events.html#a3b172508e66b2ec88a6a5730d8444dd2", [
+      [ "Left", "namespace_u_i_lib_1_1_domain_1_1_events.html#a3b172508e66b2ec88a6a5730d8444dd2a945d5e233cf7d6240f6b783b36a374ff", null ],
+      [ "Right", "namespace_u_i_lib_1_1_domain_1_1_events.html#a3b172508e66b2ec88a6a5730d8444dd2a92b09c7c48c520c3c55e497875da437c", null ],
+      [ "Middle", "namespace_u_i_lib_1_1_domain_1_1_events.html#a3b172508e66b2ec88a6a5730d8444dd2ab1ca34f82e83c52b010f86955f264e05", null ],
+      [ "Unknown", "namespace_u_i_lib_1_1_domain_1_1_events.html#a3b172508e66b2ec88a6a5730d8444dd2a88183b946cc5f0e8c96b2e66e1c74a7e", null ]
     ] ],
     [ "has_modifier", "namespace_u_i_lib_1_1_domain_1_1_events.html#a778dd9cc0037764f56e030082863ac46", null ],
     [ "key_to_string", "namespace_u_i_lib_1_1_domain_1_1_events.html#aef50875018b78762170b240a0471ae31", null ],

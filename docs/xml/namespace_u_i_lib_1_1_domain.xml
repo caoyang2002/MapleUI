@@ -12,6 +12,7 @@
     <innerconcept refid="concept_u_i_lib_1_1_domain_1_1_numeric">UILib::Domain::Numeric</innerconcept>
     <innernamespace refid="namespace_u_i_lib_1_1_domain_1_1_entities">UILib::Domain::Entities</innernamespace>
     <innernamespace refid="namespace_u_i_lib_1_1_domain_1_1_events">UILib::Domain::Events</innernamespace>
+    <innernamespace refid="namespace_u_i_lib_1_1_domain_1_1_u_i">UILib::Domain::UI</innernamespace>
     <innernamespace refid="namespace_u_i_lib_1_1_domain_1_1_services">UILib::Domain::Services</innernamespace>
     <sectiondef kind="enum">
       <memberdef kind="enum" id="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82" prot="public" static="no" strong="yes">
@@ -59,7 +60,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="17" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="17" bodyend="23"/>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="21" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="21" bodyend="27"/>
       </memberdef>
     </sectiondef>
     <sectiondef kind="typedef">
@@ -175,7 +176,7 @@
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" line="96" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Common/Expected.h" bodystart="96" bodyend="98"/>
         <referencedby refid="class_u_i_lib_1_1_presentation_1_1_u_i_facade_1a9a1927f02aa5a6cae546eb7a4b96785a" compoundref="_u_i_facade_8cpp" startline="56" endline="85">UILib::Presentation::UIFacade::create_and_show_window</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="19" endline="56">UILib::Application::CreateWindowUseCase::execute</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_application_1_1_create_window_use_case_1af0275d70730668a241e0f8c53bc707e3" compoundref="_create_window_use_case_8cpp" startline="26" endline="98">UILib::Application::CreateWindowUseCase::execute</referencedby>
       </memberdef>
       <memberdef kind="function" id="namespace_u_i_lib_1_1_domain_1a0a229a84d6136774d40a99e4a50d979f" prot="public" static="no" const="no" explicit="no" inline="no" virt="non-virtual">
         <templateparamlist>

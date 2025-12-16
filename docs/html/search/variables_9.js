@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['new_5fposition_0',['new_position',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event.html#a72bde698c5875f7d7919515917a9b0f0',1,'UILib::Domain::Events::WindowMovedEvent']]],
-  ['new_5fsize_1',['new_size',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event.html#a7ae8b5ab177c21cf7c71e3d8c1c37766',1,'UILib::Domain::Events::WindowResizedEvent']]],
-  ['next_5fid_5f_2',['next_id_',['../class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id.html#aea0b14be087f9f53c56eb7562b3c8e07',1,'UILib::Domain::Entities::WindowId']]]
+  ['key_0',['key',['../struct_u_i_lib_1_1_application_1_1_services_1_1_key_combination.html#a942c6e6bc8d8a191616235a418bea73b',1,'UILib::Application::Services::KeyCombination::key'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html#a5a1524451d4e7163f3c109ff46807d86',1,'UILib::Domain::Events::KeyPressedEvent::key'],['../struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html#acbc40c0c5d10f9fd122f94bc23072fb9',1,'UILib::Domain::Events::KeyReleasedEvent::key']]]
 ];

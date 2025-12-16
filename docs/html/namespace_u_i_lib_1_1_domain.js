@@ -2,6 +2,7 @@ var namespace_u_i_lib_1_1_domain =
 [
     [ "Entities", "namespace_u_i_lib_1_1_domain_1_1_entities.html", "namespace_u_i_lib_1_1_domain_1_1_entities" ],
     [ "Events", "namespace_u_i_lib_1_1_domain_1_1_events.html", "namespace_u_i_lib_1_1_domain_1_1_events" ],
+    [ "UI", "namespace_u_i_lib_1_1_domain_1_1_u_i.html", "namespace_u_i_lib_1_1_domain_1_1_u_i" ],
     [ "Services", "namespace_u_i_lib_1_1_domain_1_1_services.html", "namespace_u_i_lib_1_1_domain_1_1_services" ],
     [ "Expected", "class_u_i_lib_1_1_domain_1_1_expected.html", "class_u_i_lib_1_1_domain_1_1_expected" ],
     [ "Expected&lt; void, E &gt;", "class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4.html", "class_u_i_lib_1_1_domain_1_1_expected_3_01void_00_01_e_01_4" ],

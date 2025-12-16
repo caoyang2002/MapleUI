@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 903;
+var viewWidth = 1609;
 var viewHeight = 672;
 var sectionId = 'dynsection-1';
 </script>
@@ -59,10 +59,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="250.86,-663.75 110.36,-663.75 110.36,-622 250.86,-622 250.86,-663.75"/>
-<text xml:space="preserve" text-anchor="start" x="118.36" y="-650.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="118.36" y="-639" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="180.61" y="-627.75" font-family="Helvetica,sans-Serif" font-size="10.00">/ValueObjects/Position.h</text>
+<polygon fill="#999999" stroke="#666666" points="797.5,-663.75 657,-663.75 657,-622 797.5,-622 797.5,-663.75"/>
+<text xml:space="preserve" text-anchor="start" x="665" y="-650.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="665" y="-639" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="727.25" y="-627.75" font-family="Helvetica,sans-Serif" font-size="10.00">/ValueObjects/Position.h</text>
 </a>
 </g>
 </g>
@@ -70,10 +70,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000002" class="node">
 <title>Node2</title>
 <g id="a_Node000002"><a xlink:href="_rectangle_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="250.86,-508.25 110.36,-508.25 110.36,-466.5 250.86,-466.5 250.86,-508.25"/>
-<text xml:space="preserve" text-anchor="start" x="118.36" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="118.36" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="180.61" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Entities/Rectangle.h</text>
+<polygon fill="white" stroke="#666666" points="638.5,-586 498,-586 498,-544.25 638.5,-544.25 638.5,-586"/>
+<text xml:space="preserve" text-anchor="start" x="506" y="-572.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="506" y="-561.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="568.25" y="-550" font-family="Helvetica,sans-Serif" font-size="10.00">/Entities/Rectangle.h</text>
 </a>
 </g>
 </g>
@@ -81,8 +81,8 @@ var sectionId = 'dynsection-1';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M180.61,-610.51C180.61,-579.96 180.61,-534.42 180.61,-508.45"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="177.11,-610.29 180.61,-620.29 184.11,-610.29 177.11,-610.29"/>
+<path fill="none" stroke="#63b8ff" d="M674.45,-616.72C653.84,-606.9 630.51,-595.79 610.98,-586.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="672.74,-619.78 683.27,-620.92 675.75,-613.46 672.74,-619.78"/>
 </a>
 </g>
 </g>
@@ -90,10 +90,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000003" class="node">
 <title>Node3</title>
 <g id="a_Node000003"><a xlink:href="_window_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="299.86,-430.5 159.36,-430.5 159.36,-388.75 299.86,-388.75 299.86,-430.5"/>
-<text xml:space="preserve" text-anchor="start" x="167.36" y="-417" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="167.36" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="229.61" y="-394.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Entities/Window.h</text>
+<polygon fill="white" stroke="#666666" points="646.5,-430.5 506,-430.5 506,-388.75 646.5,-388.75 646.5,-430.5"/>
+<text xml:space="preserve" text-anchor="start" x="514" y="-417" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="514" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="576.25" y="-394.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Entities/Window.h</text>
 </a>
 </g>
 </g>
@@ -101,8 +101,8 @@ var sectionId = 'dynsection-1';
 <g id="edge30_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge30_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M150.91,-613.55C116.99,-577.68 70.04,-514.74 101.61,-466.5 114.76,-446.42 136.88,-433.51 159.07,-425.23"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="148.23,-615.82 157.71,-620.55 153.25,-610.94 148.23,-615.82"/>
+<path fill="none" stroke="#63b8ff" d="M645.5,-633.46C584.56,-625.31 508.67,-610.5 489.25,-586 449.67,-536.05 514.74,-465.19 552.4,-430.85"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="644.82,-636.91 655.18,-634.72 645.72,-629.96 644.82,-636.91"/>
 </a>
 </g>
 </g>
@@ -110,10 +110,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000016" class="node">
 <title>Node16</title>
 <g id="a_Node000016"><a xlink:href="_window_event_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="348.86,-586 208.36,-586 208.36,-544.25 348.86,-544.25 348.86,-586"/>
-<text xml:space="preserve" text-anchor="start" x="216.36" y="-572.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="216.36" y="-561.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="278.61" y="-550" font-family="Helvetica,sans-Serif" font-size="10.00">/Events/WindowEvent.h</text>
+<polygon fill="white" stroke="#666666" points="797.5,-586 657,-586 657,-544.25 797.5,-544.25 797.5,-586"/>
+<text xml:space="preserve" text-anchor="start" x="665" y="-572.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="665" y="-561.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="727.25" y="-550" font-family="Helvetica,sans-Serif" font-size="10.00">/Events/WindowEvent.h</text>
 </a>
 </g>
 </g>
@@ -121,8 +121,48 @@ var sectionId = 'dynsection-1';
 <g id="edge31_Node000001_Node000016" class="edge">
 <title>Node1&#45;&gt;Node16</title>
 <g id="a_edge31_Node000001_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M215.79,-614.69C227.82,-605.39 241.07,-595.15 252.28,-586.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="213.84,-611.76 208.07,-620.65 218.13,-617.3 213.84,-611.76"/>
+<path fill="none" stroke="#63b8ff" d="M727.25,-610.25C727.25,-602.21 727.25,-593.79 727.25,-586.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="723.75,-610.06 727.25,-620.06 730.75,-610.06 723.75,-610.06"/>
+</a>
+</g>
+</g>
+<!-- Node18 -->
+<g id="Node000018" class="node">
+<title>Node18</title>
+<g id="a_Node000018"><a xlink:href="_widget_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1099.5,-586 959,-586 959,-544.25 1099.5,-544.25 1099.5,-586"/>
+<text xml:space="preserve" text-anchor="start" x="967" y="-572.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="967" y="-561.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="1029.25" y="-550" font-family="Helvetica,sans-Serif" font-size="10.00">/UI/Widget.h</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node18 -->
+<g id="edge35_Node000001_Node000018" class="edge">
+<title>Node1&#45;&gt;Node18</title>
+<g id="a_edge35_Node000001_Node000018"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M808.71,-621.44C855.56,-609.69 913.83,-595.07 958.71,-583.82"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="807.99,-618.01 799.14,-623.84 809.69,-624.8 807.99,-618.01"/>
+</a>
+</g>
+</g>
+<!-- Node23 -->
+<g id="Node000023" class="node">
+<title>Node23</title>
+<g id="a_Node000023"><a xlink:href="_i_render_platform_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1600.5,-508.25 1436,-508.25 1436,-466.5 1600.5,-466.5 1600.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="1444" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="1444" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
+<text xml:space="preserve" text-anchor="middle" x="1518.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Platform/IRenderPlatform.h</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node23 -->
+<g id="edge44_Node000001_Node000023" class="edge">
+<title>Node1&#45;&gt;Node23</title>
+<g id="a_edge44_Node000001_Node000023"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M808.89,-632.02C886.28,-622.18 1005.62,-605.7 1108.25,-586 1225.56,-563.48 1359.98,-529.98 1441.99,-508.66"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="808.77,-628.51 799.29,-633.23 809.65,-635.45 808.77,-628.51"/>
 </a>
 </g>
 </g>
@@ -130,8 +170,8 @@ var sectionId = 'dynsection-1';
 <g id="edge2_Node000002_Node000003" class="edge">
 <title>Node2&#45;&gt;Node3</title>
 <g id="a_edge2_Node000002_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M199.99,-456.43C205.51,-447.89 211.39,-438.8 216.45,-430.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="197.06,-454.51 194.57,-464.8 202.94,-458.31 197.06,-454.51"/>
+<path fill="none" stroke="#63b8ff" d="M563.37,-532.48C561.14,-513.33 559.54,-488.45 562.25,-466.5 563.73,-454.49 566.94,-441.35 569.91,-430.83"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="559.89,-532.9 564.65,-542.36 566.83,-532 559.89,-532.9"/>
 </a>
 </g>
 </g>
@@ -139,10 +179,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000004" class="node">
 <title>Node4</title>
 <g id="a_Node000004"><a xlink:href="_create_window_use_case_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="889.86,-197.25 707.36,-197.25 707.36,-155.5 889.86,-155.5 889.86,-197.25"/>
-<text xml:space="preserve" text-anchor="start" x="715.36" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="715.36" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="798.61" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CreateWindowUseCase.h</text>
+<polygon fill="white" stroke="#666666" points="857.5,-197.25 675,-197.25 675,-155.5 857.5,-155.5 857.5,-197.25"/>
+<text xml:space="preserve" text-anchor="start" x="683" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="683" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="766.25" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CreateWindowUseCase.h</text>
 </a>
 </g>
 </g>
@@ -150,8 +190,8 @@ var sectionId = 'dynsection-1';
 <g id="edge3_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M311.31,-399.18C446.3,-381.87 707.26,-340.71 769.61,-275 789.69,-253.84 795.94,-219.4 797.84,-197.59"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="311.21,-395.66 301.73,-400.39 312.09,-402.61 311.21,-395.66"/>
+<path fill="none" stroke="#63b8ff" d="M642.06,-383.7C687.49,-362.49 744.09,-327.09 769.25,-275 781.13,-250.42 776.88,-218.14 772.09,-197.57"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="640.71,-380.47 633.04,-387.78 643.6,-386.85 640.71,-380.47"/>
 </a>
 </g>
 </g>
@@ -159,10 +199,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000006" class="node">
 <title>Node6</title>
 <g id="a_Node000006"><a xlink:href="_u_i_facade_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="521.36,-119.5 359.86,-119.5 359.86,-77.75 521.36,-77.75 521.36,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="367.86" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="367.86" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Presentation</text>
-<text xml:space="preserve" text-anchor="middle" x="440.61" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UIFacade.h</text>
+<polygon fill="white" stroke="#666666" points="631,-119.5 469.5,-119.5 469.5,-77.75 631,-77.75 631,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="477.5" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="477.5" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Presentation</text>
+<text xml:space="preserve" text-anchor="middle" x="550.25" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UIFacade.h</text>
 </a>
 </g>
 </g>
@@ -170,8 +210,8 @@ var sectionId = 'dynsection-1';
 <g id="edge29_Node000003_Node000006" class="edge">
 <title>Node3&#45;&gt;Node6</title>
 <g id="a_edge29_Node000003_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M153.51,-383.88C136.4,-375.84 119.28,-365.59 105.61,-352.75 36.43,-287.73 -38.9,-226.95 23.61,-155.5 34.57,-142.98 241.27,-119.97 359.46,-107.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="151.62,-386.87 162.18,-387.74 154.47,-380.47 151.62,-386.87"/>
+<path fill="none" stroke="#63b8ff" d="M645.57,-384.24C754.78,-342.18 946.62,-251.22 866.25,-155.5 836.51,-120.08 706.79,-127.58 661.25,-119.5 651.61,-117.79 641.5,-115.99 631.48,-114.2"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="644.47,-380.92 636.36,-387.74 646.95,-387.46 644.47,-380.92"/>
 </a>
 </g>
 </g>
@@ -179,10 +219,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000008" class="node">
 <title>Node8</title>
 <g id="a_Node000008"><a xlink:href="_show_window_use_case_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="210.61,-197.25 32.61,-197.25 32.61,-155.5 210.61,-155.5 210.61,-197.25"/>
-<text xml:space="preserve" text-anchor="start" x="40.61" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="40.61" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="121.61" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ShowWindowUseCase.h</text>
+<polygon fill="white" stroke="#666666" points="183.25,-197.25 5.25,-197.25 5.25,-155.5 183.25,-155.5 183.25,-197.25"/>
+<text xml:space="preserve" text-anchor="start" x="13.25" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="13.25" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="94.25" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ShowWindowUseCase.h</text>
 </a>
 </g>
 </g>
@@ -190,8 +230,8 @@ var sectionId = 'dynsection-1';
 <g id="edge7_Node000003_Node000008" class="edge">
 <title>Node3&#45;&gt;Node8</title>
 <g id="a_edge7_Node000003_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M185.8,-382.23C151.63,-358.85 106.71,-321.29 86.61,-275 79.22,-257.98 81.49,-251.08 86.61,-233.25 90.31,-220.38 97.94,-207.6 105.13,-197.52"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="183.6,-384.97 193.86,-387.6 187.48,-379.14 183.6,-384.97"/>
+<path fill="none" stroke="#63b8ff" d="M494.7,-398.56C368.47,-381.08 135.24,-340.58 87.25,-275 70.79,-252.51 78.29,-218.77 85.81,-197.42"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="493.95,-401.99 504.33,-399.87 494.9,-395.05 493.95,-401.99"/>
 </a>
 </g>
 </g>
@@ -199,10 +239,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000010" class="node">
 <title>Node10</title>
 <g id="a_Node000010"><a xlink:href="_window_service_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="248.86,-275 108.36,-275 108.36,-233.25 248.86,-233.25 248.86,-275"/>
-<text xml:space="preserve" text-anchor="start" x="116.36" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="116.36" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="178.61" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Services/WindowService.h</text>
+<polygon fill="white" stroke="#666666" points="258.5,-275 118,-275 118,-233.25 258.5,-233.25 258.5,-275"/>
+<text xml:space="preserve" text-anchor="start" x="126" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="126" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="188.25" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Services/WindowService.h</text>
 </a>
 </g>
 </g>
@@ -210,8 +250,8 @@ var sectionId = 'dynsection-1';
 <g id="edge10_Node000003_Node000010" class="edge">
 <title>Node3&#45;&gt;Node10</title>
 <g id="a_edge10_Node000003_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M219.33,-377.67C209.18,-347.11 193.95,-301.29 185.28,-275.2"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="215.99,-378.73 222.47,-387.12 222.64,-376.53 215.99,-378.73"/>
+<path fill="none" stroke="#63b8ff" d="M514.75,-384.29C438.66,-354.19 310.5,-303.49 239.49,-275.4"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="513.13,-387.42 523.72,-387.84 515.71,-380.91 513.13,-387.42"/>
 </a>
 </g>
 </g>
@@ -219,10 +259,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000012" class="node">
 <title>Node12</title>
 <g id="a_Node000012"><a xlink:href="_i_window_platform_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="541.86,-352.75 377.36,-352.75 377.36,-311 541.86,-311 541.86,-352.75"/>
-<text xml:space="preserve" text-anchor="start" x="385.36" y="-339.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="385.36" y="-328" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
-<text xml:space="preserve" text-anchor="middle" x="459.61" y="-316.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Platform/IWindowPlatform.h</text>
+<polygon fill="white" stroke="#666666" points="662.5,-352.75 498,-352.75 498,-311 662.5,-311 662.5,-352.75"/>
+<text xml:space="preserve" text-anchor="start" x="506" y="-339.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="506" y="-328" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
+<text xml:space="preserve" text-anchor="middle" x="580.25" y="-316.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Platform/IWindowPlatform.h</text>
 </a>
 </g>
 </g>
@@ -230,8 +270,8 @@ var sectionId = 'dynsection-1';
 <g id="edge14_Node000003_Node000012" class="edge">
 <title>Node3&#45;&gt;Node12</title>
 <g id="a_edge14_Node000003_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M301.92,-384.81C332.72,-374.67 368.27,-362.96 397.81,-353.23"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="301.09,-381.4 292.69,-387.85 303.28,-388.05 301.09,-381.4"/>
+<path fill="none" stroke="#63b8ff" d="M577.92,-377C578.34,-368.96 578.79,-360.54 579.18,-353.23"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="574.43,-376.64 577.4,-386.81 581.42,-377.01 574.43,-376.64"/>
 </a>
 </g>
 </g>
@@ -239,10 +279,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000015" class="node">
 <title>Node15</title>
 <g id="a_Node000015"><a xlink:href="_i_window_repository_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="474.11,-275 305.11,-275 305.11,-233.25 474.11,-233.25 474.11,-275"/>
-<text xml:space="preserve" text-anchor="start" x="313.11" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="313.11" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
-<text xml:space="preserve" text-anchor="middle" x="389.61" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Repositories/IWindowRepository.h</text>
+<polygon fill="white" stroke="#666666" points="483.75,-275 314.75,-275 314.75,-233.25 483.75,-233.25 483.75,-275"/>
+<text xml:space="preserve" text-anchor="start" x="322.75" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="322.75" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
+<text xml:space="preserve" text-anchor="middle" x="399.25" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Repositories/IWindowRepository.h</text>
 </a>
 </g>
 </g>
@@ -250,8 +290,8 @@ var sectionId = 'dynsection-1';
 <g id="edge28_Node000003_Node000015" class="edge">
 <title>Node3&#45;&gt;Node15</title>
 <g id="a_edge28_Node000003_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M258.55,-380.86C290.22,-350.48 340.23,-302.5 368.44,-275.44"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="256.42,-378.06 251.62,-387.51 261.26,-383.11 256.42,-378.06"/>
+<path fill="none" stroke="#63b8ff" d="M530.33,-382.21C516.61,-373.51 501.86,-363.34 489.25,-352.75 460.65,-328.74 432.21,-296.02 415.17,-275.23"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="528.48,-385.18 538.82,-387.47 532.17,-379.23 528.48,-385.18"/>
 </a>
 </g>
 </g>
@@ -259,10 +299,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000005" class="node">
 <title>Node5</title>
 <g id="a_Node000005"><a xlink:href="_create_window_use_case_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="895.11,-119.5 702.11,-119.5 702.11,-77.75 895.11,-77.75 895.11,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="710.11" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="710.11" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="798.61" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CreateWindowUseCase.cpp</text>
+<polygon fill="white" stroke="#666666" points="862.75,-119.5 669.75,-119.5 669.75,-77.75 862.75,-77.75 862.75,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="677.75" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="677.75" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="766.25" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CreateWindowUseCase.cpp</text>
 </a>
 </g>
 </g>
@@ -270,8 +310,8 @@ var sectionId = 'dynsection-1';
 <g id="edge4_Node000004_Node000005" class="edge">
 <title>Node4&#45;&gt;Node5</title>
 <g id="a_edge4_Node000004_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M798.61,-143.75C798.61,-135.71 798.61,-127.29 798.61,-119.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="795.11,-143.56 798.61,-153.56 802.11,-143.56 795.11,-143.56"/>
+<path fill="none" stroke="#63b8ff" d="M766.25,-143.75C766.25,-135.71 766.25,-127.29 766.25,-119.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="762.75,-143.56 766.25,-153.56 769.75,-143.56 762.75,-143.56"/>
 </a>
 </g>
 </g>
@@ -279,8 +319,8 @@ var sectionId = 'dynsection-1';
 <g id="edge5_Node000004_Node000006" class="edge">
 <title>Node4&#45;&gt;Node6</title>
 <g id="a_edge5_Node000004_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M695.64,-153.59C640.38,-141.89 573.25,-127.69 521.73,-116.79"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="694.9,-157.01 705.4,-155.65 696.34,-150.16 694.9,-157.01"/>
+<path fill="none" stroke="#63b8ff" d="M697.58,-151.29C668.84,-141.21 635.8,-129.63 608.29,-119.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="696.34,-154.57 706.94,-154.57 698.66,-147.96 696.34,-154.57"/>
 </a>
 </g>
 </g>
@@ -288,10 +328,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000007" class="node">
 <title>Node7</title>
 <g id="a_Node000007"><a xlink:href="_u_i_facade_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="521.36,-41.75 359.86,-41.75 359.86,0 521.36,0 521.36,-41.75"/>
-<text xml:space="preserve" text-anchor="start" x="367.86" y="-28.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="367.86" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Presentation</text>
-<text xml:space="preserve" text-anchor="middle" x="440.61" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">/UIFacade.cpp</text>
+<polygon fill="white" stroke="#666666" points="631,-41.75 469.5,-41.75 469.5,0 631,0 631,-41.75"/>
+<text xml:space="preserve" text-anchor="start" x="477.5" y="-28.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="477.5" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Presentation</text>
+<text xml:space="preserve" text-anchor="middle" x="550.25" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">/UIFacade.cpp</text>
 </a>
 </g>
 </g>
@@ -299,8 +339,8 @@ var sectionId = 'dynsection-1';
 <g id="edge6_Node000006_Node000007" class="edge">
 <title>Node6&#45;&gt;Node7</title>
 <g id="a_edge6_Node000006_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M440.61,-66C440.61,-57.96 440.61,-49.54 440.61,-42.23"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="437.11,-65.81 440.61,-75.81 444.11,-65.81 437.11,-65.81"/>
+<path fill="none" stroke="#63b8ff" d="M550.25,-66C550.25,-57.96 550.25,-49.54 550.25,-42.23"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="546.75,-65.81 550.25,-75.81 553.75,-65.81 546.75,-65.81"/>
 </a>
 </g>
 </g>
@@ -308,8 +348,8 @@ var sectionId = 'dynsection-1';
 <g id="edge9_Node000008_Node000006" class="edge">
 <title>Node8&#45;&gt;Node6</title>
 <g id="a_edge9_Node000008_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M218.1,-152.46C263.28,-141.73 316.5,-129.1 359.56,-118.87"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="217.49,-149.01 208.57,-154.73 219.11,-155.82 217.49,-149.01"/>
+<path fill="none" stroke="#63b8ff" d="M194.9,-155.06C294.84,-137.32 398.98,-121.49 469.03,-111.23"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="194.4,-151.6 185.17,-156.8 195.63,-158.49 194.4,-151.6"/>
 </a>
 </g>
 </g>
@@ -317,10 +357,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000009" class="node">
 <title>Node9</title>
 <g id="a_Node000009"><a xlink:href="_show_window_use_case_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="215.86,-119.5 27.36,-119.5 27.36,-77.75 215.86,-77.75 215.86,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="35.36" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="35.36" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="121.61" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ShowWindowUseCase.cpp</text>
+<polygon fill="white" stroke="#666666" points="188.5,-119.5 0,-119.5 0,-77.75 188.5,-77.75 188.5,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-106" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="8" y="-94.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="94.25" y="-83.5" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ShowWindowUseCase.cpp</text>
 </a>
 </g>
 </g>
@@ -328,8 +368,8 @@ var sectionId = 'dynsection-1';
 <g id="edge8_Node000008_Node000009" class="edge">
 <title>Node8&#45;&gt;Node9</title>
 <g id="a_edge8_Node000008_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M121.61,-143.75C121.61,-135.71 121.61,-127.29 121.61,-119.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="118.11,-143.56 121.61,-153.56 125.11,-143.56 118.11,-143.56"/>
+<path fill="none" stroke="#63b8ff" d="M94.25,-143.75C94.25,-135.71 94.25,-127.29 94.25,-119.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="90.75,-143.56 94.25,-153.56 97.75,-143.56 90.75,-143.56"/>
 </a>
 </g>
 </g>
@@ -337,8 +377,8 @@ var sectionId = 'dynsection-1';
 <g id="edge13_Node000010_Node000008" class="edge">
 <title>Node10&#45;&gt;Node8</title>
 <g id="a_edge13_Node000010_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M156.5,-223.73C149.96,-215.04 142.94,-205.72 136.93,-197.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="153.62,-225.73 162.43,-231.62 159.21,-221.52 153.62,-225.73"/>
+<path fill="none" stroke="#63b8ff" d="M154.17,-225.66C142.72,-216.44 130.16,-206.31 119.51,-197.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="151.9,-228.33 161.88,-231.88 156.29,-222.88 151.9,-228.33"/>
 </a>
 </g>
 </g>
@@ -346,10 +386,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000011" class="node">
 <title>Node11</title>
 <g id="a_Node000011"><a xlink:href="_resize_window_use_case_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="412.61,-197.25 228.61,-197.25 228.61,-155.5 412.61,-155.5 412.61,-197.25"/>
-<text xml:space="preserve" text-anchor="start" x="236.61" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="236.61" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="320.61" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ResizeWindowUseCase.h</text>
+<polygon fill="white" stroke="#666666" points="385.25,-197.25 201.25,-197.25 201.25,-155.5 385.25,-155.5 385.25,-197.25"/>
+<text xml:space="preserve" text-anchor="start" x="209.25" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="209.25" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="293.25" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/ResizeWindowUseCase.h</text>
 </a>
 </g>
 </g>
@@ -357,8 +397,8 @@ var sectionId = 'dynsection-1';
 <g id="edge11_Node000010_Node000011" class="edge">
 <title>Node10&#45;&gt;Node11</title>
 <g id="a_edge11_Node000010_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M226.78,-227.43C244.94,-217.74 265.33,-206.87 282.46,-197.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="225.18,-224.32 218,-232.11 228.47,-230.49 225.18,-224.32"/>
+<path fill="none" stroke="#63b8ff" d="M225.56,-226.21C238.55,-216.84 252.9,-206.48 265.03,-197.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="223.68,-223.25 217.62,-231.94 227.77,-228.93 223.68,-223.25"/>
 </a>
 </g>
 </g>
@@ -366,8 +406,8 @@ var sectionId = 'dynsection-1';
 <g id="edge12_Node000011_Node000006" class="edge">
 <title>Node11&#45;&gt;Node6</title>
 <g id="a_edge12_Node000011_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M362.39,-149.01C377.46,-139.49 394.23,-128.9 408.37,-119.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="360.64,-145.97 354.05,-154.27 364.38,-151.89 360.64,-145.97"/>
+<path fill="none" stroke="#63b8ff" d="M373.15,-151.82C407.76,-141.62 447.89,-129.8 481.19,-119.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="372.18,-148.46 363.57,-154.65 374.15,-155.18 372.18,-148.46"/>
 </a>
 </g>
 </g>
@@ -375,8 +415,8 @@ var sectionId = 'dynsection-1';
 <g id="edge17_Node000012_Node000004" class="edge">
 <title>Node12&#45;&gt;Node4</title>
 <g id="a_edge17_Node000012_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M553.58,-319.91C621.85,-310.48 707.22,-295.2 736.61,-275 764.25,-256.01 782.21,-220.25 791.36,-197.68"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="553.29,-316.42 543.85,-321.23 554.23,-323.35 553.29,-316.42"/>
+<path fill="none" stroke="#63b8ff" d="M673.9,-317.46C700.65,-309.27 727.57,-296.12 746.25,-275 765.16,-253.62 768,-219.24 767.63,-197.51"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="673.01,-314.07 664.33,-320.15 674.91,-320.81 673.01,-314.07"/>
 </a>
 </g>
 </g>
@@ -384,8 +424,8 @@ var sectionId = 'dynsection-1';
 <g id="edge27_Node000012_Node000006" class="edge">
 <title>Node12&#45;&gt;Node6</title>
 <g id="a_edge27_Node000012_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M553.65,-319.13C607.35,-310.27 667.2,-296.01 683.61,-275 695.04,-260.38 686.8,-251.53 683.61,-233.25 677.3,-197.07 682.74,-180.26 655.61,-155.5 619.43,-122.49 566.24,-108.48 521.81,-102.74"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="553.12,-315.67 543.79,-320.7 554.22,-322.58 553.12,-315.67"/>
+<path fill="none" stroke="#63b8ff" d="M661.01,-305.1C673.84,-297.43 685.43,-287.59 693.25,-275 703.04,-259.24 699.58,-250.69 693.25,-233.25 689.41,-222.67 636.5,-163.16 628.25,-155.5 614.21,-142.47 597.04,-129.87 582.39,-119.95"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="659.45,-301.96 652.34,-309.82 662.8,-308.11 659.45,-301.96"/>
 </a>
 </g>
 </g>
@@ -393,8 +433,8 @@ var sectionId = 'dynsection-1';
 <g id="edge19_Node000012_Node000008" class="edge">
 <title>Node12&#45;&gt;Node8</title>
 <g id="a_edge19_Node000012_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M365.51,-329.63C270.53,-326.15 133.23,-314.23 99.61,-275 80.96,-253.23 95.49,-218.97 108.18,-197.36"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="365.24,-333.13 375.36,-329.97 365.48,-326.13 365.24,-333.13"/>
+<path fill="none" stroke="#63b8ff" d="M486.24,-325.76C356.59,-317.81 135.82,-300.67 109.25,-275 88.66,-255.1 88.55,-219.62 90.96,-197.35"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="486.02,-329.25 496.21,-326.36 486.44,-322.27 486.02,-329.25"/>
 </a>
 </g>
 </g>
@@ -402,8 +442,8 @@ var sectionId = 'dynsection-1';
 <g id="edge18_Node000012_Node000011" class="edge">
 <title>Node12&#45;&gt;Node11</title>
 <g id="a_edge18_Node000012_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M366.08,-319.57C339.3,-311.51 312.97,-297.89 296.61,-275 280.08,-251.85 294.33,-218.6 306.87,-197.5"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="365.12,-322.93 375.69,-322.2 366.96,-316.18 365.12,-322.93"/>
+<path fill="none" stroke="#63b8ff" d="M486.55,-323.43C416.78,-315.84 329.58,-301.31 305.25,-275 286,-254.19 286.67,-219.32 289.52,-197.37"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="485.76,-326.87 496.08,-324.43 486.5,-319.91 485.76,-326.87"/>
 </a>
 </g>
 </g>
@@ -411,10 +451,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000013" class="node">
 <title>Node13</title>
 <g id="a_Node000013"><a xlink:href="_close_window_use_case_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="646.99,-197.25 468.24,-197.25 468.24,-155.5 646.99,-155.5 646.99,-197.25"/>
-<text xml:space="preserve" text-anchor="start" x="476.24" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="476.24" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
-<text xml:space="preserve" text-anchor="middle" x="557.61" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CloseWindowUseCase.h</text>
+<polygon fill="white" stroke="#666666" points="619.62,-197.25 440.88,-197.25 440.88,-155.5 619.62,-155.5 619.62,-197.25"/>
+<text xml:space="preserve" text-anchor="start" x="448.88" y="-183.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="448.88" y="-172.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Application</text>
+<text xml:space="preserve" text-anchor="middle" x="530.25" y="-161.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UseCases/CloseWindowUseCase.h</text>
 </a>
 </g>
 </g>
@@ -422,8 +462,8 @@ var sectionId = 'dynsection-1';
 <g id="edge15_Node000012_Node000013" class="edge">
 <title>Node12&#45;&gt;Node13</title>
 <g id="a_edge15_Node000012_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M553.34,-316.77C600.8,-307.51 651.36,-293.64 665.61,-275 676.89,-260.26 675.26,-249.1 665.61,-233.25 656.01,-217.47 640.36,-205.95 623.91,-197.62"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="552.99,-313.27 543.81,-318.57 554.29,-320.15 552.99,-313.27"/>
+<path fill="none" stroke="#63b8ff" d="M645.66,-304.75C657.5,-296.98 668.28,-287.19 675.25,-275 684.46,-258.89 685.75,-248.55 675.25,-233.25 662.12,-214.12 641.45,-201.54 619.78,-193.26"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="644.07,-301.62 637.3,-309.77 647.67,-307.62 644.07,-301.62"/>
 </a>
 </g>
 </g>
@@ -431,10 +471,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000014" class="node">
 <title>Node14</title>
 <g id="a_Node000014"><a xlink:href="_platform_factory_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="656.86,-275 492.36,-275 492.36,-233.25 656.86,-233.25 656.86,-275"/>
-<text xml:space="preserve" text-anchor="start" x="500.36" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="500.36" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
-<text xml:space="preserve" text-anchor="middle" x="574.61" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Platform/PlatformFactory.cpp</text>
+<polygon fill="white" stroke="#666666" points="666.5,-275 502,-275 502,-233.25 666.5,-233.25 666.5,-275"/>
+<text xml:space="preserve" text-anchor="start" x="510" y="-261.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="510" y="-250.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
+<text xml:space="preserve" text-anchor="middle" x="584.25" y="-239" font-family="Helvetica,sans-Serif" font-size="10.00">/Platform/PlatformFactory.cpp</text>
 </a>
 </g>
 </g>
@@ -442,8 +482,8 @@ var sectionId = 'dynsection-1';
 <g id="edge20_Node000012_Node000014" class="edge">
 <title>Node12&#45;&gt;Node14</title>
 <g id="a_edge20_Node000012_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M499.65,-304.51C514.09,-294.99 530.16,-284.4 543.71,-275.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="498.12,-301.32 491.7,-309.74 501.97,-307.16 498.12,-301.32"/>
+<path fill="none" stroke="#63b8ff" d="M581.92,-299.25C582.34,-291.21 582.79,-282.79 583.18,-275.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="578.43,-298.89 581.4,-309.06 585.42,-299.26 578.43,-298.89"/>
 </a>
 </g>
 </g>
@@ -451,8 +491,8 @@ var sectionId = 'dynsection-1';
 <g id="edge21_Node000012_Node000015" class="edge">
 <title>Node12&#45;&gt;Node15</title>
 <g id="a_edge21_Node000012_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M433.22,-302.31C424.97,-293.39 416.04,-283.72 408.42,-275.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="430.47,-304.49 439.83,-309.46 435.61,-299.74 430.47,-304.49"/>
+<path fill="none" stroke="#63b8ff" d="M521.43,-306.26C497.65,-296.31 470.53,-284.96 447.89,-275.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="519.77,-309.36 530.35,-309.99 522.48,-302.9 519.77,-309.36"/>
 </a>
 </g>
 </g>
@@ -460,8 +500,8 @@ var sectionId = 'dynsection-1';
 <g id="edge16_Node000013_Node000006" class="edge">
 <title>Node13&#45;&gt;Node6</title>
 <g id="a_edge16_Node000013_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M516.88,-149.01C502.19,-139.49 485.84,-128.9 472.05,-119.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="514.69,-151.76 524.99,-154.25 518.5,-145.88 514.69,-151.76"/>
+<path fill="none" stroke="#63b8ff" d="M538.53,-144.03C540.67,-135.91 542.92,-127.37 544.88,-119.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="535.16,-143.05 536,-153.61 541.93,-144.84 535.16,-143.05"/>
 </a>
 </g>
 </g>
@@ -469,8 +509,8 @@ var sectionId = 'dynsection-1';
 <g id="edge23_Node000015_Node000004" class="edge">
 <title>Node15&#45;&gt;Node4</title>
 <g id="a_edge23_Node000015_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M485.26,-232.96C566.02,-217.37 646.9,-203.12 707.15,-192.78"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="485.03,-229.44 475.88,-234.78 486.36,-236.31 485.03,-229.44"/>
+<path fill="none" stroke="#63b8ff" d="M495.04,-232.88C560.76,-219.23 624.39,-206.21 674.6,-195.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="494.61,-229.4 485.53,-234.86 496.03,-236.25 494.61,-229.4"/>
 </a>
 </g>
 </g>
@@ -478,8 +518,8 @@ var sectionId = 'dynsection-1';
 <g id="edge26_Node000015_Node000006" class="edge">
 <title>Node15&#45;&gt;Node6</title>
 <g id="a_edge26_Node000015_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M409.16,-223.17C413.8,-215.02 418.35,-206.02 421.61,-197.25 431.19,-171.52 436.2,-140.09 438.62,-119.97"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="406.21,-221.28 404.09,-231.66 412.22,-224.87 406.21,-221.28"/>
+<path fill="none" stroke="#63b8ff" d="M403.38,-221.66C407.56,-200.77 415.87,-173.91 432.25,-155.5 446.04,-140.01 465.05,-128.45 483.78,-120"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="399.96,-220.91 401.68,-231.36 406.85,-222.12 399.96,-220.91"/>
 </a>
 </g>
 </g>
@@ -487,8 +527,8 @@ var sectionId = 'dynsection-1';
 <g id="edge25_Node000015_Node000008" class="edge">
 <title>Node15&#45;&gt;Node8</title>
 <g id="a_edge25_Node000015_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M306.76,-229.71C270.56,-219.48 228.51,-207.59 193.63,-197.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="305.76,-233.06 316.34,-232.41 307.67,-226.33 305.76,-233.06"/>
+<path fill="none" stroke="#63b8ff" d="M306.56,-230.1C265,-219.78 216.41,-207.72 176.21,-197.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="305.5,-233.45 316.05,-232.46 307.19,-226.65 305.5,-233.45"/>
 </a>
 </g>
 </g>
@@ -496,8 +536,8 @@ var sectionId = 'dynsection-1';
 <g id="edge24_Node000015_Node000011" class="edge">
 <title>Node15&#45;&gt;Node11</title>
 <g id="a_edge24_Node000015_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M363.6,-224.56C355.47,-215.64 346.66,-205.97 339.16,-197.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="360.78,-226.67 370.1,-231.71 365.96,-221.96 360.78,-226.67"/>
+<path fill="none" stroke="#63b8ff" d="M361.59,-226.21C348.47,-216.84 333.98,-206.48 321.73,-197.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="359.44,-228.98 369.61,-231.95 363.51,-223.28 359.44,-228.98"/>
 </a>
 </g>
 </g>
@@ -505,8 +545,8 @@ var sectionId = 'dynsection-1';
 <g id="edge22_Node000015_Node000013" class="edge">
 <title>Node15&#45;&gt;Node13</title>
 <g id="a_edge22_Node000015_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M445.1,-228.11C466.96,-218.25 491.74,-207.08 512.47,-197.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="443.69,-224.9 436.01,-232.2 446.57,-231.28 443.69,-224.9"/>
+<path fill="none" stroke="#63b8ff" d="M443.92,-227.3C460.61,-217.64 479.32,-206.82 495.05,-197.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="442.57,-224.03 435.67,-232.07 446.07,-230.09 442.57,-224.03"/>
 </a>
 </g>
 </g>
@@ -514,8 +554,8 @@ var sectionId = 'dynsection-1';
 <g id="edge32_Node000016_Node000003" class="edge">
 <title>Node16&#45;&gt;Node3</title>
 <g id="a_edge32_Node000016_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M274.92,-532.57C272.06,-513.13 267.25,-487.92 259.61,-466.5 255.21,-454.16 248.42,-441.22 242.41,-430.9"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="271.44,-532.9 276.26,-542.34 278.37,-531.95 271.44,-532.9"/>
+<path fill="none" stroke="#63b8ff" d="M653.52,-539.83C627.97,-530 603.62,-518.57 595.25,-508.25 577.42,-486.25 574.63,-452.38 574.94,-430.87"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="652.1,-543.03 662.69,-543.26 654.55,-536.47 652.1,-543.03"/>
 </a>
 </g>
 </g>
@@ -523,10 +563,10 @@ var sectionId = 'dynsection-1';
 <g id="Node000017" class="node">
 <title>Node17</title>
 <g id="a_Node000017"><a xlink:href="_event_dispatcher_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="446.86,-508.25 306.36,-508.25 306.36,-466.5 446.86,-466.5 446.86,-508.25"/>
-<text xml:space="preserve" text-anchor="start" x="314.36" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
-<text xml:space="preserve" text-anchor="start" x="314.36" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
-<text xml:space="preserve" text-anchor="middle" x="376.61" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Events/EventDispatcher.h</text>
+<polygon fill="white" stroke="#666666" points="744.5,-508.25 604,-508.25 604,-466.5 744.5,-466.5 744.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="612" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="612" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="674.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/Events/EventDispatcher.h</text>
 </a>
 </g>
 </g>
@@ -534,8 +574,8 @@ var sectionId = 'dynsection-1';
 <g id="edge33_Node000016_Node000017" class="edge">
 <title>Node16&#45;&gt;Node17</title>
 <g id="a_edge33_Node000016_Node000017"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M313.79,-536.94C325.82,-527.64 339.07,-517.4 350.28,-508.73"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="311.84,-534.01 306.07,-542.9 316.13,-539.55 311.84,-534.01"/>
+<path fill="none" stroke="#63b8ff" d="M706.49,-534.45C700.46,-525.84 694.02,-516.63 688.49,-508.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="703.58,-536.4 712.18,-542.59 709.31,-532.39 703.58,-536.4"/>
 </a>
 </g>
 </g>
@@ -543,8 +583,135 @@ var sectionId = 'dynsection-1';
 <g id="edge34_Node000017_Node000003" class="edge">
 <title>Node17&#45;&gt;Node3</title>
 <g id="a_edge34_Node000017_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M327.02,-460.82C308.15,-451.1 286.93,-440.16 269.12,-430.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="325.38,-463.91 335.87,-465.38 328.59,-457.69 325.38,-463.91"/>
+<path fill="none" stroke="#63b8ff" d="M639.08,-459.19C627.04,-449.89 613.8,-439.65 602.58,-430.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="636.74,-461.8 646.79,-465.15 641.02,-456.26 636.74,-461.8"/>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node6 -->
+<g id="edge43_Node000018_Node000006" class="edge">
+<title>Node18&#45;&gt;Node6</title>
+<g id="a_edge43_Node000018_Node000006"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M979.43,-537.59C968.32,-529.53 957.66,-519.71 950.25,-508.25 926.26,-471.12 931.25,-454.83 931.25,-410.62 931.25,-410.62 931.25,-410.62 931.25,-253.12 931.25,-205.89 926.55,-184.48 889.25,-155.5 808.24,-92.56 762.41,-136.54 661.25,-119.5 651.6,-117.87 641.48,-116.12 631.45,-114.36"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="977.31,-540.38 987.55,-543.09 981.23,-534.58 977.31,-540.38"/>
+</a>
+</g>
+</g>
+<!-- Node19 -->
+<g id="Node000019" class="node">
+<title>Node19</title>
+<g id="a_Node000019"><a xlink:href="_button_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1099.5,-508.25 959,-508.25 959,-466.5 1099.5,-466.5 1099.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="967" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="967" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="1029.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UI/Button.h</text>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node19 -->
+<g id="edge36_Node000018_Node000019" class="edge">
+<title>Node18&#45;&gt;Node19</title>
+<g id="a_edge36_Node000018_Node000019"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1029.25,-532.5C1029.25,-524.46 1029.25,-516.04 1029.25,-508.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1025.75,-532.31 1029.25,-542.31 1032.75,-532.31 1025.75,-532.31"/>
+</a>
+</g>
+</g>
+<!-- Node20 -->
+<g id="Node000020" class="node">
+<title>Node20</title>
+<g id="a_Node000020"><a xlink:href="_canvas_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="903.5,-508.25 763,-508.25 763,-466.5 903.5,-466.5 903.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="771" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="771" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="833.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UI/Canvas.h</text>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node20 -->
+<g id="edge37_Node000018_Node000020" class="edge">
+<title>Node18&#45;&gt;Node20</title>
+<g id="a_edge37_Node000018_Node000020"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M966.25,-539.78C940.33,-529.76 910.66,-518.29 885.92,-508.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="964.72,-542.94 975.31,-543.28 967.25,-536.41 964.72,-542.94"/>
+</a>
+</g>
+</g>
+<!-- Node21 -->
+<g id="Node000021" class="node">
+<title>Node21</title>
+<g id="a_Node000021"><a xlink:href="_label_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1258.5,-508.25 1118,-508.25 1118,-466.5 1258.5,-466.5 1258.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="1126" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="1126" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="1188.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UI/Label.h</text>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node21 -->
+<g id="edge39_Node000018_Node000021" class="edge">
+<title>Node18&#45;&gt;Node21</title>
+<g id="a_edge39_Node000018_Node000021"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1082.05,-538.97C1102.66,-529.15 1125.99,-518.04 1145.52,-508.73"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1080.75,-535.71 1073.23,-543.17 1083.76,-542.03 1080.75,-535.71"/>
+</a>
+</g>
+</g>
+<!-- Node22 -->
+<g id="Node000022" class="node">
+<title>Node22</title>
+<g id="a_Node000022"><a xlink:href="_text_input_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1417.5,-508.25 1277,-508.25 1277,-466.5 1417.5,-466.5 1417.5,-508.25"/>
+<text xml:space="preserve" text-anchor="start" x="1285" y="-494.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="1285" y="-483.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Domain</text>
+<text xml:space="preserve" text-anchor="middle" x="1347.25" y="-472.25" font-family="Helvetica,sans-Serif" font-size="10.00">/UI/TextInput.h</text>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node22 -->
+<g id="edge40_Node000018_Node000022" class="edge">
+<title>Node18&#45;&gt;Node22</title>
+<g id="a_edge40_Node000018_Node000022"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1110.96,-545.22C1156.92,-534.51 1215.32,-520.8 1267.25,-508.25 1270.31,-507.51 1273.44,-506.75 1276.59,-505.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1110.28,-541.78 1101.34,-547.46 1111.87,-548.6 1110.28,-541.78"/>
+</a>
+</g>
+</g>
+<!-- Node18&#45;&gt;Node23 -->
+<g id="edge41_Node000018_Node000023" class="edge">
+<title>Node18&#45;&gt;Node23</title>
+<g id="a_edge41_Node000018_Node000023"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1110.82,-554.41C1191.27,-544.42 1317.61,-527.6 1426.25,-508.25 1429.31,-507.71 1432.42,-507.13 1435.55,-506.54"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1110.77,-550.89 1101.28,-555.59 1111.63,-557.84 1110.77,-550.89"/>
+</a>
+</g>
+</g>
+<!-- Node20&#45;&gt;Node3 -->
+<g id="edge38_Node000020_Node000003" class="edge">
+<title>Node20&#45;&gt;Node3</title>
+<g id="a_edge38_Node000020_Node000003"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M753.35,-462.82C718.74,-452.62 678.61,-440.8 645.31,-430.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="752.35,-466.18 762.93,-465.65 754.32,-459.46 752.35,-466.18"/>
+</a>
+</g>
+</g>
+<!-- Node24 -->
+<g id="Node000024" class="node">
+<title>Node24</title>
+<g id="a_Node000024"><a xlink:href="_render_service_adapter_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1601.25,-430.5 1435.25,-430.5 1435.25,-388.75 1601.25,-388.75 1601.25,-430.5"/>
+<text xml:space="preserve" text-anchor="start" x="1443.25" y="-417" font-family="Helvetica,sans-Serif" font-size="10.00">/Users/simons/Documents</text>
+<text xml:space="preserve" text-anchor="start" x="1443.25" y="-405.75" font-family="Helvetica,sans-Serif" font-size="10.00">/Github/MapleUI/src/Infrastructure</text>
+<text xml:space="preserve" text-anchor="middle" x="1518.25" y="-394.5" font-family="Helvetica,sans-Serif" font-size="10.00">/Services/RenderServiceAdapter.h</text>
+</a>
+</g>
+</g>
+<!-- Node23&#45;&gt;Node24 -->
+<g id="edge42_Node000023_Node000024" class="edge">
+<title>Node23&#45;&gt;Node24</title>
+<g id="a_edge42_Node000023_Node000024"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1518.25,-454.75C1518.25,-446.71 1518.25,-438.29 1518.25,-430.98"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1514.75,-454.56 1518.25,-464.56 1521.75,-454.56 1514.75,-454.56"/>
 </a>
 </g>
 </g>

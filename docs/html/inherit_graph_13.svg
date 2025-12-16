@@ -11,10 +11,10 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event.html" target="_top" xlink:title="文本输入事件（用于处理文本输入，支持多字节字符）">
+<g id="a_Node000000"><a xlink:href="struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html" target="_top" xlink:title="按键释放事件">
 <polygon fill="white" stroke="#666666" points="115.75,-30.5 0,-30.5 0,0 115.75,0 115.75,-30.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Domain::Events</text>
-<text xml:space="preserve" text-anchor="middle" x="57.88" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">::TextInputEvent</text>
+<text xml:space="preserve" text-anchor="middle" x="57.88" y="-5.75" font-family="Helvetica,sans-Serif" font-size="10.00">::KeyReleasedEvent</text>
 </a>
 </g>
 </g>

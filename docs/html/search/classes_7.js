@@ -1,6 +1,8 @@
 var searchData=
 [
-  ['showwindowusecase_0',['ShowWindowUseCase',['../class_u_i_lib_1_1_application_1_1_show_window_use_case.html',1,'UILib::Application']]],
-  ['size_1',['Size',['../class_u_i_lib_1_1_domain_1_1_size.html',1,'UILib::Domain']]],
-  ['size_3c_20int_20_3e_2',['Size&lt; int &gt;',['../class_u_i_lib_1_1_domain_1_1_size.html',1,'UILib::Domain']]]
+  ['mouseevent_0',['MouseEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event.html',1,'UILib::Domain::Events']]],
+  ['mousemovedevent_1',['MouseMovedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event.html',1,'UILib::Domain::Events']]],
+  ['mousepressedevent_2',['MousePressedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event.html',1,'UILib::Domain::Events']]],
+  ['mousereleasedevent_3',['MouseReleasedEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event.html',1,'UILib::Domain::Events']]],
+  ['mousescrollevent_4',['MouseScrollEvent',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event.html',1,'UILib::Domain::Events']]]
 ];

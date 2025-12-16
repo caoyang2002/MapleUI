@@ -14,6 +14,7 @@
 #include "../Application/UseCases/CloseWindowUseCase.h"
 #include "../Application/UseCases/ResizeWindowUseCase.h"
 #include "../Application/Services/KeyActionHandler.h"
+#include "../Domain/UI/Widget.h"
 #include "WindowBuilder.h"
 #include <memory>
 #include <vector>
@@ -115,6 +116,7 @@ public:
      * @brief 设置是否启用默认快捷键
      */
     void enable_default_shortcuts(bool enable);
+
 
     // ========== 事件循环 ==========
 

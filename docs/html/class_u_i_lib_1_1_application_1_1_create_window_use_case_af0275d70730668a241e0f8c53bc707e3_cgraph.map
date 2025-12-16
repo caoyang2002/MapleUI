@@ -1,5 +1,5 @@
 <map id="UILib::Application::CreateWindowUseCase::execute" name="UILib::Application::CreateWindowUseCase::execute">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,176,61"/>
+<area shape="rect" id="Node000001" title="执行创建窗口用例" alt="" coords="5,5,176,61"/>
 <area shape="rect" id="Node000002" href="$namespace_u_i_lib_1_1_domain.html#a49e30d230d90602a5c3a4c465b925ca9" title=" " alt="" coords="224,20,404,46"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,30,208,30,208,36,176,36"/>
 </map>

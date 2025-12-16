@@ -40,7 +40,7 @@
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="class_u_i_lib_1_1_application_1_1_create_window_use_case.html#af0275d70730668a241e0f8c53bc707e3" target="_top" xlink:title=" ">
+<g id="a_Node000003"><a xlink:href="class_u_i_lib_1_1_application_1_1_create_window_use_case.html#af0275d70730668a241e0f8c53bc707e3" target="_top" xlink:title="执行创建窗口用例">
 <polygon fill="white" stroke="#666666" points="127.75,-41.75 0,-41.75 0,0 127.75,0 127.75,-41.75"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-28.25" font-family="Helvetica,sans-Serif" font-size="10.00">UILib::Application</text>
 <text xml:space="preserve" text-anchor="start" x="8" y="-17" font-family="Helvetica,sans-Serif" font-size="10.00">::CreateWindowUseCase</text>

@@ -4,6 +4,7 @@
     <compoundname>/Users/simons/Documents/Github/MapleUI/src/Domain/Events</compoundname>
     <innerfile refid="_event_dispatcher_8h">EventDispatcher.h</innerfile>
     <innerfile refid="_keyboard_event_8h">KeyboardEvent.h</innerfile>
+    <innerfile refid="_mouse_event_8h">MouseEvent.h</innerfile>
     <innerfile refid="_window_event_8h">WindowEvent.h</innerfile>
     <briefdescription>
     </briefdescription>

@@ -83,11 +83,14 @@ if(WIN32)
     message(STATUS "添加Windows平台实现")
     list(APPEND INFRASTRUCTURE_SOURCES
         src/Infrastructure/Platform/WindowsImpl.cpp
+
     )
 elseif(APPLE)
     message(STATUS "添加macOS平台实现")
     list(APPEND INFRASTRUCTURE_SOURCES
         src/Infrastructure/Platform/MacOSImpl.cpp
+        src/Infrastructure/Platform/MacOSRenderPlatform.mm
+        src/Infrastructure/Services/MacOSNativeRenderService.mm
     )
 elseif(UNIX AND NOT APPLE)
     message(STATUS "添加Linux平台实现")
@@ -124,8 +127,8 @@ target_include_directories(${PROJECT_NAME}
 # ============================================================================
 # 链接 logger 库
 # ============================================================================
-target_link_libraries(${PROJECT_NAME} 
-    PRIVATE 
+target_link_libraries(${PROJECT_NAME}
+    PRIVATE
         logger
 )
 
@@ -173,6 +176,11 @@ elseif(APPLE)
         ${COCOA_LIBRARY}
         ${COREGRAPHICS_LIBRARY}
         objc
+        "-framework Foundation"
+           "-framework AppKit"
+           "-framework Cocoa"
+           "-framework CoreGraphics"
+           "-framework QuartzCore"
     )
 
     set_target_properties(${PROJECT_NAME} PROPERTIES

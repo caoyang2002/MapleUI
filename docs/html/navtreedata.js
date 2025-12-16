@@ -41,7 +41,7 @@ var NAVTREE =
       [ "类继承关系", "hierarchy.html", "hierarchy" ],
       [ "类成员", "functions.html", [
         [ "全部", "functions.html", "functions_dup" ],
-        [ "函数", "functions_func.html", null ],
+        [ "函数", "functions_func.html", "functions_func" ],
         [ "变量", "functions_vars.html", null ],
         [ "类型定义", "functions_type.html", null ]
       ] ]
@@ -54,10 +54,12 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"_close_window_use_case_8h.html",
-"class_u_i_lib_1_1_domain_1_1_position.html#a8bd62e9b5092a24e9e5bf218e9eadf57",
-"class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ab06086dc79ed2dee6c75df49c5bc8a87",
-"struct_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher_1_1_typed_handler.html#a49bcca56b1b13563689881882d10bd69"
+"_button_8h.html",
+"class_u_i_lib_1_1_domain_1_1_position.html#a1d230fc216018078d90ee29eb6d269ff",
+"class_u_i_lib_1_1_domain_1_1_u_i_1_1_text_input.html#ad4ea861869350b59a1a9a78c68606394",
+"class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html#a2f07690f3ad44e9f030630b995452fbb",
+"namespace_u_i_lib_1_1_application_1_1_services.html#ad5ced48263d9c028f5bd1e7f853e1dfea80b3ea6f368177ca0543295e73263a34",
+"struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html#a01651ae20d1f0524d74c1f9774c5aa79"
 ];
 
 var SYNCONMSG = '点击 关闭 面板同步';

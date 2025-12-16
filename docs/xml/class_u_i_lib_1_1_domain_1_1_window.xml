@@ -16,12 +16,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="27" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="27" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="76" endline="85">close</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aad9c34a5df08f1b55400d8c53d3dd352" compoundref="_window_8h" startline="44" endline="44">id</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="100" endline="111">move</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="87" endline="98">resize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="56" endline="67">show</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="42" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="42" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="139" endline="148">close</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aad9c34a5df08f1b55400d8c53d3dd352" compoundref="_window_8h" startline="73" endline="73">id</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="170" endline="181">move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="152" endline="168">resize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="119" endline="130">show</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" prot="private" static="no" mutable="no">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_window_title" kindref="compound">WindowTitle</ref></type>
@@ -35,9 +35,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="28" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="28" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a7e867a38b64dad9873eb9f440ecece89" compoundref="_window_8h" startline="131" endline="133">set_title</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" compoundref="_window_8h" startline="47" endline="47">title</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="45" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="45" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a7e867a38b64dad9873eb9f440ecece89" compoundref="_window_8h" startline="201" endline="203">set_title</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" compoundref="_window_8h" startline="76" endline="76">title</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" prot="private" static="no" mutable="no">
         <type><ref refid="namespace_u_i_lib_1_1_domain_1a3de6a3e6e4ca313bd293f6152c487f7f" kindref="member">WindowRectangle</ref></type>
@@ -51,13 +51,13 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="29" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="29" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" compoundref="_window_8h" startline="48" endline="48">bounds</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="100" endline="111">move</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" compoundref="_window_8h" startline="50" endline="50">position</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="87" endline="98">resize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="56" endline="67">show</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" compoundref="_window_8h" startline="49" endline="49">size</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="46" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="46" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" compoundref="_window_8h" startline="77" endline="77">bounds</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="170" endline="181">move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" compoundref="_window_8h" startline="79" endline="79">position</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="152" endline="168">resize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="119" endline="130">show</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" compoundref="_window_8h" startline="78" endline="78">size</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" prot="private" static="no" mutable="no">
         <type><ref refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82" kindref="member">WindowState</ref></type>
@@ -71,17 +71,17 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="30" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="30" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="76" endline="85">close</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" compoundref="_window_8h" startline="69" endline="74">hide</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">is_closed</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3db274bec45828a3cc9053f8b8f42517" compoundref="_window_8h" startline="119" endline="123">maximize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a61a6a85211d5d4c301d222c0a9e32c6d" compoundref="_window_8h" startline="113" endline="117">minimize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="100" endline="111">move</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="87" endline="98">resize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a31c52b9881c5798497e7e2e4a6234406" compoundref="_window_8h" startline="125" endline="129">restore</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="56" endline="67">show</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3e37f15e4168a32a1d1423d4dc3c44e7" compoundref="_window_8h" startline="51" endline="51">state</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="47" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="47" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="139" endline="148">close</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" compoundref="_window_8h" startline="132" endline="137">hide</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="82" endline="82">is_closed</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3db274bec45828a3cc9053f8b8f42517" compoundref="_window_8h" startline="189" endline="193">maximize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a61a6a85211d5d4c301d222c0a9e32c6d" compoundref="_window_8h" startline="183" endline="187">minimize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="170" endline="181">move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="152" endline="168">resize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a31c52b9881c5798497e7e2e4a6234406" compoundref="_window_8h" startline="195" endline="199">restore</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="119" endline="130">show</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3e37f15e4168a32a1d1423d4dc3c44e7" compoundref="_window_8h" startline="80" endline="80">state</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" prot="private" static="no" mutable="no">
         <type>bool</type>
@@ -95,11 +95,37 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="31" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="31" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="76" endline="85">close</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" compoundref="_window_8h" startline="69" endline="74">hide</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="52" endline="52">is_visible</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="56" endline="67">show</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="48" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="48" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="139" endline="148">close</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aa3d99de9aa02ca25009b410c54e5182f" compoundref="_window_8h" startline="234" endline="237">handle_mouse_move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aade9c8a6daf1f6fa80b631d323954aaa" compoundref="_window_8h" startline="224" endline="227">handle_mouse_press</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a217865294da0f2e9fe35fb57e0350520" compoundref="_window_8h" startline="229" endline="232">handle_mouse_release</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" compoundref="_window_8h" startline="132" endline="137">hide</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="81" endline="81">is_visible</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ab560868de85599591686397f28985c18" compoundref="_window_8h" startline="211" endline="220">render</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="119" endline="130">show</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas" kindref="compound">UI::Canvas</ref> &gt;</type>
+        <definition>std::shared_ptr&lt;UI::Canvas&gt; UILib::Domain::Window::root_canvas_</definition>
+        <argsstring></argsstring>
+        <name>root_canvas_</name>
+        <qualifiedname>UILib::Domain::Window::root_canvas_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="51" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="51" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ad5c39a1e16d05578323fd828c7a6d743" compoundref="_window_8h" startline="113" endline="115">canvas</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1af3cfdb51f44ee2d15c35c11c101f95a4" compoundref="_window_8h" startline="109" endline="111">canvas</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aa3d99de9aa02ca25009b410c54e5182f" compoundref="_window_8h" startline="234" endline="237">handle_mouse_move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aade9c8a6daf1f6fa80b631d323954aaa" compoundref="_window_8h" startline="224" endline="227">handle_mouse_press</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a217865294da0f2e9fe35fb57e0350520" compoundref="_window_8h" startline="229" endline="232">handle_mouse_release</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ab560868de85599591686397f28985c18" compoundref="_window_8h" startline="211" endline="220">render</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="152" endline="168">resize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a9388408fbce7e0b7b91a2aeb23c63214" compoundref="_window_8h" startline="90" endline="97">set_render_service</referencedby>
       </memberdef>
       <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" prot="private" static="no" mutable="no">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher" kindref="compound">Events::EventDispatcher</ref></type>
@@ -113,13 +139,30 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="32" column="29" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="32" bodyend="-1"/>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="76" endline="85">close</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aab1c3c2a08beba0865b90d9a2b41022e" compoundref="_window_8h" startline="141" endline="141">event_dispatcher</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="100" endline="111">move</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="87" endline="98">resize</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="56" endline="67">show</referencedby>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ae7d5af97c492dc34803c4935f23f7f03" compoundref="_window_8h" startline="137" endline="139">subscribe_event</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="54" column="29" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="54" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" compoundref="_window_8h" startline="139" endline="148">close</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1aab1c3c2a08beba0865b90d9a2b41022e" compoundref="_window_8h" startline="246" endline="248">event_dispatcher</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" compoundref="_window_8h" startline="170" endline="181">move</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" compoundref="_window_8h" startline="152" endline="168">resize</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" compoundref="_window_8h" startline="119" endline="130">show</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ae7d5af97c492dc34803c4935f23f7f03" compoundref="_window_8h" startline="242" endline="244">subscribe_event</referencedby>
+      </memberdef>
+      <memberdef kind="variable" id="class_u_i_lib_1_1_domain_1_1_window_1a443618bf120cf7f82c1afb0ab49c8417" prot="private" static="no" mutable="no">
+        <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service" kindref="compound">Services::IRenderService</ref> &gt;</type>
+        <definition>std::shared_ptr&lt;Services::IRenderService&gt; UILib::Domain::Window::render_service_</definition>
+        <argsstring></argsstring>
+        <name>render_service_</name>
+        <qualifiedname>UILib::Domain::Window::render_service_</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="57" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="57" bodyend="-1"/>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1ab560868de85599591686397f28985c18" compoundref="_window_8h" startline="211" endline="220">render</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a7021fd263780f3a530b8a2c468eb634f" compoundref="_window_8h" startline="99" endline="101">render_service</referencedby>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a9388408fbce7e0b7b91a2aeb23c63214" compoundref="_window_8h" startline="90" endline="97">set_render_service</referencedby>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">
@@ -148,10 +191,10 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="35" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="35" bodyend="41"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" compoundref="_window_8h" startline="50" endline="50">position</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" compoundref="_window_8h" startline="49" endline="49">size</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" compoundref="_window_8h" startline="47" endline="47">title</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="60" column="5" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="60" bodyend="70"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" compoundref="_window_8h" startline="79" endline="79">position</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" compoundref="_window_8h" startline="78" endline="78">size</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" compoundref="_window_8h" startline="76" endline="76">title</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1aad9c34a5df08f1b55400d8c53d3dd352" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id" kindref="compound">Entities::WindowId</ref> &amp;</type>
@@ -165,8 +208,8 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="44" column="31" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="44" bodyend="44"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="27">id_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="73" column="31" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="73" bodyend="73"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="42">id_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a51b500145b771c52614562955153ac04" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>const <ref refid="class_u_i_lib_1_1_domain_1_1_window_title" kindref="compound">WindowTitle</ref> &amp;</type>
@@ -180,9 +223,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="47" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="47" bodyend="47"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" compoundref="_window_8h" startline="28">title_</references>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="35" endline="41">Window</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="76" column="24" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="76" bodyend="76"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" compoundref="_window_8h" startline="45">title_</references>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="60" endline="70">Window</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>const <ref refid="namespace_u_i_lib_1_1_domain_1a3de6a3e6e4ca313bd293f6152c487f7f" kindref="member">WindowRectangle</ref> &amp;</type>
@@ -196,8 +239,8 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="48" column="28" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="48" bodyend="48"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="77" column="28" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="77" bodyend="77"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type><ref refid="namespace_u_i_lib_1_1_domain_1a26a9f4a582b23f2840343114ef8c6966" kindref="member">WindowSize</ref></type>
@@ -211,9 +254,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="49" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="49" bodyend="49"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="35" endline="41">Window</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="78" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="78" bodyend="78"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="60" endline="70">Window</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type><ref refid="namespace_u_i_lib_1_1_domain_1aeebac7778146aa7bd1b20ea4f743bf48" kindref="member">WindowPosition</ref></type>
@@ -227,9 +270,9 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="50" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="50" bodyend="50"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
-        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="35" endline="41">Window</referencedby>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="79" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="79" bodyend="79"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
+        <referencedby refid="class_u_i_lib_1_1_domain_1_1_window_1a4ab248e74710234dc0df0ceedc5dc0e3" compoundref="_window_8h" startline="60" endline="70">Window</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a3e37f15e4168a32a1d1423d4dc3c44e7" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type><ref refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82" kindref="member">WindowState</ref></type>
@@ -243,8 +286,8 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="51" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="51" bodyend="51"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="80" column="18" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="80" bodyend="80"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
         <type>bool</type>
@@ -258,8 +301,8 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="52" column="11" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="52" bodyend="52"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="31">visible_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="81" column="11" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="81" bodyend="81"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a4520df61cb342971d92d8f5d50635072" compoundref="_window_service_8h" startline="29" endline="31">UILib::Domain::Services::WindowService::can_show</referencedby>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
@@ -274,12 +317,85 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="53" column="11" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="53" bodyend="53"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="22">UILib::Domain::Closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="82" column="11" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="82" bodyend="82"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="26">UILib::Domain::Closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a80ce8e79a5f7de8862bc3d66307e5c2d" compoundref="_window_service_8h" startline="23" endline="27">UILib::Domain::Services::WindowService::can_move</referencedby>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a95532ab1cf516aa7bab644b3af651229" compoundref="_window_service_8h" startline="17" endline="21">UILib::Domain::Services::WindowService::can_resize</referencedby>
         <referencedby refid="class_u_i_lib_1_1_domain_1_1_services_1_1_window_service_1a4520df61cb342971d92d8f5d50635072" compoundref="_window_service_8h" startline="29" endline="31">UILib::Domain::Services::WindowService::can_show</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a9388408fbce7e0b7b91a2aeb23c63214" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void UILib::Domain::Window::set_render_service</definition>
+        <argsstring>(std::shared_ptr&lt; Services::IRenderService &gt; service)</argsstring>
+        <name>set_render_service</name>
+        <qualifiedname>UILib::Domain::Window::set_render_service</qualifiedname>
+        <param>
+          <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service" kindref="compound">Services::IRenderService</ref> &gt;</type>
+          <declname>service</declname>
+        </param>
+        <briefdescription>
+<para>设置渲染服务（依赖注入） </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>由Application层在创建窗口时注入 </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="90" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="90" bodyend="97"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a443618bf120cf7f82c1afb0ab49c8417" compoundref="_window_8h" startline="57">render_service_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a7021fd263780f3a530b8a2c468eb634f" prot="public" static="no" const="yes" explicit="no" inline="yes" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service" kindref="compound">Services::IRenderService</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; Services::IRenderService &gt; UILib::Domain::Window::render_service</definition>
+        <argsstring>() const</argsstring>
+        <name>render_service</name>
+        <qualifiedname>UILib::Domain::Window::render_service</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="99" column="21" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="99" bodyend="101"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a443618bf120cf7f82c1afb0ab49c8417" compoundref="_window_8h" startline="57">render_service_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1af3cfdb51f44ee2d15c35c11c101f95a4" prot="public" static="no" nodiscard="yes" const="no" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>std::shared_ptr&lt; <ref refid="class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas" kindref="compound">UI::Canvas</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; UI::Canvas &gt; UILib::Domain::Window::canvas</definition>
+        <argsstring>() noexcept</argsstring>
+        <name>canvas</name>
+        <qualifiedname>UILib::Domain::Window::canvas</qualifiedname>
+        <briefdescription>
+<para>获取根画布 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>外部通过根画布添加 <ref refid="namespace_u_i_lib_1_1_domain_1_1_u_i" kindref="compound">UI</ref> 组件，保持聚合边界 </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="109" column="22" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="109" bodyend="111"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1ad5c39a1e16d05578323fd828c7a6d743" prot="public" static="no" nodiscard="yes" const="yes" explicit="no" inline="yes" noexcept="yes" virt="non-virtual">
+        <type>std::shared_ptr&lt; const <ref refid="class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas" kindref="compound">UI::Canvas</ref> &gt;</type>
+        <definition>std::shared_ptr&lt; const UI::Canvas &gt; UILib::Domain::Window::canvas</definition>
+        <argsstring>() const noexcept</argsstring>
+        <name>canvas</name>
+        <qualifiedname>UILib::Domain::Window::canvas</qualifiedname>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="113" column="22" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="113" bodyend="115"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -293,14 +409,14 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="56" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="56" bodyend="67"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="22">UILib::Domain::Closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="27">id_</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="18">UILib::Domain::Normal</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="31">visible_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="119" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="119" bodyend="130"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="26">UILib::Domain::Closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="42">id_</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="22">UILib::Domain::Normal</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -314,10 +430,10 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="69" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="69" bodyend="74"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a7acdf85c69cc3c5305456a293524386e" compoundref="_window_8h" startline="21">UILib::Domain::Hidden</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="31">visible_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="132" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="132" bodyend="137"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a7acdf85c69cc3c5305456a293524386e" compoundref="_window_8h" startline="25">UILib::Domain::Hidden</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -331,12 +447,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="76" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="76" bodyend="85"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="22">UILib::Domain::Closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="27">id_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="31">visible_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="139" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="139" bodyend="148"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="26">UILib::Domain::Closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="42">id_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -354,12 +470,15 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="87" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="87" bodyend="98"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="22">UILib::Domain::Closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="27">id_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="152" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="152" bodyend="168"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="26">UILib::Domain::Closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_size_1a40eacf546f7a858a3f470a023ae69e3f" compoundref="_size_8h" startline="24" endline="24">UILib::Domain::Size&lt; T &gt;::height</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="42">id_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_size_1a2ff9e46d7bcc9731d10ad51a75caf747" compoundref="_size_8h" startline="23" endline="23">UILib::Domain::Size&lt; T &gt;::width</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -377,12 +496,12 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="100" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="100" bodyend="111"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="29">bounds_</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="22">UILib::Domain::Closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="27">id_</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="170" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="170" bodyend="181"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" compoundref="_window_8h" startline="46">bounds_</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a03f4a47830f97377a35321051685071e" compoundref="_window_8h" startline="26">UILib::Domain::Closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" compoundref="_window_8h" startline="42">id_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a61a6a85211d5d4c301d222c0a9e32c6d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -396,10 +515,10 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="113" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="113" bodyend="117"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a074afcc50ae51f248cbae4950845549e" compoundref="_window_8h" startline="19">UILib::Domain::Minimized</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="18">UILib::Domain::Normal</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="183" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="183" bodyend="187"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a074afcc50ae51f248cbae4950845549e" compoundref="_window_8h" startline="23">UILib::Domain::Minimized</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="22">UILib::Domain::Normal</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a3db274bec45828a3cc9053f8b8f42517" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -413,10 +532,10 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="119" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="119" bodyend="123"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a49d903a5c02560cf79bf6b516cc89457" compoundref="_window_8h" startline="20">UILib::Domain::Maximized</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="18">UILib::Domain::Normal</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="189" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="189" bodyend="193"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a49d903a5c02560cf79bf6b516cc89457" compoundref="_window_8h" startline="24">UILib::Domain::Maximized</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="22">UILib::Domain::Normal</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a31c52b9881c5798497e7e2e4a6234406" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -430,11 +549,11 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="125" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="125" bodyend="129"/>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a49d903a5c02560cf79bf6b516cc89457" compoundref="_window_8h" startline="20">UILib::Domain::Maximized</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a074afcc50ae51f248cbae4950845549e" compoundref="_window_8h" startline="19">UILib::Domain::Minimized</references>
-        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="18">UILib::Domain::Normal</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="30">state_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="195" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="195" bodyend="199"/>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a49d903a5c02560cf79bf6b516cc89457" compoundref="_window_8h" startline="24">UILib::Domain::Maximized</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a074afcc50ae51f248cbae4950845549e" compoundref="_window_8h" startline="23">UILib::Domain::Minimized</references>
+        <references refid="namespace_u_i_lib_1_1_domain_1a813c159a0f7217e224134ac3ccbfbe82a960b44c579bc2f6818d2daaf9e4c16f0" compoundref="_window_8h" startline="22">UILib::Domain::Normal</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a7625c91f0bb433f4c2f6fb52f23c5dc6" compoundref="_window_8h" startline="47">state_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a7e867a38b64dad9873eb9f440ecece89" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
@@ -452,8 +571,101 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="131" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="131" bodyend="133"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" compoundref="_window_8h" startline="28">title_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="201" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="201" bodyend="203"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1af8a30f6c0f824f53ab748bb04da1dee5" compoundref="_window_8h" startline="45">title_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1ab560868de85599591686397f28985c18" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void UILib::Domain::Window::render</definition>
+        <argsstring>()</argsstring>
+        <name>render</name>
+        <qualifiedname>UILib::Domain::Window::render</qualifiedname>
+        <briefdescription>
+<para>渲染窗口内容 </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="note"><para>通过聚合根协调渲染 </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="211" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="211" bodyend="220"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a443618bf120cf7f82c1afb0ab49c8417" compoundref="_window_8h" startline="57">render_service_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1aade9c8a6daf1f6fa80b631d323954aaa" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Window::handle_mouse_press</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>handle_mouse_press</name>
+        <qualifiedname>UILib::Domain::Window::handle_mouse_press</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="224" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="224" bodyend="227"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1a217865294da0f2e9fe35fb57e0350520" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Window::handle_mouse_release</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>handle_mouse_release</name>
+        <qualifiedname>UILib::Domain::Window::handle_mouse_release</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="229" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="229" bodyend="232"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
+      </memberdef>
+      <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1aa3d99de9aa02ca25009b410c54e5182f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>bool</type>
+        <definition>bool UILib::Domain::Window::handle_mouse_move</definition>
+        <argsstring>(int x, int y)</argsstring>
+        <name>handle_mouse_move</name>
+        <qualifiedname>UILib::Domain::Window::handle_mouse_move</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>x</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>y</declname>
+        </param>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="234" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="234" bodyend="237"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" compoundref="_window_8h" startline="51">root_canvas_</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a94f0d22ad10d5d3b9887852cb395321a" compoundref="_window_8h" startline="48">visible_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1ae7d5af97c492dc34803c4935f23f7f03" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <templateparamlist>
@@ -476,8 +688,8 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="137" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="137" bodyend="139"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="242" column="10" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="242" bodyend="244"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
       </memberdef>
       <memberdef kind="function" id="class_u_i_lib_1_1_domain_1_1_window_1aab1c3c2a08beba0865b90d9a2b41022e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type><ref refid="class_u_i_lib_1_1_domain_1_1_events_1_1_event_dispatcher" kindref="compound">Events::EventDispatcher</ref> &amp;</type>
@@ -491,13 +703,22 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="141" column="29" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="141" bodyend="141"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="32">event_dispatcher_</references>
+        <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="246" column="29" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="246" bodyend="248"/>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" compoundref="_window_8h" startline="54">event_dispatcher_</references>
       </memberdef>
     </sectiondef>
     <briefdescription>
+<para><ref refid="class_u_i_lib_1_1_domain_1_1_window" kindref="compound">Window</ref> - 聚合根 </para>
     </briefdescription>
     <detaileddescription>
+<para>职责：<orderedlist>
+<listitem><para>管理窗口的生命周期和状态</para>
+</listitem><listitem><para>持有一个根 Canvas（聚合）</para>
+</listitem><listitem><para>协调窗口事件和 <ref refid="namespace_u_i_lib_1_1_domain_1_1_u_i" kindref="compound">UI</ref> 事件</para>
+</listitem><listitem><para>维护窗口的不变量</para>
+</listitem><listitem><para>通过依赖注入提供渲染服务 </para>
+</listitem></orderedlist>
+</para>
     </detaileddescription>
     <collaborationgraph>
       <node id="2">
@@ -533,13 +754,18 @@
         <link refid="class_u_i_lib_1_1_domain_1_1_window_title"/>
       </node>
     </collaborationgraph>
-    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="25" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="25" bodyend="142"/>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" line="39" column="1" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Entities/Window.h" bodystart="39" bodyend="249"/>
     <listofallmembers>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a6aec8a5269946cb15f157df513757a2c" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>bounds</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a9afb94d2a3de9e610726cb9856b91584" prot="private" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>bounds_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1af3cfdb51f44ee2d15c35c11c101f95a4" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>canvas</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1ad5c39a1e16d05578323fd828c7a6d743" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>canvas</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1abaa6d46025c1ec7c082bd82b15a547cb" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>close</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1aab1c3c2a08beba0865b90d9a2b41022e" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>event_dispatcher</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1abae2784c780da8c019b318c27a2a5e1b" prot="private" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>event_dispatcher_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1aa3d99de9aa02ca25009b410c54e5182f" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>handle_mouse_move</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1aade9c8a6daf1f6fa80b631d323954aaa" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>handle_mouse_press</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1a217865294da0f2e9fe35fb57e0350520" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>handle_mouse_release</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a3733f09a1e0062a16233f21299a064d2" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>hide</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1aad9c34a5df08f1b55400d8c53d3dd352" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>id</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a6affc29492a0745d670aae97ede75f77" prot="private" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>id_</name></member>
@@ -549,8 +775,13 @@
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a61a6a85211d5d4c301d222c0a9e32c6d" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>minimize</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a49142a1fd226d4e9263508d8e40b045d" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>move</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1aee3aa0aaee3f529fa50a77ca39c6e2b0" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>position</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1ab560868de85599591686397f28985c18" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>render</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7021fd263780f3a530b8a2c468eb634f" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>render_service</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1a443618bf120cf7f82c1afb0ab49c8417" prot="private" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>render_service_</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a1959e15ff97c87d24dffdda3aa4c8207" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>resize</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a31c52b9881c5798497e7e2e4a6234406" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>restore</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1a013efde77f32c982f37c860a9d5079a2" prot="private" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>root_canvas_</name></member>
+      <member refid="class_u_i_lib_1_1_domain_1_1_window_1a9388408fbce7e0b7b91a2aeb23c63214" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>set_render_service</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a7e867a38b64dad9873eb9f440ecece89" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>set_title</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a4bcad011a4f0b4628981e3db933e8cb1" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>show</name></member>
       <member refid="class_u_i_lib_1_1_domain_1_1_window_1a05612e9595ab3be208fd4f55268b767f" prot="public" virt="non-virtual"><scope>UILib::Domain::Window</scope><name>size</name></member>

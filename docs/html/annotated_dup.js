@@ -24,13 +24,30 @@ var annotated_dup =
           [ "KeyPressedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_pressed_event" ],
           [ "KeyReleasedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_key_released_event" ],
           [ "TextInputEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_text_input_event" ],
+          [ "MouseEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_event" ],
+          [ "MousePressedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_pressed_event" ],
+          [ "MouseReleasedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_released_event" ],
+          [ "MouseMovedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_moved_event" ],
+          [ "MouseScrollEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_mouse_scroll_event" ],
           [ "WindowCreatedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event" ],
           [ "WindowClosedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_closed_event" ],
           [ "WindowResizedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_resized_event" ],
           [ "WindowMovedEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_moved_event" ],
           [ "WindowFocusEvent", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event.html", "struct_u_i_lib_1_1_domain_1_1_events_1_1_window_focus_event" ]
         ] ],
+        [ "UI", "namespace_u_i_lib_1_1_domain_1_1_u_i.html", [
+          [ "Button", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_button.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_button" ],
+          [ "Canvas", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_canvas" ],
+          [ "Color", "struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color.html", "struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color" ],
+          [ "Label", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_label.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_label" ],
+          [ "TextInput", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_text_input.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_text_input" ],
+          [ "WidgetId", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget_id.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget_id" ],
+          [ "Rect", "struct_u_i_lib_1_1_domain_1_1_u_i_1_1_rect.html", "struct_u_i_lib_1_1_domain_1_1_u_i_1_1_rect" ],
+          [ "Widget", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html", "class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget" ]
+        ] ],
         [ "Services", "namespace_u_i_lib_1_1_domain_1_1_services.html", [
+          [ "NativeControlHandle", "struct_u_i_lib_1_1_domain_1_1_services_1_1_native_control_handle.html", "struct_u_i_lib_1_1_domain_1_1_services_1_1_native_control_handle" ],
+          [ "IRenderService", "class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service.html", "class_u_i_lib_1_1_domain_1_1_services_1_1_i_render_service" ],
           [ "WindowService", "class_u_i_lib_1_1_domain_1_1_services_1_1_window_service.html", "class_u_i_lib_1_1_domain_1_1_services_1_1_window_service" ]
         ] ],
         [ "Expected", "class_u_i_lib_1_1_domain_1_1_expected.html", "class_u_i_lib_1_1_domain_1_1_expected" ],
@@ -42,13 +59,16 @@ var annotated_dup =
         [ "WindowTitle", "class_u_i_lib_1_1_domain_1_1_window_title.html", "class_u_i_lib_1_1_domain_1_1_window_title" ]
       ] ],
       [ "Infrastructure", "namespace_u_i_lib_1_1_infrastructure.html", [
+        [ "RenderContextHandle", "class_u_i_lib_1_1_infrastructure_1_1_render_context_handle.html", "class_u_i_lib_1_1_infrastructure_1_1_render_context_handle" ],
+        [ "IRenderPlatform", "class_u_i_lib_1_1_infrastructure_1_1_i_render_platform.html", "class_u_i_lib_1_1_infrastructure_1_1_i_render_platform" ],
         [ "PlatformErrorInfo", "struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info.html", "struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" ],
         [ "PlatformWindowHandle", "class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle.html", "class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" ],
         [ "IWindowPlatform", "class_u_i_lib_1_1_infrastructure_1_1_i_window_platform.html", "class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" ],
         [ "PlatformFactory", "class_u_i_lib_1_1_infrastructure_1_1_platform_factory.html", "class_u_i_lib_1_1_infrastructure_1_1_platform_factory" ],
         [ "WindowRecord", "struct_u_i_lib_1_1_infrastructure_1_1_window_record.html", "struct_u_i_lib_1_1_infrastructure_1_1_window_record" ],
         [ "IWindowRepository", "class_u_i_lib_1_1_infrastructure_1_1_i_window_repository.html", "class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" ],
-        [ "WindowRepository", "class_u_i_lib_1_1_infrastructure_1_1_window_repository.html", "class_u_i_lib_1_1_infrastructure_1_1_window_repository" ]
+        [ "WindowRepository", "class_u_i_lib_1_1_infrastructure_1_1_window_repository.html", "class_u_i_lib_1_1_infrastructure_1_1_window_repository" ],
+        [ "RenderServiceAdapter", "class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter.html", "class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter" ]
       ] ],
       [ "Presentation", "namespace_u_i_lib_1_1_presentation.html", [
         [ "UIFacade", "class_u_i_lib_1_1_presentation_1_1_u_i_facade.html", "class_u_i_lib_1_1_presentation_1_1_u_i_facade" ],

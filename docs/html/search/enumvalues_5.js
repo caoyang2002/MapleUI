@@ -13,6 +13,7 @@ var searchData=
   ['f7_10',['F7',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda47489eb597b7db34caa24b1fc78fc839',1,'UILib::Domain::Events']]],
   ['f8_11',['F8',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda4787509ad9f9d747a81a30e9dde3d4a7',1,'UILib::Domain::Events']]],
   ['f9_12',['F9',['../namespace_u_i_lib_1_1_domain_1_1_events.html#afaf1416a6d47fed3529ebb5aaf8ebbfda892a245e287c163080b23db737d3c4c9',1,'UILib::Domain::Events']]],
-  ['focusgained_13',['FocusGained',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a4524d33bc77a17bb3a422eecac519142a14696db38b4e50b90abffffad50ab44c',1,'UILib::Domain::Events']]],
-  ['focuslost_14',['FocusLost',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a4524d33bc77a17bb3a422eecac519142aed3925e40166423f755045b0c3882868',1,'UILib::Domain::Events']]]
+  ['focused_13',['Focused',['../namespace_u_i_lib_1_1_domain_1_1_u_i.html#af2d0f5130fe45054be4520546f3cd211aa2e08e1fbbc3e1489d688eba112f7964',1,'UILib::Domain::UI']]],
+  ['focusgained_14',['FocusGained',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a4524d33bc77a17bb3a422eecac519142a14696db38b4e50b90abffffad50ab44c',1,'UILib::Domain::Events']]],
+  ['focuslost_15',['FocusLost',['../namespace_u_i_lib_1_1_domain_1_1_events.html#a4524d33bc77a17bb3a422eecac519142aed3925e40166423f755045b0c3882868',1,'UILib::Domain::Events']]]
 ];

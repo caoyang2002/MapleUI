@@ -22,12 +22,12 @@
         <childnode refid="16" relation="include">
         </childnode>
       </node>
-      <node id="26">
+      <node id="32">
         <label>../../Domain/Common/Expected.h</label>
         <link refid="_expected_8h"/>
         <childnode refid="20" relation="include">
         </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="33" relation="include">
         </childnode>
         <childnode refid="13" relation="include">
         </childnode>
@@ -61,6 +61,12 @@
         </childnode>
         <childnode refid="21" relation="include">
         </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
       </node>
       <node id="5">
         <label>WindowId.h</label>
@@ -88,12 +94,20 @@
         <childnode refid="24" relation="include">
         </childnode>
       </node>
-      <node id="28">
+      <node id="34">
         <label>../../Domain/Events/KeyboardEvent.h</label>
         <link refid="_keyboard_event_8h"/>
         <childnode refid="5" relation="include">
         </childnode>
         <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>../Events/MouseEvent.h</label>
+        <link refid="_mouse_event_8h"/>
+        <childnode refid="5" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
@@ -110,6 +124,66 @@
         <childnode refid="14" relation="include">
         </childnode>
         <childnode refid="17" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>../Services/IRenderService.h</label>
+        <link refid="_i_render_service_8h"/>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+      </node>
+      <node id="25">
+        <label>../UI/Canvas.h</label>
+        <link refid="_canvas_8h"/>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+      </node>
+      <node id="30">
+        <label>src/Domain/UI/Color.h</label>
+        <link refid="_color_8h"/>
+        <childnode refid="6" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>Widget.h</label>
+        <link refid="_widget_8h"/>
+        <childnode refid="17" relation="include">
+        </childnode>
+        <childnode refid="14" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="11" relation="include">
+        </childnode>
+        <childnode refid="3" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="22" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
         </childnode>
       </node>
       <node id="17">
@@ -140,16 +214,16 @@
         <childnode refid="13" relation="include">
         </childnode>
       </node>
-      <node id="25">
+      <node id="31">
         <label>../Platform/IWindowPlatform.h</label>
         <link refid="_i_window_platform_8h"/>
         <childnode refid="2" relation="include">
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="28" relation="include">
+        <childnode refid="34" relation="include">
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
@@ -163,7 +237,7 @@
         </childnode>
         <childnode refid="5" relation="include">
         </childnode>
-        <childnode refid="25" relation="include">
+        <childnode refid="31" relation="include">
         </childnode>
         <childnode refid="3" relation="include">
         </childnode>
@@ -171,9 +245,9 @@
         </childnode>
         <childnode refid="23" relation="include">
         </childnode>
-        <childnode refid="29" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="36" relation="include">
         </childnode>
       </node>
       <node id="24">
@@ -194,8 +268,11 @@
       <node id="22">
         <label>functional</label>
       </node>
-      <node id="30">
+      <node id="36">
         <label>iostream</label>
+      </node>
+      <node id="29">
+        <label>log_macros.h</label>
       </node>
       <node id="3">
         <label>memory</label>
@@ -215,10 +292,10 @@
       <node id="9">
         <label>type_traits</label>
       </node>
-      <node id="29">
+      <node id="35">
         <label>unordered_map</label>
       </node>
-      <node id="27">
+      <node id="33">
         <label>utility</label>
       </node>
       <node id="20">

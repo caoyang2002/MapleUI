@@ -42,7 +42,7 @@
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="17" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="17" bodyend="21"/>
         <references refid="class_u_i_lib_1_1_domain_1_1_size_1a40eacf546f7a858a3f470a023ae69e3f" compoundref="_size_8h" startline="24" endline="24">UILib::Domain::Size&lt; T &gt;::height</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="82" endline="82">UILib::Domain::Window::is_closed</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_size_1a2ff9e46d7bcc9731d10ad51a75caf747" compoundref="_size_8h" startline="23" endline="23">UILib::Domain::Size&lt; T &gt;::width</references>
         <referencedby refid="class_u_i_lib_1_1_application_1_1_resize_window_use_case_1a8c8317454daf49675760c4facd0e865c" compoundref="_resize_window_use_case_8h" startline="31" endline="54">UILib::Application::ResizeWindowUseCase::execute</referencedby>
       </memberdef>
@@ -67,7 +67,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="23" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="23" bodyend="27"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="82" endline="82">UILib::Domain::Window::is_closed</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8fa2eee1af7fe806bfa15dff1e788a26" compoundref="_position_8h" startline="23" endline="23">UILib::Domain::Position&lt; T &gt;::x</references>
         <references refid="class_u_i_lib_1_1_domain_1_1_position_1a8bd62e9b5092a24e9e5bf218e9eadf57" compoundref="_position_8h" startline="24" endline="24">UILib::Domain::Position&lt; T &gt;::y</references>
       </memberdef>
@@ -88,8 +88,8 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" line="29" column="17" bodyfile="/Users/simons/Documents/Github/MapleUI/src/Domain/Services/WindowService.h" bodystart="29" bodyend="31"/>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="53" endline="53">UILib::Domain::Window::is_closed</references>
-        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="52" endline="52">UILib::Domain::Window::is_visible</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a3d0f9c9b091f98e350c910dc81735896" compoundref="_window_8h" startline="82" endline="82">UILib::Domain::Window::is_closed</references>
+        <references refid="class_u_i_lib_1_1_domain_1_1_window_1a13c40ded25c33844c6eacc7d59c6c2c5" compoundref="_window_8h" startline="81" endline="81">UILib::Domain::Window::is_visible</references>
         <referencedby refid="class_u_i_lib_1_1_application_1_1_show_window_use_case_1a915f6d3427b497ee90aefe18b3cf2b0b" compoundref="_show_window_use_case_8cpp" startline="20" endline="57">UILib::Application::ShowWindowUseCase::execute</referencedby>
       </memberdef>
     </sectiondef>

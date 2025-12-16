@@ -1,7 +1,10 @@
 var searchData=
 [
-  ['show_5fwindow_5fuse_5fcase_5f_0',['show_window_use_case_',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a1e9a603254b2ba1b3d95e069c2122767',1,'UILib::Presentation::UIFacade']]],
-  ['size_1',['size',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html#ada66f026519249b7be92559b404ff6b9',1,'UILib::Domain::Events::WindowCreatedEvent']]],
-  ['size_5f_2',['size_',['../class_u_i_lib_1_1_domain_1_1_rectangle.html#a025c6ac762372b9453fa7aa95068937e',1,'UILib::Domain::Rectangle']]],
-  ['state_5f_3',['state_',['../class_u_i_lib_1_1_domain_1_1_window.html#a7625c91f0bb433f4c2f6fb52f23c5dc6',1,'UILib::Domain::Window']]]
+  ['parent_5f_0',['parent_',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#aaadf0f4ab765e59fed60c156cc526d0b',1,'UILib::Domain::UI::Widget']]],
+  ['placeholder_5f_1',['placeholder_',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_text_input.html#a6ba07007268b85f27fa59375bc7242c1',1,'UILib::Domain::UI::TextInput']]],
+  ['platform_5f_2',['platform_',['../class_u_i_lib_1_1_application_1_1_close_window_use_case.html#a0ae6d09cd44e62fcee934943aefa50a6',1,'UILib::Application::CloseWindowUseCase::platform_'],['../class_u_i_lib_1_1_application_1_1_create_window_use_case.html#a877b3537382e27483a03794b7e9383e5',1,'UILib::Application::CreateWindowUseCase::platform_'],['../class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#a891199a1997991ca4087d302660e56e2',1,'UILib::Application::ResizeWindowUseCase::platform_'],['../class_u_i_lib_1_1_application_1_1_show_window_use_case.html#a39c52929e0369b6a8468d56dcb85b229',1,'UILib::Application::ShowWindowUseCase::platform_'],['../class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter.html#a8865420934a64b4f603bdc6e97d0215c',1,'UILib::Infrastructure::RenderServiceAdapter::platform_'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#ae8d8250312102ddd9226cc7c65254392',1,'UILib::Presentation::UIFacade::platform_']]],
+  ['platform_5fdata_3',['platform_data',['../struct_u_i_lib_1_1_domain_1_1_services_1_1_native_control_handle.html#a966b65dac716b953c9bbdc1ae9976095',1,'UILib::Domain::Services::NativeControlHandle']]],
+  ['platform_5fhandle_4',['platform_handle',['../struct_u_i_lib_1_1_infrastructure_1_1_window_record.html#a7fe9c8b5d412bf02805eb19656e29e0f',1,'UILib::Infrastructure::WindowRecord']]],
+  ['position_5',['position',['../struct_u_i_lib_1_1_domain_1_1_events_1_1_window_created_event.html#a4f552fc1d23c5d9eb86fef8e8495005a',1,'UILib::Domain::Events::WindowCreatedEvent']]],
+  ['position_5f_6',['position_',['../class_u_i_lib_1_1_domain_1_1_rectangle.html#a74955da2906ca26164947ded64e446e1',1,'UILib::Domain::Rectangle']]]
 ];

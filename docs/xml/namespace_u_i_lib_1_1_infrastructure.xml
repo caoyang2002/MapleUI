@@ -2,6 +2,8 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.15.0" xml:lang="zh">
   <compounddef id="namespace_u_i_lib_1_1_infrastructure" kind="namespace" language="C++">
     <compoundname>UILib::Infrastructure</compoundname>
+    <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_render_context_handle" prot="public">UILib::Infrastructure::RenderContextHandle</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_i_render_platform" prot="public">UILib::Infrastructure::IRenderPlatform</innerclass>
     <innerclass refid="struct_u_i_lib_1_1_infrastructure_1_1_platform_error_info" prot="public">UILib::Infrastructure::PlatformErrorInfo</innerclass>
     <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_platform_window_handle" prot="public">UILib::Infrastructure::PlatformWindowHandle</innerclass>
     <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_platform" prot="public">UILib::Infrastructure::IWindowPlatform</innerclass>
@@ -9,6 +11,7 @@
     <innerclass refid="struct_u_i_lib_1_1_infrastructure_1_1_window_record" prot="public">UILib::Infrastructure::WindowRecord</innerclass>
     <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_i_window_repository" prot="public">UILib::Infrastructure::IWindowRepository</innerclass>
     <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_window_repository" prot="public">UILib::Infrastructure::WindowRepository</innerclass>
+    <innerclass refid="class_u_i_lib_1_1_infrastructure_1_1_render_service_adapter" prot="public">UILib::Infrastructure::RenderServiceAdapter</innerclass>
     <sectiondef kind="enum">
       <memberdef kind="enum" id="namespace_u_i_lib_1_1_infrastructure_1ae290593a8cd72b6ffead001baf97fd55" prot="public" static="no" strong="yes">
         <type></type>
@@ -62,6 +65,6 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IWindowPlatform.h" line="12" column="1"/>
+    <location file="/Users/simons/Documents/Github/MapleUI/src/Infrastructure/Platform/IRenderPlatform.h" line="13" column="1"/>
   </compounddef>
 </doxygen>

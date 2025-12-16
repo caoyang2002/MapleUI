@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['eventhandler_0',['EventHandler',['../namespace_u_i_lib_1_1_domain_1_1_events.html#aa8b9b7a38c2ff30f1df1afe397cfb167',1,'UILib::Domain::Events']]]
+  ['clickcallback_0',['ClickCallback',['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#a02181297339ebb82499fe3a81656319f',1,'UILib::Domain::UI::Widget']]]
 ];

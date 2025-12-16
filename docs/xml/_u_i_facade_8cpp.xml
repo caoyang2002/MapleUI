@@ -5,7 +5,7 @@
     <includes refid="_u_i_facade_8h" local="yes">UIFacade.h</includes>
     <includes local="no">iostream</includes>
     <incdepgraph>
-      <node id="34">
+      <node id="40">
         <label>../DTOs/WindowDTO.h</label>
         <link refid="_window_d_t_o_8h"/>
         <childnode refid="12" relation="include">
@@ -13,82 +13,84 @@
         <childnode refid="5" relation="include">
         </childnode>
       </node>
-      <node id="39">
+      <node id="45">
         <label>../Application/Services/KeyActionHandler.h</label>
         <link refid="_key_action_handler_8h"/>
-        <childnode refid="28" relation="include">
+        <childnode refid="34" relation="include">
         </childnode>
         <childnode refid="23" relation="include">
         </childnode>
-        <childnode refid="31" relation="include">
+        <childnode refid="37" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="24" relation="include">
         </childnode>
       </node>
-      <node id="37">
+      <node id="43">
         <label>../Application/UseCases/CloseWindowUseCase.h</label>
         <link refid="_close_window_use_case_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="29" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="36" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="33">
+      <node id="39">
         <label>../Application/UseCases/CreateWindowUseCase.h</label>
         <link refid="_create_window_use_case_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="29" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
-        <childnode refid="30" relation="include">
+        <childnode refid="36" relation="include">
         </childnode>
-        <childnode refid="34" relation="include">
+        <childnode refid="40" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
       </node>
-      <node id="38">
+      <node id="44">
         <label>../Application/UseCases/ResizeWindowUseCase.h</label>
         <link refid="_resize_window_use_case_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="15" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
         </childnode>
         <childnode refid="36" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
       </node>
-      <node id="35">
+      <node id="41">
         <label>../Application/UseCases/ShowWindowUseCase.h</label>
         <link refid="_show_window_use_case_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
+        </childnode>
+        <childnode refid="42" relation="include">
+        </childnode>
+        <childnode refid="35" relation="include">
         </childnode>
         <childnode refid="36" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
@@ -99,12 +101,12 @@
         <childnode refid="17" relation="include">
         </childnode>
       </node>
-      <node id="26">
+      <node id="32">
         <label>../Domain/Common/Expected.h</label>
         <link refid="_expected_8h"/>
         <childnode refid="21" relation="include">
         </childnode>
-        <childnode refid="27" relation="include">
+        <childnode refid="33" relation="include">
         </childnode>
         <childnode refid="14" relation="include">
         </childnode>
@@ -138,6 +140,12 @@
         </childnode>
         <childnode refid="22" relation="include">
         </childnode>
+        <childnode refid="26" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
       </node>
       <node id="6">
         <label>WindowId.h</label>
@@ -165,12 +173,20 @@
         <childnode refid="25" relation="include">
         </childnode>
       </node>
-      <node id="28">
+      <node id="34">
         <label>../Domain/Events/KeyboardEvent.h</label>
         <link refid="_keyboard_event_8h"/>
         <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="28">
+        <label>../Events/MouseEvent.h</label>
+        <link refid="_mouse_event_8h"/>
+        <childnode refid="6" relation="include">
         </childnode>
         <childnode refid="7" relation="include">
         </childnode>
@@ -189,12 +205,72 @@
         <childnode refid="18" relation="include">
         </childnode>
       </node>
-      <node id="36">
+      <node id="29">
+        <label>../Services/IRenderService.h</label>
+        <link refid="_i_render_service_8h"/>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+      </node>
+      <node id="42">
         <label>../../Domain/Services/WindowService.h</label>
         <link refid="_window_service_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
+        </childnode>
+      </node>
+      <node id="26">
+        <label>../UI/Canvas.h</label>
+        <link refid="_canvas_8h"/>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="25" relation="include">
+        </childnode>
+      </node>
+      <node id="31">
+        <label>src/Domain/UI/Color.h</label>
+        <link refid="_color_8h"/>
+        <childnode refid="7" relation="include">
+        </childnode>
+      </node>
+      <node id="27">
+        <label>Widget.h</label>
+        <link refid="_widget_8h"/>
+        <childnode refid="18" relation="include">
+        </childnode>
+        <childnode refid="15" relation="include">
+        </childnode>
+        <childnode refid="28" relation="include">
+        </childnode>
+        <childnode refid="29" relation="include">
+        </childnode>
+        <childnode refid="30" relation="include">
+        </childnode>
+        <childnode refid="31" relation="include">
+        </childnode>
+        <childnode refid="12" relation="include">
+        </childnode>
+        <childnode refid="4" relation="include">
+        </childnode>
+        <childnode refid="24" relation="include">
+        </childnode>
+        <childnode refid="23" relation="include">
+        </childnode>
+        <childnode refid="5" relation="include">
         </childnode>
       </node>
       <node id="18">
@@ -225,30 +301,30 @@
         <childnode refid="14" relation="include">
         </childnode>
       </node>
-      <node id="29">
+      <node id="35">
         <label>../Infrastructure/Platform/IWindowPlatform.h</label>
         <link refid="_i_window_platform_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="28" relation="include">
+        <childnode refid="34" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
       </node>
-      <node id="30">
+      <node id="36">
         <label>../Infrastructure/Repositories/IWindowRepository.h</label>
         <link refid="_i_window_repository_8h"/>
         <childnode refid="3" relation="include">
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="29" relation="include">
+        <childnode refid="35" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
@@ -256,9 +332,9 @@
         </childnode>
         <childnode refid="24" relation="include">
         </childnode>
-        <childnode refid="31" relation="include">
+        <childnode refid="37" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="38" relation="include">
         </childnode>
       </node>
       <node id="1">
@@ -266,7 +342,7 @@
         <link refid="_u_i_facade_8cpp"/>
         <childnode refid="2" relation="include">
         </childnode>
-        <childnode refid="32" relation="include">
+        <childnode refid="38" relation="include">
         </childnode>
       </node>
       <node id="2">
@@ -276,25 +352,27 @@
         </childnode>
         <childnode refid="6" relation="include">
         </childnode>
-        <childnode refid="26" relation="include">
+        <childnode refid="32" relation="include">
         </childnode>
-        <childnode refid="28" relation="include">
-        </childnode>
-        <childnode refid="29" relation="include">
-        </childnode>
-        <childnode refid="30" relation="include">
-        </childnode>
-        <childnode refid="33" relation="include">
+        <childnode refid="34" relation="include">
         </childnode>
         <childnode refid="35" relation="include">
         </childnode>
-        <childnode refid="37" relation="include">
-        </childnode>
-        <childnode refid="38" relation="include">
+        <childnode refid="36" relation="include">
         </childnode>
         <childnode refid="39" relation="include">
         </childnode>
-        <childnode refid="40" relation="include">
+        <childnode refid="41" relation="include">
+        </childnode>
+        <childnode refid="43" relation="include">
+        </childnode>
+        <childnode refid="44" relation="include">
+        </childnode>
+        <childnode refid="45" relation="include">
+        </childnode>
+        <childnode refid="27" relation="include">
+        </childnode>
+        <childnode refid="46" relation="include">
         </childnode>
         <childnode refid="4" relation="include">
         </childnode>
@@ -303,10 +381,10 @@
         <childnode refid="23" relation="include">
         </childnode>
       </node>
-      <node id="40">
+      <node id="46">
         <label>WindowBuilder.h</label>
         <link refid="_window_builder_8h"/>
-        <childnode refid="34" relation="include">
+        <childnode refid="40" relation="include">
         </childnode>
         <childnode refid="12" relation="include">
         </childnode>
@@ -331,8 +409,11 @@
       <node id="23">
         <label>functional</label>
       </node>
-      <node id="32">
+      <node id="38">
         <label>iostream</label>
+      </node>
+      <node id="30">
+        <label>log_macros.h</label>
       </node>
       <node id="4">
         <label>memory</label>
@@ -352,10 +433,10 @@
       <node id="10">
         <label>type_traits</label>
       </node>
-      <node id="31">
+      <node id="37">
         <label>unordered_map</label>
       </node>
-      <node id="27">
+      <node id="33">
         <label>utility</label>
       </node>
       <node id="21">
