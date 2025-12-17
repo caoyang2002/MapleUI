@@ -1,31 +1,26 @@
 
 
-// ============================================================================
 // src/Application/UseCases/ShowWindowUseCase.h
-// ============================================================================
 #pragma once
-#include "../../Domain/Entities/Window.h"
-#include "../../Domain/Entities/WindowId.h"
-#include "../../Domain/Common/Expected.h"
-#include "../../Domain/Services/WindowService.h"
-#include "../../Infrastructure/Platform/IWindowPlatform.h"
-#include "../../Infrastructure/Repositories/IWindowRepository.h"
 #include <memory>
+#include "../../Domain/Entities/WindowId.h"
+#include "../../Domain/Services/IWindowRepository.h"
+#include "../../Domain/Services/IPlatformWindow.h"
 
-namespace UILib::Application {
+namespace MapleUI::Application::UseCases {
 
 class ShowWindowUseCase {
 private:
-    std::shared_ptr<Infrastructure::IWindowPlatform> platform_;
-    std::shared_ptr<Infrastructure::IWindowRepository> repository_;
+    std::shared_ptr<Domain::Services::IWindowRepository> repository_;
+    std::shared_ptr<Domain::Services::IPlatformWindow> platform_;
 
 public:
     ShowWindowUseCase(
-        std::shared_ptr<Infrastructure::IWindowPlatform> platform,
-        std::shared_ptr<Infrastructure::IWindowRepository> repository);
+        std::shared_ptr<Domain::Services::IWindowRepository> repository,
+        std::shared_ptr<Domain::Services::IPlatformWindow> platform
+    ) : repository_(repository), platform_(platform) {}
 
-    Domain::Expected<void, std::string>
-    execute(const Domain::Entities::WindowId& window_id);
+    bool execute(Domain::Entities::WindowId windowId);
 };
 
-} // namespace UILib::Application
+} // namespace MapleUI::Application::UseCases

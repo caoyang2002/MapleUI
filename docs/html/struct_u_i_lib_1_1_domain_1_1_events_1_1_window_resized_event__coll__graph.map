@@ -1,7 +1,0 @@
-<map id="UILib::Domain::Events::WindowResizedEvent" name="UILib::Domain::Events::WindowResizedEvent">
-<area shape="rect" id="Node000001" title=" " alt="" coords="90,137,248,178"/>
-<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_entities_1_1_window_id.html" title=" " alt="" coords="5,5,163,46"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,58,159,135,154,138,103,61"/>
-<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_size.html" title=" " alt="" coords="186,5,326,46"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="245,61,216,115,194,139,190,135,211,112,240,59"/>
-</map>

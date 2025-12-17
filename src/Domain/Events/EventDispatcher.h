@@ -1,53 +1,30 @@
 
 
-// ============================================================================
 // src/Domain/Events/EventDispatcher.h
-// ============================================================================
 #pragma once
-#include "WindowEvent.h"
 #include <functional>
+#include <unordered_map>
 #include <vector>
 #include <memory>
-#include <algorithm>
+#include "Event.h"
 
-namespace UILib::Domain::Events {
-
-template<typename Event>
-using EventHandler = std::function<void(const Event&)>;
+namespace MapleUI::Domain::Events {
 
 class EventDispatcher {
 private:
-    struct HandlerBase {
-        virtual ~HandlerBase() = default;
-        virtual void dispatch(const WindowEvent& event) = 0;
-    };
-
-    template<typename Event>
-    struct TypedHandler : HandlerBase {
-        EventHandler<Event> handler;
-
-        explicit TypedHandler(EventHandler<Event> h) : handler(std::move(h)) {}
-
-        void dispatch(const WindowEvent& event) override {
-            if (auto* typed_event = std::get_if<Event>(&event)) {
-                handler(*typed_event);
-            }
-        }
-    };
-
-    std::vector<std::unique_ptr<HandlerBase>> handlers_;
+    std::unordered_map<EventType, std::vector<std::function<void(const Event&)>>> handlers_;
 
 public:
-    template<typename Event>
-    void subscribe(EventHandler<Event> handler) {
-        handlers_.push_back(
-            std::make_unique<TypedHandler<Event>>(std::move(handler))
-        );
+    void subscribe(EventType type, std::function<void(const Event&)> handler) {
+        handlers_[type].push_back(handler);
     }
 
-    void dispatch(const WindowEvent& event) {
-        for (auto& handler : handlers_) {
-            handler->dispatch(event);
+    void dispatch(const Event& event) {
+        auto it = handlers_.find(event.getType());
+        if (it != handlers_.end()) {
+            for (auto& handler : it->second) {
+                handler(event);
+            }
         }
     }
 
@@ -56,4 +33,4 @@ public:
     }
 };
 
-} // namespace UILib::Domain::Events
+} // namespace MapleUI::Domain::Events

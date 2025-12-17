@@ -1,7 +1,0 @@
-<map id="UILib::Presentation::UIFacade::resize_window" name="UILib::Presentation::UIFacade::resize_window">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,27,186,68"/>
-<area shape="rect" id="Node000002" href="$namespace_u_i_lib_1_1_domain.html#a0a229a84d6136774d40a99e4a50d979f" title=" " alt="" coords="234,5,445,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,34,218,30,218,35,187,39"/>
-<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_expected.html#a48e33fb2047a05fa7267e4050ba91243" title=" " alt="" coords="255,55,424,96"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="187,55,240,61,240,67,186,61"/>
-</map>

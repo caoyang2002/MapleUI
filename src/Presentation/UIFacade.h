@@ -1,134 +1,76 @@
-// ============================================================================
 // src/Presentation/UIFacade.h
-// ============================================================================
 #pragma once
-
+#include <memory>
+#include <string>
+#include <functional>
 #include "../Domain/Entities/Window.h"
 #include "../Domain/Entities/WindowId.h"
-#include "../Domain/Common/Expected.h"
-#include "../Domain/Events/KeyboardEvent.h"
-#include "../Infrastructure/Platform/IWindowPlatform.h"
-#include "../Infrastructure/Repositories/IWindowRepository.h"
+#include "../Domain/UI/Button.h"
+#include "../Domain/UI/Label.h"
+#include "../Domain/Events/EventDispatcher.h"
 #include "../Application/UseCases/CreateWindowUseCase.h"
 #include "../Application/UseCases/ShowWindowUseCase.h"
-#include "../Application/UseCases/CloseWindowUseCase.h"
-#include "../Application/UseCases/ResizeWindowUseCase.h"
-#include "../Application/Services/KeyActionHandler.h"
-#include "../Domain/UI/Widget.h"
-#include "WindowBuilder.h"
-#include <memory>
-#include <vector>
-#include <functional>
+#include "../Application/UseCases/AddWidgetUseCase.h"
+#include "../Application/UseCases/UpdateWidgetUseCase.h"
+#include "../Domain/Services/IEventLoop.h"
+#include "../Domain/Events/ButtonEvent.h"
+#include "../Domain/Events/WindowEvent.h"
 
-namespace UILib::Presentation {
+namespace MapleUI::Presentation {
 
 class UIFacade {
 private:
-    std::shared_ptr<Infrastructure::IWindowPlatform> platform_;
-    std::shared_ptr<Infrastructure::IWindowRepository> repository_;
-
-    std::unique_ptr<Application::CreateWindowUseCase> create_window_use_case_;
-    std::unique_ptr<Application::ShowWindowUseCase> show_window_use_case_;
-    std::unique_ptr<Application::CloseWindowUseCase> close_window_use_case_;
-    std::unique_ptr<Application::ResizeWindowUseCase> resize_window_use_case_;
-
-    // 键盘相关
-    std::unique_ptr<Application::Services::KeyActionHandler> m_key_handler;
-    std::vector<std::shared_ptr<Domain::Window>> m_windows;
-    bool m_running{false};
-    bool m_default_shortcuts_enabled{true};
-
-    void setup_default_shortcuts();
-    void process_keyboard_event(const Domain::Events::KeyPressedEvent& event);
+    std::shared_ptr<Application::UseCases::CreateWindowUseCase> createWindowUseCase_;
+    std::shared_ptr<Application::UseCases::ShowWindowUseCase> showWindowUseCase_;
+    std::shared_ptr<Application::UseCases::AddWidgetUseCase> addWidgetUseCase_;
+    std::shared_ptr<Application::UseCases::UpdateWidgetUseCase> updateWidgetUseCase_;
+    std::shared_ptr<Domain::Services::IEventLoop> eventLoop_;
+    std::shared_ptr<Domain::Events::EventDispatcher> eventDispatcher_;
 
 public:
-    UIFacade();
-
-    /**
-     * @brief 创建窗口
-     */
-    Domain::Expected<std::shared_ptr<Domain::Window>, std::string>
-    create_window(const Application::WindowDTO& dto);
-
-    Domain::Expected<std::shared_ptr<Domain::Window>, std::string>
-    create_and_show_window(const Application::WindowDTO& dto);
-
-    Domain::Expected<void, std::string>
-    show_window(const Domain::Entities::WindowId& id);
-
-    Domain::Expected<void, std::string>
-    close_window(const Domain::Entities::WindowId& id);
-
-    Domain::Expected<void, std::string>
-    resize_window(const Domain::Entities::WindowId& id, int width, int height);
-
-    std::vector<std::shared_ptr<Domain::Window>> all_windows();
-
-    bool process_events();
-
-    static WindowBuilder builder();
-
-    // ========== 键盘交互 ==========
-
-    /**
-     * @brief 注册全局快捷键
-     * @param key 按键
-     * @param modifiers 修饰键
-     * @param action 动作回调
-     */
-    void register_shortcut(
-        Domain::Events::Key key,
-        Domain::Events::KeyModifier modifiers,
-        std::function<void()> action
+    UIFacade(
+        std::shared_ptr<Application::UseCases::CreateWindowUseCase> createWindow,
+        std::shared_ptr<Application::UseCases::ShowWindowUseCase> showWindow,
+        std::shared_ptr<Application::UseCases::AddWidgetUseCase> addWidget,
+        std::shared_ptr<Application::UseCases::UpdateWidgetUseCase> updateWidget,
+        std::shared_ptr<Domain::Services::IEventLoop> eventLoop,
+        std::shared_ptr<Domain::Events::EventDispatcher> dispatcher
     );
 
-    /**
-     * @brief 注册简单快捷键（无修饰键）
-     */
-    void register_shortcut(
-        Domain::Events::Key key,
-        std::function<void()> action
+    // Window operations
+    std::shared_ptr<Domain::Entities::Window> createWindow(
+        const std::string& title,
+        int x, int y,
+        unsigned int width, unsigned int height
     );
 
-    /**
-     * @brief 为特定窗口注册按键处理
-     */
-    void register_window_key_handler(
-        const Domain::Entities::WindowId& window_id,
-        Domain::Events::Key key,
-        std::function<void()> action
+    void showWindow(Domain::Entities::WindowId windowId);
+    void centerWindow(Domain::Entities::WindowId windowId);
+
+    // Widget creation helpers
+    std::shared_ptr<Domain::UI::Button> createButton(
+        Domain::Entities::WindowId windowId,
+        int x, int y, unsigned int width, unsigned int height,
+        const std::string& title
     );
 
-    /**
-     * @brief 移除快捷键
-     */
-    void unregister_shortcut(
-        Domain::Events::Key key,
-        Domain::Events::KeyModifier modifiers
+    std::shared_ptr<Domain::UI::Label> createLabel(
+        Domain::Entities::WindowId windowId,
+        int x, int y, unsigned int width, unsigned int height,
+        const std::string& text
     );
 
-    /**
-     * @brief 获取所有已注册的快捷键（用于显示帮助）
-     */
-    std::vector<std::string> get_registered_shortcuts() const;
+    // Widget operations
+    void updateWidget(Domain::Entities::WindowId windowId, std::shared_ptr<Domain::UI::Widget> widget);
 
-    /**
-     * @brief 设置是否启用默认快捷键
-     */
-    void enable_default_shortcuts(bool enable);
+    // Event subscription
+    void onButtonClick(std::function<void(const Domain::Events::ButtonClickedEvent&)> handler);
+    void onWindowClose(std::function<void(const Domain::Events::WindowClosedEvent&)> handler);
 
-
-    // ========== 事件循环 ==========
-
-    /**
-     * @brief 运行主事件循环
-     */
+    // Event loop
     void run();
-
-    /**
-     * @brief 停止事件循环
-     */
     void stop();
+    void runOnMainThread(std::function<void()> task);
 };
 
-} // namespace UILib::Presentation
+} // namespace MapleUI::Presentation

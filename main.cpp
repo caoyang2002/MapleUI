@@ -1,164 +1,187 @@
-// ============================================================================
-// main.cpp - DDD 架构使用示例
-// ============================================================================
-#include "src/Domain/UI/Label.h"
-#include "src/Domain/UI/TextInput.h"
-#include "src/Presentation/UIFacade.h"
-#include "src/Domain/Events/KeyboardEvent.h"
-#include "src/Domain/UI/Button.h"
+// main.cpp - DDD架构示例
 #include <iostream>
-#include "logger/include.h"
+#include <thread>
+#include <chrono>
+#include <memory>
 
-#ifdef _WIN32
-#include <windows.h>
-void setup_console() {
-    SetConsoleOutputCP(CP_UTF8);
-    SetConsoleCP(CP_UTF8);
+// Domain
+#include "src/Domain/Entities/Window.h"
+#include "src/Domain/Entities/WindowId.h"
+#include "src/Domain/UI/Button.h"
+#include "src/Domain/UI/Label.h"
+#include "src/Domain/Events/EventDispatcher.h"
+#include "src/Domain/Events/ButtonEvent.h"
+#include "src/Domain/Events/WindowEvent.h"
+
+// Infrastructure
+#include "src/Infrastructure/Repositories/WindowRepository.h"
+#include "src/Infrastructure/Platform/MacOS/MacOSPlatformWindow.h"
+
+// Application
+#include "src/Application/UseCases/CreateWindowUseCase.h"
+#include "src/Application/UseCases/ShowWindowUseCase.h"
+#include "src/Application/UseCases/AddWidgetUseCase.h"
+#include "src/Application/UseCases/UpdateWidgetUseCase.h"
+
+// Presentation
+#include "src/Presentation/UIFacade.h"
+
+using namespace MapleUI;
+
+// 全局状态（仅用于示例）
+int g_clickCount = 0;
+std::shared_ptr<Domain::UI::Label> g_countLabel;
+std::shared_ptr<Presentation::UIFacade> g_uiFacade;
+Domain::Entities::WindowId g_windowId;
+
+// 后台任务
+void backgroundTask() {
+    while (true) {
+        std::this_thread::sleep_for(std::chrono::seconds(3));
+        std::cout << "⏰ 后台运行中... 当前点击: " << g_clickCount << " 次" << std::endl;
+    }
 }
-#else
-void setup_console() {}
-#endif
-
-using namespace UILib;
-using namespace UILib::Domain::Events;
 
 int main() {
-    setup_console();
+    std::cout << "🚀 启动 MapleUI - DDD架构应用程序" << std::endl;
+    std::cout << "==========================================" << std::endl;
 
-    try {
-            LOG_I("=== DDD Architecture Demo ===");
+    // 1. 创建基础设施层
+    auto eventDispatcher = std::make_shared<Domain::Events::EventDispatcher>();
+    auto windowRepository = std::make_shared<Infrastructure::Repositories::WindowRepository>();
+    auto platformWindow = std::make_shared<Infrastructure::Platform::MacOSPlatformWindow>(eventDispatcher);
 
-            // ========== 应用层：通过 Facade 创建窗口 ==========
-            Presentation::UIFacade ui;
+    // 2. 创建应用层（用例）
+    auto createWindowUseCase = std::make_shared<Application::UseCases::CreateWindowUseCase>(
+        windowRepository, platformWindow
+    );
+    auto showWindowUseCase = std::make_shared<Application::UseCases::ShowWindowUseCase>(
+        windowRepository, platformWindow
+    );
+    auto addWidgetUseCase = std::make_shared<Application::UseCases::AddWidgetUseCase>(
+        windowRepository, platformWindow
+    );
+    auto updateWidgetUseCase = std::make_shared<Application::UseCases::UpdateWidgetUseCase>(
+        windowRepository, platformWindow
+    );
 
-            auto main_window_result = ui.create_and_show_window(
-                Presentation::UIFacade::builder()
-                    .with_title("Login Form - DDD Architecture")
-                    .with_size(800, 600)
-                    .at_position(100, 100)
-                    .build()
-            );
+    // 3. 创建表现层（Facade）
+    g_uiFacade = std::make_shared<Presentation::UIFacade>(
+        createWindowUseCase,
+        showWindowUseCase,
+        addWidgetUseCase,
+        updateWidgetUseCase,
+        platformWindow,
+        eventDispatcher
+    );
 
-            if (!main_window_result) {
-                LOG_E("Failed to create window:", main_window_result.error());
-                return 1;
-            }
+    // 4. 创建窗口
+    auto window = g_uiFacade->createWindow(
+        "MapleUI - DDD 架构演示",
+        100, 100,
+        400, 300
+    );
+    g_windowId = window->getId();
 
-            auto main_window = main_window_result.value();
-            LOG_S("Window created! ID:", main_window->id().value());
+    std::cout << "✅ 窗口已创建，ID: " << g_windowId.value() << std::endl;
 
-            // ========== 重要：检查渲染服务是否已注入 ==========
-            auto canvas = main_window->canvas();
-            if (!canvas->render_service()) {
-                LOG_E("❌ Canvas render service not set!");
-                return 1;
-            } else {
-                LOG_S("✅ Canvas render service OK!");
-            }
+    // 5. 创建UI组件
+    // 标题标签
+    auto titleLabel = g_uiFacade->createLabel(
+        g_windowId,
+        100, 200, 200, 30,
+        "C++ DDD 架构演示"
+    );
+    titleLabel->setFontSize(16);
 
-            // ========== 表示层：构建 UI 组件树 ==========
+    // 点击按钮
+    auto button = g_uiFacade->createButton(
+        g_windowId,
+        150, 120, 100, 40,
+        "点击我"
+    );
 
-            // 创建标题
-            auto title = std::make_shared<Domain::UI::Label>("Login Form");
-            title->set_position(20, 20);
-            title->set_foreground_color(Domain::UI::Color::Blue());
-            title->set_font_size(24);
+    // 计数标签
+    g_countLabel = g_uiFacade->createLabel(
+        g_windowId,
+        130, 80, 140, 30,
+        "点击次数: 0"
+    );
 
-            // 创建用户名输入框
-            auto username = std::make_shared<Domain::UI::TextInput>("Username");
-            username->set_position(20, 60);
-            username->set_size(280, 30);
+    // 6. 设置按钮点击事件处理
+    button->setOnClick([button]() {
+        g_clickCount++;
+        std::cout << "✅ C++: 按钮被点击了 " << g_clickCount << " 次" << std::endl;
 
-            // 创建密码输入框
-            auto password = std::make_shared<Domain::UI::TextInput>("Password");
-            password->set_position(20, 100);
-            password->set_size(280, 30);
-
-            // 创建提交按钮
-            auto submit_btn = std::make_shared<Domain::UI::Button>("Submit");
-            submit_btn->set_position(20, 140);
-            submit_btn->set_size(280, 40);
-            submit_btn->set_on_click([username, password]() {
-                std::cout << "\n=== Login Attempt ===" << std::endl;
-                std::cout << "Username: " << username->text() << std::endl;
-                std::cout << "Password: " << password->text() << std::endl;
-            });
-
-            // 创建取消按钮
-            auto cancel_btn = std::make_shared<Domain::UI::Button>("Cancel");
-            cancel_btn->set_position(20, 190);
-            cancel_btn->set_size(280, 40);
-            cancel_btn->set_on_click([username, password]() {
-                username->set_text("");
-                password->set_text("");
-                std::cout << "Form cleared" << std::endl;
-            });
-
-            // ========== 通过 Canvas 聚合根添加组件 ==========
-            LOG_I("Adding widgets to canvas...");
-            canvas->add_widget(title);
-            canvas->add_widget(username);
-            canvas->add_widget(password);
-            canvas->add_widget(submit_btn);
-            canvas->add_widget(cancel_btn);
-
-            // ========== 验证组件是否获得了渲染服务 ==========
-            LOG_I("Checking widget render services...");
-            if (title->render_service()) {
-                LOG_S("✅ Title has render service");
-            } else {
-                LOG_E("❌ Title missing render service");
-            }
-
-            if (submit_btn->render_service()) {
-                LOG_S("✅ Submit button has render service");
-            } else {
-                LOG_E("❌ Submit button missing render service");
-            }
-
-            // ========== 立即渲染一次 ==========
-            LOG_I("Performing initial render...");
-            main_window->render();
-
-            // ========== 设置快捷键 ==========
-            ui.register_shortcut(Key::F1, []() {
-                std::cout << "\n=== Keyboard Shortcuts ===" << std::endl;
-                std::cout << "F1         - Show this help" << std::endl;
-                std::cout << "Ctrl+N     - New window" << std::endl;
-                std::cout << "Ctrl+Q     - Quit application" << std::endl;
-                std::cout << "Tab        - Switch between fields" << std::endl;
-                std::cout << "Enter      - Submit form" << std::endl;
-            });
-
-            ui.register_shortcut(Key::Enter, [submit_btn]() {
-                std::cout << "Enter pressed - triggering submit" << std::endl;
-                submit_btn->handle_mouse_press(25, 145);
-                submit_btn->handle_mouse_release(25, 145);
-            });
-
-            // ========== 订阅领域事件 ==========
-            main_window->subscribe_event<Domain::Events::WindowResizedEvent>(
-                [main_window](const auto& event) {
-                    LOG_I("Window resized:",
-                          event.new_size.width(), "x", event.new_size.height());
-                    // 重新渲染
-                    main_window->render();
-                }
-            );
-
-            std::cout << "\n=== Application Started ===" << std::endl;
-            std::cout << "Press F1 for help" << std::endl;
-            std::cout << "Press Ctrl+Q to exit\n" << std::endl;
-
-            // ========== 运行事件循环 ==========
-            ui.run();
-
-            LOG_S("Program exited cleanly");
-
-        } catch (const std::exception& e) {
-            LOG_E("Error:", e.what());
-            return 1;
+        // 更新计数标签
+        if (g_countLabel) {
+            g_countLabel->setText("点击次数: " + std::to_string(g_clickCount));
+            g_uiFacade->updateWidget(g_windowId, g_countLabel);
         }
 
-        return 0;
-    }
+        // 每5次显示里程碑
+        if (g_clickCount % 5 == 0) {
+            std::cout << "🎉 里程碑: 已点击 " << g_clickCount << " 次！" << std::endl;
+        }
+    });
+
+    // 7. 订阅按钮点击事件（通过事件分发器）
+    g_uiFacade->onButtonClick([](const Domain::Events::ButtonClickedEvent& event) {
+        std::cout << "📢 事件: 按钮点击事件被触发，次数: "
+                  << event.getClickCount() << std::endl;
+    });
+
+    // 8. 订阅窗口关闭事件
+    g_uiFacade->onWindowClose([](const Domain::Events::WindowClosedEvent& event) {
+        std::cout << "📢 事件: 窗口关闭，ID: " << event.getWindowId().value() << std::endl;
+    });
+
+    // 9. 显示窗口
+    g_uiFacade->showWindow(g_windowId);
+    std::cout << "✅ 窗口已显示" << std::endl;
+
+    // 10. 启动后台线程
+    std::thread bgThread(backgroundTask);
+    bgThread.detach();
+
+    std::cout << "🎬 开始事件循环..." << std::endl;
+
+    // 11. 运行事件循环
+    g_uiFacade->run();
+
+    std::cout << "👋 程序结束" << std::endl;
+    std::cout << "📊 最终点击次数: " << g_clickCount << std::endl;
+
+    return 0;
+}
+
+/*
+ * DDD架构说明：
+ *
+ * 1. Domain Layer（领域层）
+ *    - Entities: Window, WindowId
+ *    - Value Objects: Position, Size, Rectangle
+ *    - Domain Services: IWindowRepository, IPlatformWindow
+ *    - UI Components: Button, Label, TextInput
+ *    - Events: WindowEvent, ButtonEvent
+ *
+ * 2. Application Layer（应用层）
+ *    - Use Cases: CreateWindowUseCase, ShowWindowUseCase, AddWidgetUseCase
+ *    - 编排领域逻辑，但不包含业务规则
+ *
+ * 3. Infrastructure Layer（基础设施层）
+ *    - WindowRepository: 窗口持久化
+ *    - MacOSPlatformWindow: macOS平台实现
+ *    - 平台特定代码都在这一层
+ *
+ * 4. Presentation Layer（表现层）
+ *    - UIFacade: 提供简化的API给客户端
+ *    - 隐藏复杂性，提供友好接口
+ *
+ * 优势：
+ * - 清晰的职责分离
+ * - 易于测试（可以mock各层）
+ * - 平台无关的核心逻辑
+ * - 易于扩展新平台（Windows、Linux）
+ * - 符合SOLID原则
+ */

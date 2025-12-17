@@ -62,37 +62,37 @@ MapleUI/
 │
 └── src/
     ├── Domain/                             # 领域层 - 核心业务逻辑
-    │   ├── ValueObjects/
+    │   ├── ValueObjects/ # 值对象
     │   │   ├── Size.h                      # 尺寸值对象
     │   │   ├── Position.h                  # 位置值对象
     │   │   └── WindowTitle.h               # 窗口标题值对象
-    │   ├── Entities/
+    │   ├── Entities/ # 实体
     │   │   ├── WindowId.h                  # 窗口标识符
     │   │   ├── Rectangle.h                 # 矩形实体
     │   │   └── Window.h                    # 窗口聚合根
-    │   ├── Events/
+    │   ├── Events/ # 事件
     │   │   ├── WindowEvent.h               # 窗口事件定义
     │   │   └── EventDispatcher.h           # 事件分发器
-    │   └── Services/
+    │   └── Services/ # 服务
     │       └── WindowService.h             # 领域服务
     │
     ├── Application/                        # 应用层 - 用例编排
-    │   ├── DTOs/
+    │   ├── DTOs/ # 数据传输对象
     │   │   └── WindowDTO.h                 # 数据传输对象
-    │   └── UseCases/
+    │   └── UseCases/ # 用例
     │       ├── CreateWindowUseCase.h       # 创建窗口用例
     │       ├── ShowWindowUseCase.h         # 显示窗口用例
     │       ├── CloseWindowUseCase.h        # 关闭窗口用例
     │       └── ResizeWindowUseCase.h       # 调整大小用例
     │
     ├── Infrastructure/                     # 基础设施层 - 技术实现
-    │   ├── Platform/
+    │   ├── Platform/ # 平台
     │   │   ├── IWindowPlatform.h           # 平台抽象接口
     │   │   ├── WindowsImpl.h/cpp           # Windows实现
     │   │   ├── MacOSImpl.h/cpp             # macOS实现
     │   │   ├── LinuxImpl.h/cpp             # Linux实现
     │   │   └── PlatformFactory.cpp         # 平台工厂
-    │   └── Repositories/
+    │   └── Repositories/ # 仓储
     │       └── IWindowRepository.h         # 仓储接口和实现
     │
     └── Presentation/                       # 表示层 - 用户接口

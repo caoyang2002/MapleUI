@@ -1,7 +1,0 @@
-<map id="UILib::Domain::unexpected" name="UILib::Domain::unexpected">
-<area shape="rect" id="Node000001" title=" " alt="" coords="224,60,404,86"/>
-<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a9a1927f02aa5a6cae546eb7a4b96785a" title=" " alt="" coords="11,5,170,61"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,60,170,50,171,45,224,54"/>
-<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_application_1_1_create_window_use_case.html#af0275d70730668a241e0f8c53bc707e3" title="执行创建窗口用例" alt="" coords="5,85,176,141"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,92,176,101,176,95,223,87"/>
-</map>

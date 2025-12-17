@@ -1,8 +1,0 @@
-var searchData=
-[
-  ['r_0',['r',['../struct_u_i_lib_1_1_domain_1_1_u_i_1_1_color.html#ac043e95aab0dace21ec7ebd58f339000',1,'UILib::Domain::UI::Color']]],
-  ['render_5fservice_5f_1',['render_service_',['../class_u_i_lib_1_1_domain_1_1_window.html#a443618bf120cf7f82c1afb0ab49c8417',1,'UILib::Domain::Window::render_service_'],['../class_u_i_lib_1_1_domain_1_1_u_i_1_1_widget.html#a32a61b0228a034031e4d37e9b4f3865c',1,'UILib::Domain::UI::Widget::render_service_']]],
-  ['repository_5f_2',['repository_',['../class_u_i_lib_1_1_application_1_1_close_window_use_case.html#a674246bceaa2b33d34c3563e0c631368',1,'UILib::Application::CloseWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_create_window_use_case.html#a5016d65b28dbee860f90a985e2e29781',1,'UILib::Application::CreateWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_resize_window_use_case.html#acd038500815a2fad26b7dab7097c1344',1,'UILib::Application::ResizeWindowUseCase::repository_'],['../class_u_i_lib_1_1_application_1_1_show_window_use_case.html#afcf576005a903c1690c750af208858d0',1,'UILib::Application::ShowWindowUseCase::repository_'],['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a31b0a67fe9fad90eca2d570c5584aacf',1,'UILib::Presentation::UIFacade::repository_']]],
-  ['resize_5fwindow_5fuse_5fcase_5f_3',['resize_window_use_case_',['../class_u_i_lib_1_1_presentation_1_1_u_i_facade.html#a54fff69da15f776f20cfb54b9a8216d4',1,'UILib::Presentation::UIFacade']]],
-  ['root_5fcanvas_5f_4',['root_canvas_',['../class_u_i_lib_1_1_domain_1_1_window.html#a013efde77f32c982f37c860a9d5079a2',1,'UILib::Domain::Window']]]
-];

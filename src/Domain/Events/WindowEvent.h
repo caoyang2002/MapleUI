@@ -1,62 +1,64 @@
 
 
-// ============================================================================
 // src/Domain/Events/WindowEvent.h
-// ============================================================================
 #pragma once
-#include <variant>
-#include <memory>
+#include "Event.h"
 #include "../Entities/WindowId.h"
 #include "../ValueObjects/Size.h"
 #include "../ValueObjects/Position.h"
 
-namespace UILib::Domain::Events {
+namespace MapleUI::Domain::Events {
 
-enum class EventType {
-    Created,
-    Closed,
-    Resized,
-    Moved,
-    FocusGained,
-    FocusLost,
-    Minimized,
-    Maximized,
-    Restored
+class WindowEvent : public Event {
+protected:
+    Entities::WindowId windowId_;
+
+public:
+    WindowEvent(EventType type, Entities::WindowId windowId)
+        : Event(type), windowId_(windowId)
+    {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
 };
 
-struct WindowCreatedEvent {
-    UILib::Domain::Entities::WindowId  window_id;
-    WindowSize size;
-    WindowPosition position;
+class WindowCreatedEvent : public WindowEvent {
+public:
+    explicit WindowCreatedEvent(Entities::WindowId windowId)
+        : WindowEvent(EventType::WindowCreated, windowId)
+    {}
 };
 
-struct WindowClosedEvent {
-    UILib::Domain::Entities::WindowId  window_id;
+class WindowClosedEvent : public WindowEvent {
+public:
+    explicit WindowClosedEvent(Entities::WindowId windowId)
+        : WindowEvent(EventType::WindowClosed, windowId)
+    {}
 };
 
-struct WindowResizedEvent {
-    UILib::Domain::Entities::WindowId  window_id;
-    WindowSize old_size;
-    WindowSize new_size;
+class WindowResizedEvent : public WindowEvent {
+private:
+    ValueObjects::Size newSize_;
+
+public:
+    WindowResizedEvent(Entities::WindowId windowId, const ValueObjects::Size& size)
+        : WindowEvent(EventType::WindowResized, windowId)
+        , newSize_(size)
+    {}
+
+    const ValueObjects::Size& getNewSize() const { return newSize_; }
 };
 
-struct WindowMovedEvent {
-    UILib::Domain::Entities::WindowId window_id;
-    WindowPosition old_position;
-    WindowPosition new_position;
+class WindowMovedEvent : public WindowEvent {
+private:
+    ValueObjects::Position newPosition_;
+
+public:
+    WindowMovedEvent(Entities::WindowId windowId, const ValueObjects::Position& pos)
+        : WindowEvent(EventType::WindowMoved, windowId)
+        , newPosition_(pos)
+    {}
+
+    const ValueObjects::Position& getNewPosition() const { return newPosition_; }
 };
 
-struct WindowFocusEvent {
-    UILib::Domain::Entities::WindowId  window_id;
-    bool gained;
-};
-
-using WindowEvent = std::variant<
-    WindowCreatedEvent,
-    WindowClosedEvent,
-    WindowResizedEvent,
-    WindowMovedEvent,
-    WindowFocusEvent
->;
-
-} // namespace UILib::Domain::Events
+} // namespace MapleUI::Domain::Events

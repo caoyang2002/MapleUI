@@ -1,9 +1,0 @@
-<map id="UILib::Domain::Services::WindowService::can_resize" name="UILib::Domain::Services::WindowService::can_resize">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,197,111"/>
-<area shape="rect" id="Node000002" href="$class_u_i_lib_1_1_domain_1_1_size.html#a40eacf546f7a858a3f470a023ae69e3f" title=" " alt="" coords="255,5,394,46"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,68,240,48,241,53,174,73"/>
-<area shape="rect" id="Node000003" href="$class_u_i_lib_1_1_domain_1_1_window.html#a3d0f9c9b091f98e350c910dc81735896" title=" " alt="" coords="245,71,405,111"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,88,229,88,229,94,197,94"/>
-<area shape="rect" id="Node000004" href="$class_u_i_lib_1_1_domain_1_1_size.html#a2ff9e46d7bcc9731d10ad51a75caf747" title=" " alt="" coords="255,136,394,177"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,109,241,129,240,134,172,114"/>
-</map>

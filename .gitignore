@@ -14,7 +14,7 @@ build/
 .next/
 out/
 
-docs/
+docs
 
 # 环境文件
 .env
