@@ -1,183 +1,160 @@
-# DDD架构跨平台UI库 - C++20实现
+# MapleUI - 跨平台 UI 框架（DDD 架构）
 
-```bash
-┌─────────────────────────────────────────────────────────────┐
-│                    Presentation Layer                       │
-│                     (UIFacade)                              │
-└─────────────────────────────────────────────────────────────┘
-                              │
-┌─────────────────────────────────────────────────────────────┐
-│                   Application Layer                         │
-│              (UseCases, Services, DTOs)                     │
-└─────────────────────────────────────────────────────────────┘
-                              │
-┌─────────────────────────────────────────────────────────────┐
-│                     Domain Layer                            │
-│   ┌─────────────┐  ┌──────────────────┐  ┌──────────────┐   │
-│   │  Entities   │  │    Services      │  │ Value Objects│   │
-│   │  (Window)   │  │(IRenderService)  │  │   (Size...)  │   │
-│   └─────────────┘  └──────────────────┘  └──────────────┘   │
-│   ┌─────────────┐  ┌────────────────┐                       │
-│   │     UI      │  │     Events     │                       │
-│   │  (Widget)   │  │(MouseEvent...) │                       │
-│   └─────────────┘  └────────────────┘                       │
-└─────────────────────────────────────────────────────────────┘
-                              │
-┌─────────────────────────────────────────────────────────────┐
-│                Infrastructure Layer                         │
-│   ┌──────────────────────────────────────────────────┐      │
-│   │         Platform Implementations                 │      │
-│   │  ┌────────┐      ┌────────┐      ┌────────┐      │      │
-│   │  │ macOS  │      │Windows │      │ Linux  │      │      │
-│   │  │(NSView)│      │ (Win32)│      │ (GTK)  │      │      │
-│   │  └────────┘      └────────┘      └────────┘      │      │
-│   └──────────────────────────────────────────────────┘      │
-└─────────────────────────────────────────────────────────────┘
+一个基于领域驱动设计（Domain-Driven Design）的现代化跨平台 UI 框架，使用 C++ 实现。
+
+## 🏗️ 架构概览
+
+MapleUI 采用清晰的分层架构，遵循 DDD 原则：
+
 ```
-
-
-## 🎯 项目概述
-
-这是一个基于**领域驱动设计(DDD)**架构原则的跨平台UI库，使用C++20最新特性实现。
-
-### 核心特性
-
-- ✅ **纯DDD架构**: 清晰的领域层、应用层、基础设施层、表示层分离
-- ✅ **C++20特性**: concepts, constexpr, std::expected, 三路比较运算符, designated initializers
-- ✅ **跨平台支持**: Windows, macOS, Linux
-- ✅ **类型安全**: 强类型值对象，编译期检查
-- ✅ **事件驱动**: 完整的领域事件系统
-- ✅ **依赖注入**: 通过接口实现平台抽象
-- ✅ **错误处理**: 使用std::expected进行优雅的错误处理
+┌─────────────────────────────────────────┐
+│         Presentation Layer              │
+│  (UIFacade - 统一的用户接口)             │
+└─────────────────────────────────────────┘
+                    ↓
+┌─────────────────────────────────────────┐
+│         Application Layer               │
+│  (Use Cases - 应用逻辑编排)              │
+└─────────────────────────────────────────┘
+                    ↓
+┌─────────────────────────────────────────┐
+│          Domain Layer                   │
+│  (Entities, Value Objects, Events)      │
+│  - Window, Button, Label                │
+│  - Position, Size, Rectangle            │
+│  - EventDispatcher                      │
+└─────────────────────────────────────────┘
+                    ↓
+┌─────────────────────────────────────────┐
+│      Infrastructure Layer               │
+│  (Platform Implementation)              │
+│  - macOS (AppKit)                       │
+│  - Windows (Win32 API)                  │
+│  - Linux (X11/Wayland)                  │
+└─────────────────────────────────────────┘
+```
 
 ## 📁 项目结构
 
 ```
 MapleUI/
-├── CMakeLists.txt                          # CMake构建配置
-├── build.sh                                # Linux/macOS构建脚本
-├── build.bat                               # Windows构建脚本
-├── README.md                               # 本文件
-├── main.cpp                                # 程序入口
+├── src/
+│   ├── Domain/              # 领域层（核心业务逻辑）
+│   │   ├── Entities/        # 实体
+│   │   │   ├── Window.h/cpp
+│   │   │   └── WindowId.h
+│   │   ├── ValueObjects/    # 值对象
+│   │   │   ├── Position.h
+│   │   │   ├── Size.h
+│   │   │   └── Rectangle.h
+│   │   ├── UI/              # UI 组件
+│   │   │   ├── Widget.h
+│   │   │   ├── Button.h
+│   │   │   └── Label.h
+│   │   ├── Events/          # 领域事件
+│   │   │   ├── Event.h
+│   │   │   ├── WindowEvent.h
+│   │   │   ├── ButtonEvent.h
+│   │   │   └── EventDispatcher.h
+│   │   └── Services/        # 领域服务接口
+│   │       ├── IWindowRepository.h
+│   │       ├── IPlatformWindow.h
+│   │       └── IEventLoop.h
+│   │
+│   ├── Application/         # 应用层（用例）
+│   │   └── UseCases/
+│   │       ├── CreateWindowUseCase.h/cpp
+│   │       ├── ShowWindowUseCase.h/cpp
+│   │       ├── AddWidgetUseCase.h/cpp
+│   │       └── UpdateWidgetUseCase.h/cpp
+│   │
+│   ├── Infrastructure/      # 基础设施层（平台实现）
+│   │   ├── Repositories/
+│   │   │   └── WindowRepository.h/cpp
+│   │   └── Platform/
+│   │       ├── MacOS/
+│   │       │   └── MacOSPlatformWindow.h/mm
+│   │       ├── Windows/
+│   │       │   └── WindowsPlatformWindow.h/cpp
+│   │       └── Linux/
+│   │           └── LinuxPlatformWindow.h/cpp
+│   │
+│   └── Presentation/        # 表现层（外观模式）
+│       └── UIFacade.h/cpp
 │
-└── src/
-    ├── Domain/                             # 领域层 - 核心业务逻辑
-    │   ├── ValueObjects/ # 值对象
-    │   │   ├── Size.h                      # 尺寸值对象
-    │   │   ├── Position.h                  # 位置值对象
-    │   │   └── WindowTitle.h               # 窗口标题值对象
-    │   ├── Entities/ # 实体
-    │   │   ├── WindowId.h                  # 窗口标识符
-    │   │   ├── Rectangle.h                 # 矩形实体
-    │   │   └── Window.h                    # 窗口聚合根
-    │   ├── Events/ # 事件
-    │   │   ├── WindowEvent.h               # 窗口事件定义
-    │   │   └── EventDispatcher.h           # 事件分发器
-    │   └── Services/ # 服务
-    │       └── WindowService.h             # 领域服务
-    │
-    ├── Application/                        # 应用层 - 用例编排
-    │   ├── DTOs/ # 数据传输对象
-    │   │   └── WindowDTO.h                 # 数据传输对象
-    │   └── UseCases/ # 用例
-    │       ├── CreateWindowUseCase.h       # 创建窗口用例
-    │       ├── ShowWindowUseCase.h         # 显示窗口用例
-    │       ├── CloseWindowUseCase.h        # 关闭窗口用例
-    │       └── ResizeWindowUseCase.h       # 调整大小用例
-    │
-    ├── Infrastructure/                     # 基础设施层 - 技术实现
-    │   ├── Platform/ # 平台
-    │   │   ├── IWindowPlatform.h           # 平台抽象接口
-    │   │   ├── WindowsImpl.h/cpp           # Windows实现
-    │   │   ├── MacOSImpl.h/cpp             # macOS实现
-    │   │   ├── LinuxImpl.h/cpp             # Linux实现
-    │   │   └── PlatformFactory.cpp         # 平台工厂
-    │   └── Repositories/ # 仓储
-    │       └── IWindowRepository.h         # 仓储接口和实现
-    │
-    └── Presentation/                       # 表示层 - 用户接口
-        ├── WindowBuilder.h                 # 窗口构建器
-        └── UIFacade.h                      # UI门面
+├── examples/                # 示例程序
+├── tests/                   # 单元测试
+├── main.cpp                 # 主程序入口
+└── CMakeLists.txt          # 构建配置
 ```
 
-## 🏗️ DDD架构层次
+## 🎯 核心概念
 
-### 1. Domain层（领域层）
-- **职责**: 封装核心业务逻辑和规则
-- **特点**: 不依赖任何外部框架或技术
-- **组件**:
-  - 值对象: Size, Position, WindowTitle（不可变、类型安全）
-  - 实体: Window（有唯一标识）
-  - 领域事件: WindowCreated, WindowResized等
-  - 领域服务: 窗口验证规则
+### 1. Domain Layer（领域层）
 
-### 2. Application层（应用层）
-- **职责**: 协调领域对象完成用例
-- **特点**: 薄层，不包含业务逻辑
-- **组件**:
-  - 用例: CreateWindow, ShowWindow, ResizeWindow
-  - DTO: 数据传输对象
+领域层包含应用程序的核心业务逻辑，完全独立于任何平台实现。
 
-### 3. Infrastructure层（基础设施层）
-- **职责**: 提供技术实现和外部接口
-- **特点**: 依赖倒置，实现Domain定义的接口
-- **组件**:
-  - 平台实现: Windows/macOS/Linux特定代码
-  - 仓储: 窗口存储和检索
+**实体（Entities）**
+- `Window`: 窗口实体，具有唯一标识和生命周期
+- `WindowId`: 窗口的唯一标识符
 
-### 4. Presentation层（表示层）
-- **职责**: 提供用户友好的API
-- **特点**: 门面模式，简化复杂性
-- **组件**:
-  - UIFacade: 统一入口
-  - WindowBuilder: 流畅接口
+**值对象（Value Objects）**
+- `Position`: 2D 位置（x, y）
+- `Size`: 尺寸（width, height）
+- `Rectangle`: 矩形区域
+
+**UI 组件**
+- `Widget`: 所有 UI 组件的基类
+- `Button`: 按钮组件
+- `Label`: 标签组件
+- `TextInput`: 文本输入组件
+
+**领域事件**
+- `WindowCreatedEvent`: 窗口创建事件
+- `WindowClosedEvent`: 窗口关闭事件
+- `ButtonClickedEvent`: 按钮点击事件
+- `EventDispatcher`: 事件分发器
+
+### 2. Application Layer（应用层）
+
+应用层包含用例（Use Cases），编排领域对象来完成特定的应用功能。
+
+- `CreateWindowUseCase`: 创建窗口
+- `ShowWindowUseCase`: 显示窗口
+- `AddWidgetUseCase`: 添加组件
+- `UpdateWidgetUseCase`: 更新组件
+
+### 3. Infrastructure Layer（基础设施层）
+
+基础设施层提供技术实现，包括：
+
+- **仓储（Repositories）**: 数据持久化
+- **平台适配器**: 各平台的具体实现
+  - macOS: 使用 AppKit/Cocoa
+  - Windows: 使用 Win32 API
+  - Linux: 使用 X11/Wayland
+
+### 4. Presentation Layer（表现层）
+
+表现层提供统一的外观（Facade），简化 API 调用。
 
 ## 🚀 快速开始
 
-### 前置要求
+### 编译
 
-**Windows:**
-- Visual Studio 2019或更高版本（支持C++20）
-- CMake 3.20+
-
-**macOS:**
 ```bash
-# Xcode命令行工具
-xcode-select --install
-
-# 或安装完整Xcode（支持C++20）
-```
-
-**Linux (Ubuntu/Debian):**
-```bash
-sudo apt-get update
-sudo apt-get install build-essential cmake libx11-dev
-```
-
-### 构建项目
-
-**Linux/macOS:**
-```bash
-chmod +x build.sh
-./build.sh
-./build/bin/MapleUI
-```
-
-**Windows:**
-```cmd
-build.bat
-build\bin\Release\MapleUI.exe
-```
-
-**手动构建:**
-```bash
+# 创建构建目录
 mkdir build && cd build
+
+# 配置
 cmake ..
-cmake --build .
+
+# 编译
+make
+
+# 运行
 ./bin/MapleUI
 ```
-
-## 💡 使用示例
 
 ### 基本用法
 
@@ -185,191 +162,106 @@ cmake --build .
 #include "src/Presentation/UIFacade.h"
 
 int main() {
-    UILib::Presentation::UIFacade ui;
+    // 1. 初始化基础设施
+    auto eventDispatcher = std::make_shared<EventDispatcher>();
+    auto repository = std::make_shared<WindowRepository>();
+    auto platform = std::make_shared<MacOSPlatformWindow>(eventDispatcher);
     
-    // 使用构建器创建窗口
-    auto result = ui.create_and_show_window(
-        UILib::Presentation::UIFacade::builder()
-            .with_title("我的窗口")
-            .with_size(800, 600)
-            .at_position(100, 100)
-            .build()
+    // 2. 创建用例
+    auto createWindow = std::make_shared<CreateWindowUseCase>(repository, platform);
+    auto showWindow = std::make_shared<ShowWindowUseCase>(repository, platform);
+    auto addWidget = std::make_shared<AddWidgetUseCase>(repository, platform);
+    auto updateWidget = std::make_shared<UpdateWidgetUseCase>(repository, platform);
+    
+    // 3. 创建 Facade
+    auto ui = std::make_shared<UIFacade>(
+        createWindow, showWindow, addWidget, updateWidget,
+        platform, eventDispatcher
     );
     
-    if (result) {
-        auto window = result.value();
-        std::cout << "窗口创建成功！" << std::endl;
-        ui.run();  // 运行事件循环
-    }
+    // 4. 创建窗口
+    auto window = ui->createWindow("我的应用", 100, 100, 400, 300);
+    
+    // 5. 添加按钮
+    auto button = ui->createButton(window->getId(), 150, 120, 100, 40, "点击我");
+    button->setOnClick([]() {
+        std::cout << "按钮被点击！" << std::endl;
+    });
+    
+    // 6. 显示窗口
+    ui->showWindow(window->getId());
+    
+    // 7. 运行事件循环
+    ui->run();
     
     return 0;
 }
 ```
 
-### 事件订阅
+## 🎨 特性
 
-```cpp
-window->subscribe_event<Domain::Events::WindowResizedEvent>(
-    [](const auto& event) {
-        std::cout << "窗口大小改变为: " 
-                  << event.new_size.width() << "x" 
-                  << event.new_size.height() << std::endl;
-    }
-);
+### ✅ 已实现
+- 跨平台窗口管理（macOS）
+- 基本 UI 组件（Button, Label）
+- 事件系统（EventDispatcher）
+- DDD 分层架构
+- 类型安全的 API
+- 内存安全（智能指针）
+
+### 🚧 开发中
+- Windows 平台支持
+- Linux 平台支持
+- 更多 UI 组件（TextInput, Canvas, etc.）
+- 布局管理器
+- 样式系统
+- 动画支持
+
+### 📋 计划中
+- 数据绑定
+- 主题系统
+- 国际化支持
+- 性能优化
+- 文档生成
+
+## 🧪 测试
+
+```bash
+# 编译测试
+cmake -DBUILD_TESTS=ON ..
+make
+
+# 运行测试
+ctest
 ```
 
-### 错误处理
+## 📖 设计原则
 
-```cpp
-auto result = ui.resize_window(window_id, 1024, 768);
-if (!result) {
-    std::cerr << "调整大小失败: " << result.error() << std::endl;
-}
-```
+1. **依赖倒置（DIP）**: 高层模块不依赖低层模块，都依赖于抽象
+2. **单一职责（SRP）**: 每个类只有一个改变的理由
+3. **开放封闭（OCP）**: 对扩展开放，对修改封闭
+4. **里氏替换（LSP）**: 子类能够替换父类
+5. **接口隔离（ISP）**: 客户端不应该依赖它不需要的接口
 
-## 🎨 C++20特性应用
+## 🤝 贡献
 
-### Concepts（概念）
-```cpp
-template<typename T>
-concept Numeric = std::integral<T> || std::floating_point<T>;
+欢迎贡献代码、报告问题或提出建议！
 
-template<Numeric T>
-class Size { /* ... */ };
-```
-
-### std::expected（预期结果）
-```cpp
-std::expected<std::shared_ptr<Window>, std::string>
-create_window(const WindowDTO& dto);
-```
-
-### 三路比较运算符
-```cpp
-constexpr bool operator==(const Size&) const = default;
-constexpr auto operator<=>(const Size&) const = default;
-```
-
-### Designated Initializers（指定初始化器）
-```cpp
-WindowCreatedEvent{
-    .window_id = id,
-    .size = size,
-    .position = position
-};
-```
-
-## 🔧 扩展开发
-
-### 添加新的窗口操作
-
-1. **在Domain层添加领域方法**:
-```cpp
-// Window.h
-void minimize() {
-    if (state_ == WindowState::Normal) {
-        state_ = WindowState::Minimized;
-    }
-}
-```
-
-2. **在Infrastructure层实现平台方法**:
-```cpp
-// IWindowPlatform.h
-virtual std::expected<void, PlatformErrorInfo>
-minimize_window(PlatformWindowHandle& handle) = 0;
-```
-
-3. **创建应用层用例**:
-```cpp
-// MinimizeWindowUseCase.h
-class MinimizeWindowUseCase { /* ... */ };
-```
-
-4. **在Presentation层暴露API**:
-```cpp
-// UIFacade.h
-std::expected<void, std::string>
-minimize_window(const WindowId& id);
-```
-
-## 📚 设计模式应用
-
-- **Repository模式**: 窗口存储抽象
-- **Factory模式**: 平台特定实现创建
-- **Builder模式**: 窗口配置构建
-- **Facade模式**: 统一API接口
-- **Observer模式**: 事件订阅机制
-- **Strategy模式**: 平台策略选择
-
-## 🧪 测试建议
-
-```cpp
-// 单元测试示例（使用Google Test）
-TEST(WindowTest, CreateWindow) {
-    WindowTitle title{"Test Window"};
-    WindowSize size{800, 600};
-    Window window{title, size};
-    
-    EXPECT_EQ(window.title().value(), "Test Window");
-    EXPECT_EQ(window.size().width(), 800);
-}
-```
-
-## 📖 学习资源
-
-- [领域驱动设计](https://domainlanguage.com/ddd/)
-- [C++20特性](https://en.cppreference.com/w/cpp/20)
-- [Clean Architecture](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
-
-## 🤝 贡献指南
-
-1. 遵循DDD原则，保持层次清晰
-2. 使用C++20现代特性
-3. 编写单元测试
-4. 保持代码整洁和文档完善
+1. Fork 项目
+2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 开启 Pull Request
 
 ## 📄 许可证
 
-MIT License
+本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
+
+## 🙏 致谢
+
+- 灵感来源于现代 DDD 架构实践
+- macOS 平台使用 Apple 的 AppKit 框架
+- 感谢所有贡献者
 
 ---
 
-**构建脚本内容**
-
-`build.sh` (Linux/macOS):
-```bash
-#!/bin/bash
-set -e
-
-echo "=== 构建DDD UI库 ==="
-
-# 创建构建目录
-mkdir -p build
-cd build
-
-# 配置CMake
-cmake -DCMAKE_BUILD_TYPE=Release ..
-
-# 构建
-cmake --build . --config Release -j$(nproc 2>/dev/null || sysctl -n hw.ncpu)
-
-echo "=== 构建完成 ==="
-echo "运行程序: ./bin/MapleUI"
-```
-
-`build.bat` (Windows):
-```batch
-@echo off
-echo === 构建DDD UI库 ===
-
-if not exist build mkdir build
-cd build
-
-cmake -G "Visual Studio 16 2019" -A x64 ..
-cmake --build . --config Release
-
-echo === 构建完成 ===
-echo 运行程序: build\bin\Release\MapleUI.exe
-cd ..
-```
+**Made with ❤️ using C++ and DDD**
