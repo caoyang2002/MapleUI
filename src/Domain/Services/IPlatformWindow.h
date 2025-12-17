@@ -5,10 +5,11 @@
 #include <memory>
 #include "../Entities/Window.h"
 #include "../UI/Widget.h"
+#include "IEventLoop.h"
 
 namespace MapleUI::Domain::Services {
 
-class IPlatformWindow {
+class IPlatformWindow : public IEventLoop {  // 继承自 IEventLoop{
 public:
     virtual ~IPlatformWindow() = default;
 

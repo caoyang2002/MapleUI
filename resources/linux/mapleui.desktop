@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MapleUI
+Comment=Cross-Platform UI Framework
+Exec=/usr/bin/mapleui
+Icon=mapleui
+Terminal=false
+Categories=Utility;Application;

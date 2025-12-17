@@ -1,0 +1,21 @@
+#include <windows.h>
+
+// 应用程序图标
+IDI_ICON1 ICON "app.ico"
+
+// 版本信息
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "MapleUI Team"
+            VALUE "FileDescription",  "MapleUI Framework"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "ProductName",      "MapleUI"
+        END
+    END
+END
