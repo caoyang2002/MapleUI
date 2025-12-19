@@ -4,7 +4,6 @@
 #pragma once
 #include "Event.h"
 #include "../Entities/WindowId.h"
-#include "../ValueObjects/Size.h"
 #include "../ValueObjects/Position.h"
 
 namespace MapleUI::Domain::Events {

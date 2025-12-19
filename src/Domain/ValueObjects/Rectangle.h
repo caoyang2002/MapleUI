@@ -2,7 +2,6 @@
 // src/Domain/ValueObjects/Rectangle.h
 #pragma once
 #include "Position.h"
-#include "Size.h"
 
 namespace MapleUI::Domain::ValueObjects {
 

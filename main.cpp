@@ -5,9 +5,7 @@
 #include <memory>
 
 // Domain
-#include "src/Domain/Entities/Window.h"
 #include "src/Domain/Entities/WindowId.h"
-#include "src/Domain/UI/Button.h"
 #include "src/Domain/UI/Label.h"
 #include "src/Domain/Events/EventDispatcher.h"
 #include "src/Domain/Events/ButtonEvent.h"
@@ -284,56 +282,3 @@ int main() {
 
     return 0;
 }
-
-/*
- * 🎯 MapleUI 跨平台架构说明
- * ==========================================
- *
- * 📚 DDD 分层架构：
- *
- * 1️⃣ Domain Layer（领域层）- 核心业务逻辑
- *    ├─ Entities: Window, WindowId
- *    ├─ Value Objects: Position, Size, Rectangle
- *    ├─ UI Components: Button, Label, TextInput
- *    ├─ Events: WindowEvent, ButtonEvent, EventDispatcher
- *    └─ Services (接口): IWindowRepository, IPlatformWindow, IEventLoop
- *
- * 2️⃣ Application Layer（应用层）- 用例编排
- *    ├─ CreateWindowUseCase: 创建窗口
- *    ├─ ShowWindowUseCase: 显示窗口
- *    ├─ AddWidgetUseCase: 添加组件
- *    └─ UpdateWidgetUseCase: 更新组件
- *
- * 3️⃣ Infrastructure Layer（基础设施层）- 技术实现
- *    ├─ Repositories: WindowRepository
- *    ├─ Platform Factory: 平台检测与创建
- *    └─ Platform Implementations:
- *        ├─ MacOSPlatformWindow (AppKit/Cocoa)
- *        ├─ WindowsPlatformWindow (Win32 API)
- *        └─ LinuxPlatformWindow (X11)
- *
- * 4️⃣ Presentation Layer（表现层）- 统一接口
- *    └─ UIFacade: 简化的 API，隐藏复杂性
- *
- * 🎨 平台支持：
- *    ✅ macOS - 使用 AppKit/Cocoa 框架
- *    ✅ Windows - 使用 Win32 API
- *    ✅ Linux - 使用 X11
- *
- * 💡 核心特性：
- *    ✅ 完全跨平台（一次编写，处处运行）
- *    ✅ 领域驱动设计（清晰的职责分离）
- *    ✅ 事件驱动架构（松耦合）
- *    ✅ 类型安全（强类型系统）
- *    ✅ 内存安全（智能指针）
- *    ✅ 线程安全（支持多线程）
- *    ✅ 易于测试（可 mock 各层）
- *    ✅ 易于扩展（添加新平台/组件）
- *
- * 🔧 编译命令：
- *    macOS:   mkdir build && cd build && cmake .. && make
- *    Windows: mkdir build && cd build && cmake .. && cmake --build .
- *    Linux:   mkdir build && cd build && cmake .. && make
- *
- * 📖 更多信息请参考 README.md
- */

@@ -4,7 +4,6 @@
 #include <functional>
 #include "../ValueObjects/Rectangle.h"
 #include "../ValueObjects/Position.h"
-#include "../ValueObjects/Size.h"
 
 namespace MapleUI::Domain::UI {
 
