@@ -1,282 +1,242 @@
-// main.cpp - 跨平台 DDD 架构示例
-#include <iostream>
-#include <thread>
-#include <chrono>
-#include <memory>
-
-// Domain
-#include "src/Domain/Entities/WindowId.h"
-#include "src/Domain/UI/Label.h"
-#include "src/Domain/Events/EventDispatcher.h"
-#include "src/Domain/Events/ButtonEvent.h"
-#include "src/Domain/Events/WindowEvent.h"
-
-
-// Infrastructure
-#include "src/Infrastructure/Repositories/WindowRepository.h"
-#include "src/Infrastructure/Platform/PlatformFactory.h"
-
-// Application
-#include "src/Application/UseCases/CreateWindowUseCase.h"
-#include "src/Application/UseCases/ShowWindowUseCase.h"
-#include "src/Application/UseCases/AddWidgetUseCase.h"
-#include "src/Application/UseCases/UpdateWidgetUseCase.h"
-
-// Presentation
+// ============================================================================
+// main.cpp - 修复 Computed 依赖追踪
+// ============================================================================
 #include "src/Presentation/UIFacade.h"
+#include "src/Infrastructure/Repositories/InMemoryWindowRepository.h"
+#include "src/Infrastructure/Platform/PlatformFactory.h"
+#include "src/Application/Services/UIApplicationService.h"
+#include "src/Presentation/Declarative/WindowBuilder.h"
+#include "src/Presentation/Declarative/WidgetBuilder.h"
+#include <iostream>
+#include <memory>
 
 using namespace MapleUI;
 
-
-#ifdef _WIN32
-#include <windows.h>
-
-void setupLogging() {
-    // 获取 exe 所在目录
-    char exePath[MAX_PATH];
-    GetModuleFileNameA(nullptr, exePath, MAX_PATH);
-    std::string exeDir = exePath;
-    size_t pos = exeDir.find_last_of("\\/");
-    if (pos != std::string::npos) {
-        exeDir = exeDir.substr(0, pos);
-    }
-
-    // 重定向到日志文件
-    std::string logFile = exeDir + "\\MapleUI.log";
-    freopen(logFile.c_str(), "w", stdout);
-    freopen(logFile.c_str(), "w", stderr);
-}
-#endif
-// 全局状态（仅用于示例）
-int g_clickCount = 0;
-std::shared_ptr<Domain::UI::Label> g_countLabel;
-std::shared_ptr<Presentation::UIFacade> g_uiFacade;
-Domain::Entities::WindowId g_windowId;
-
-// 后台任务
-void backgroundTask() {
-    int counter = 0;
-    while (true) {
-        std::this_thread::sleep_for(std::chrono::seconds(3));
-        counter++;
-
-        std::cout << "⏰ [" << counter << "] 后台运行中... 当前点击: "
-                  << g_clickCount << " 次" << std::endl;
-
-        // 每隔一段时间更新UI（演示线程安全的UI更新）
-        if (counter % 2 == 0 && g_uiFacade && g_countLabel) {
-            g_uiFacade->runOnMainThread([counter]() {
-                std::cout << "🔄 从后台线程更新 UI (计数: " << counter << ")" << std::endl;
-            });
-        }
-    }
-}
-
-// 打印平台信息
-void printPlatformInfo() {
-    auto platform = Infrastructure::Platform::PlatformFactory::detectPlatform();
-    std::string platformName = Infrastructure::Platform::PlatformFactory::getPlatformName(platform);
-
-    std::cout << "===========================================" << std::endl;
-    std::cout << "🖥️  MapleUI - 跨平台 DDD 架构应用程序" << std::endl;
-    std::cout << "===========================================" << std::endl;
-    std::cout << "📌 当前平台: " << platformName << std::endl;
-    std::cout << "🏗️  架构模式: Domain-Driven Design (DDD)" << std::endl;
-    std::cout << "📦 支持平台: macOS, Windows, Linux" << std::endl;
-    std::cout << "===========================================" << std::endl;
-    std::cout << std::endl;
-}
-
 int main() {
-
-    #ifdef _WIN32
-        setupLogging();
-    #endif
-
-    // 打印平台信息
-    printPlatformInfo();
-
-    std::cout << "🚀 正在初始化应用程序..." << std::endl;
+    std::cout << "==========================================" << std::endl;
+    std::cout << "🚀 MapleUI 2.0 - DDD Architecture" << std::endl;
+    std::cout << "==========================================" << std::endl;
+    std::cout << std::endl;
 
     try {
-        // 1. 创建基础设施层（使用工厂自动检测平台）
-        auto eventDispatcher = std::make_shared<Domain::Events::EventDispatcher>();
-        auto windowRepository = std::make_shared<Infrastructure::Repositories::WindowRepository>();
+        // ====== 1. Infrastructure Layer Setup ======
+        std::cout << "📦 Initializing infrastructure layer..." << std::endl;
 
-        // 使用工厂创建平台特定实现
-        auto platformWindow = Infrastructure::Platform::PlatformFactory::createPlatformWindow(
-            eventDispatcher,
-            Infrastructure::Platform::PlatformType::Auto
-        );
+        auto windowRepo = std::make_shared<
+            Infrastructure::Repositories::InMemoryWindowRepository>();
 
-        if (!platformWindow) {
-            std::cerr << "❌ 无法创建平台窗口实现" << std::endl;
+        auto platformRenderer =
+            Infrastructure::Platform::PlatformFactory::createRenderer();
+
+        if (!platformRenderer) {
+            std::cerr << "❌ Failed to create platform renderer" << std::endl;
             return 1;
         }
 
-        std::cout << "✅ 平台层初始化完成" << std::endl;
+        std::cout << "✅ Infrastructure layer initialized" << std::endl;
 
-        // 2. 创建应用层（用例）
-        auto createWindowUseCase = std::make_shared<Application::UseCases::CreateWindowUseCase>(
-            windowRepository, platformWindow
-        );
-        auto showWindowUseCase = std::make_shared<Application::UseCases::ShowWindowUseCase>(
-            windowRepository, platformWindow
-        );
-        auto addWidgetUseCase = std::make_shared<Application::UseCases::AddWidgetUseCase>(
-            windowRepository, platformWindow
-        );
-        auto updateWidgetUseCase = std::make_shared<Application::UseCases::UpdateWidgetUseCase>(
-            windowRepository, platformWindow
-        );
+        // ====== 2. Application Layer Setup ======
+        std::cout << "📦 Initializing application layer..." << std::endl;
 
-        std::cout << "✅ 应用层初始化完成" << std::endl;
+        auto appService = std::make_shared<
+            Application::Services::UIApplicationService>(windowRepo);
 
-        // 3. 创建表现层（Facade）
-        auto eventLoop = std::static_pointer_cast<Domain::Services::IEventLoop>(platformWindow);
-        g_uiFacade = std::make_shared<Presentation::UIFacade>(
-            createWindowUseCase,
-            showWindowUseCase,
-            addWidgetUseCase,
-            updateWidgetUseCase,
-            eventLoop,
-            eventDispatcher
-        );
+        std::cout << "✅ Application layer initialized" << std::endl;
 
-        std::cout << "✅ 表现层初始化完成" << std::endl;
+        // ====== 3. Presentation Layer Setup ======
+        std::cout << "📦 Initializing presentation layer..." << std::endl;
+
+        auto ui = std::make_shared<Presentation::UIFacade>(
+            appService, platformRenderer);
+
+        std::cout << "✅ Presentation layer initialized" << std::endl;
         std::cout << std::endl;
 
-        // 4. 创建窗口
-        std::cout << "🏗️  创建主窗口..." << std::endl;
-        auto window = g_uiFacade->createWindow(
-            "MapleUI - 跨平台演示",
-            100, 100,
-            500, 350
-        );
-        g_windowId = window->getId();
+        // ====== 4. Create Reactive State ======
+        std::cout << "🔄 Creating reactive state..." << std::endl;
 
-        std::cout << "✅ 窗口已创建，ID: " << g_windowId.value() << std::endl;
+        auto count = ui->signal<int>(0);
+        auto message = ui->signal<std::string>("Welcome to MapleUI 2.0!");
 
-        // 5. 创建UI组件
-        std::cout << "🎨 添加 UI 组件..." << std::endl;
-
-        // 顶部标题
-        auto titleLabel = g_uiFacade->createLabel(
-            g_windowId,
-            100, 250, 300, 35,
-            "🚀 MapleUI 跨平台框架"
-        );
-        titleLabel->setFontSize(18);
-
-        // 平台信息标签
-        auto platformLabel = g_uiFacade->createLabel(
-            g_windowId,
-            100, 210, 300, 25,
-            "基于 DDD 架构 · 完全跨平台"
-        );
-        platformLabel->setFontSize(12);
-
-        // 点击按钮
-        auto button = g_uiFacade->createButton(
-            g_windowId,
-            175, 140, 150, 45,
-            "点击我 🎯"
-        );
-
-        // 计数标签
-        g_countLabel = g_uiFacade->createLabel(
-            g_windowId,
-            150, 100, 200, 30,
-            "点击次数: 0"
-        );
-
-        // 说明标签
-        auto infoLabel = g_uiFacade->createLabel(
-            g_windowId,
-            100, 50, 300, 40,
-            "这是一个跨平台的 DDD 架构示例\n支持 macOS、Windows 和 Linux"
-        );
-        infoLabel->setFontSize(11);
-
-        std::cout << "✅ UI 组件添加完成" << std::endl;
-
-        // 6. 设置按钮点击事件处理
-        button->setOnClick([button]() {
-            g_clickCount++;
-            std::cout << "✅ C++: 按钮被点击了 " << g_clickCount << " 次" << std::endl;
-
-            // 更新计数标签
-            if (g_countLabel && g_uiFacade) {
-                std::string newText = "点击次数: " + std::to_string(g_clickCount);
-                g_countLabel->setText(newText);
-                g_uiFacade->updateWidget(g_windowId, g_countLabel);
-            }
-
-            // 更新按钮标题
-            std::string newTitle = "点击我 🎯 (" + std::to_string(g_clickCount) + ")";
-            button->setTitle(newTitle);
-            g_uiFacade->updateWidget(g_windowId, button);
-
-            // 每5次显示里程碑
-            if (g_clickCount % 5 == 0) {
-                std::cout << "🎉 里程碑: 已点击 " << g_clickCount << " 次！" << std::endl;
-            }
-
-            // 每10次显示特殊信息
-            if (g_clickCount % 10 == 0) {
-                std::cout << "🌟 太棒了！你已经点击了 " << g_clickCount << " 次！" << std::endl;
-            }
+        auto countText = ui->computed<std::string>([count]() {
+            return "Count: " + std::to_string(count->get());
         });
 
-        // 7. 订阅领域事件（通过事件分发器）
-        std::cout << "📡 订阅领域事件..." << std::endl;
-
-        // 订阅按钮点击事件
-        g_uiFacade->onButtonClick([](const Domain::Events::ButtonClickedEvent& event) {
-            std::cout << "📢 [事件] 按钮点击事件被触发 - 次数: "
-                      << event.getClickCount() << std::endl;
+        auto buttonText = ui->computed<std::string>([count]() {
+            int c = count->get();
+            if (c == 0) {
+                return std::string("Click Me! 🎯");
+            }
+            return "Clicked " + std::to_string(c) + " times";
         });
 
-        // 订阅窗口关闭事件
-        g_uiFacade->onWindowClose([](const Domain::Events::WindowClosedEvent& event) {
-            std::cout << "📢 [事件] 窗口关闭 - ID: " << event.getWindowId().value() << std::endl;
-            std::cout << "👋 感谢使用 MapleUI！" << std::endl;
+        // 🔧 关键修复：手动连接 Computed 到它们依赖的 Signal
+        std::cout << "🔗 Connecting Computed dependencies..." << std::endl;
+        Domain::Services::Reactive::connectComputed(count, countText);
+        Domain::Services::Reactive::connectComputed(count, buttonText);
+        std::cout << "✅ Dependencies connected" << std::endl;
+
+        std::cout << "✅ Reactive state created" << std::endl;
+        std::cout << std::endl;
+
+        // ====== 5. Build Declarative UI with Auto Layout ======
+        std::cout << "🎨 Building declarative UI..." << std::endl;
+
+        auto windowId = ui->build([=]() {
+                using namespace Presentation::Declarative;
+
+                auto window = WindowBuilder()
+                    .title("MapleUI 2.0 - DDD Architecture Demo")
+                    .size(600, 550)
+                    .position(100, 100);
+
+                const int windowWidth = 600;
+                const int centerX = windowWidth / 2;
+                const int spacing = 20;
+                int currentY = 30;
+
+            // 1. Title label
+            auto titleLabel = std::make_shared<LabelBuilder>();
+            titleLabel->text("🚀 MapleUI 2.0")
+                      .position(centerX - 150, currentY)
+                      .size(300, 45)
+                      .fontSize(22);
+            window.child(titleLabel);
+            currentY += 45 + spacing;
+
+            // 2. Description label
+            auto descLabel = std::make_shared<LabelBuilder>();
+            descLabel->text("Domain-Driven Design Architecture")
+                     .position(centerX - 175, currentY)
+                     .size(350, 28)
+                     .fontSize(13);
+            window.child(descLabel);
+            currentY += 28 + spacing;
+
+            // 3. Separator
+            auto separator = std::make_shared<LabelBuilder>();
+            separator->text("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━")
+                     .position(centerX - 150, currentY)
+                     .size(300, 18)
+                     .fontSize(10);
+            window.child(separator);
+            currentY += 18 + spacing + 5;
+
+            // 4. Message label (reactive)
+            auto msgLabel = std::make_shared<LabelBuilder>();
+            msgLabel->text(message->get())
+                    .position(centerX - 200, currentY)
+                    .size(400, 32)
+                    .fontSize(15);
+            window.child(msgLabel);
+            currentY += 32 + spacing;
+
+            // 5. Count label (computed)
+            auto countLabel = std::make_shared<LabelBuilder>();
+            countLabel->text(countText->get())
+                      .position(centerX - 100, currentY)
+                      .size(200, 36)
+                      .fontSize(18);
+            window.child(countLabel);
+            currentY += 36 + spacing + 10;
+
+            // 6. Main button
+            auto mainButton = std::make_shared<ButtonBuilder>();
+            mainButton->text(buttonText->get())
+                      .position(centerX - 90, currentY)
+                      .size(180, 50)
+                      .onClick([count, message]() {
+                          int newCount = count->get() + 1;
+                          std::cout << "\n🖱️  Button clicked! New count: " << newCount << std::endl;
+                          count->set(newCount);
+
+                          if (newCount % 5 == 0) {
+                              message->set("🎉 Milestone: " + std::to_string(newCount) + " clicks!");
+                          } else {
+                              message->set("Keep clicking!");
+                          }
+                      });
+            window.child(mainButton);
+            currentY += 50 + spacing + 5;
+
+            // 7. Reset and Exit buttons
+            const int buttonWidth = 120;
+            const int buttonGap = 20;
+            const int buttonsStartX = centerX - buttonWidth - buttonGap / 2;
+
+            auto resetButton = std::make_shared<ButtonBuilder>();
+            resetButton->text("Reset 🔄")
+                       .position(buttonsStartX, currentY)
+                       .size(buttonWidth, 42)
+                       .onClick([count, message]() {
+                           count->set(0);
+                           message->set("Counter reset!");
+                           std::cout << "🔄 Counter reset" << std::endl;
+                       });
+            window.child(resetButton);
+
+            auto exitButton = std::make_shared<ButtonBuilder>();
+            exitButton->text("Exit 👋")
+                      .position(buttonsStartX + buttonWidth + buttonGap, currentY)
+                      .size(buttonWidth, 42)
+                      .onClick([ui]() {
+                          std::cout << "👋 Exit button clicked" << std::endl;
+                          if (ui) {
+                              ui->stop();
+                          }
+                      });
+            window.child(exitButton);
+            currentY += 42 + spacing + 10;
+
+            // 8. Info label
+            auto infoLabel = std::make_shared<LabelBuilder>();
+            infoLabel->text("DDD: Domain • Application • Infrastructure • Presentation")
+                     .position(centerX - 285, currentY)
+                     .size(570, 28)
+                     .fontSize(11)
+                     .color(Domain::ValueObjects::Color(100, 100, 100, 255));
+            window.child(infoLabel);
+
+            return window;
         });
 
-        std::cout << "✅ 事件订阅完成" << std::endl;
+        // 🔧 绑定 Signal 和 Computed 到 Widget
+        std::cout << "🔗 Binding signals to widgets..." << std::endl;
+        ui->bindSignal(windowId, 3, message);      // msgLabel (Signal)
+        ui->bindSignal(windowId, 4, countText);    // countLabel (Computed)
+        // Note: buttonText 会在按钮的 onClick 中自动更新，因为按钮绑定了它
+        std::cout << "✅ Signals bound" << std::endl;
+
+        std::cout << "✅ UI built successfully with auto-layout" << std::endl;
+        std::cout << "   Window ID: " << windowId.value() << std::endl;
+        std::cout << "   Layout: Vertical flow with 20px spacing" << std::endl;
         std::cout << std::endl;
 
-        // 8. 显示窗口
-        std::cout << "👁️  显示窗口..." << std::endl;
-        g_uiFacade->showWindow(g_windowId);
-        std::cout << "✅ 窗口已显示" << std::endl;
-
-        // 9. 启动后台线程（演示多线程）
-        std::cout << "🧵 启动后台监控线程..." << std::endl;
-        std::thread bgThread(backgroundTask);
-        bgThread.detach();
-        std::cout << "✅ 后台线程已启动" << std::endl;
+        // ====== 6. Show Window ======
+        std::cout << "👁️  Showing window..." << std::endl;
+        ui->showWindow(windowId);
+        std::cout << "✅ Window shown" << std::endl;
         std::cout << std::endl;
 
-        // 10. 运行事件循环
-        std::cout << "===========================================" << std::endl;
-        std::cout << "🎬 开始事件循环..." << std::endl;
-        std::cout << "💡 提示: 关闭窗口即可退出程序" << std::endl;
-        std::cout << "===========================================" << std::endl;
+        // ====== 7. Run Event Loop ======
+        std::cout << "==========================================" << std::endl;
+        std::cout << "🎬 Starting event loop..." << std::endl;
+        std::cout << "💡 Tip: Close the window to exit" << std::endl;
+        std::cout << "==========================================" << std::endl;
         std::cout << std::endl;
 
-        g_uiFacade->run();
+        ui->run();
 
-        // 11. 程序结束
+        // ====== 8. Cleanup ======
         std::cout << std::endl;
-        std::cout << "===========================================" << std::endl;
-        std::cout << "👋 程序结束" << std::endl;
-        std::cout << "📊 总点击次数: " << g_clickCount << std::endl;
-        std::cout << "🙏 感谢使用 MapleUI 跨平台框架！" << std::endl;
-        std::cout << "===========================================" << std::endl;
+        std::cout << "==========================================" << std::endl;
+        std::cout << "👋 Application terminated" << std::endl;
+        std::cout << "📊 Final count: " << count->get() << std::endl;
+        std::cout << "🙏 Thank you for using MapleUI 2.0!" << std::endl;
+        std::cout << "==========================================" << std::endl;
 
     } catch (const std::exception& e) {
-        std::cerr << "❌ 错误: " << e.what() << std::endl;
+        std::cerr << "❌ Error: " << e.what() << std::endl;
         return 1;
     }
 

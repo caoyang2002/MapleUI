@@ -1,266 +1,307 @@
-# ============================================================================
-# CMakeLists.txt - 配置 GUI 应用程序（无控制台窗口）
-# ============================================================================
+# CMakeLists.txt - MapleUI 2.0 DDD Architecture (Fixed)
+cmake_minimum_required(VERSION 3.20)
+project(MapleUI VERSION 2.0.0 LANGUAGES CXX)
 
-cmake_minimum_required(VERSION 3.15)
-project(MapleUI VERSION 1.0.0 LANGUAGES CXX OBJCXX)
-
-# C++17 标准
-set(CMAKE_CXX_STANDARD 17)
+# ============================================================================
+# C++20 Standard
+# ============================================================================
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# 编译选项
-if(APPLE)
-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fobjc-arc")
+# ============================================================================
+# Compiler Options
+# ============================================================================
+if(MSVC)
+    add_compile_options(/W4 /utf-8)
+    add_compile_definitions(_CRT_SECURE_NO_WARNINGS)
+else()
+    add_compile_options(-Wall -Wextra -Wpedantic)
 endif()
 
-# 输出目录
-set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin)
-set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
-set(CMAKE_ARCHIVE_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/lib)
+# ============================================================================
+# Platform Detection
+# ============================================================================
+if(APPLE)
+    set(MAPLEUI_PLATFORM "macOS")
+    enable_language(OBJCXX)
+    set(CMAKE_OBJCXX_STANDARD 20)
+elseif(WIN32)
+    set(MAPLEUI_PLATFORM "Windows")
+elseif(UNIX)
+    set(MAPLEUI_PLATFORM "Linux")
+endif()
 
-# 源文件
+message(STATUS "Building MapleUI 2.0 for platform: ${MAPLEUI_PLATFORM}")
+
+# ============================================================================
+# Domain Layer (Core Business Logic)
+# ============================================================================
 set(DOMAIN_SOURCES
     src/Domain/Entities/Window.cpp
+    src/Domain/Entities/Widget.cpp
+    src/Domain/Aggregates/UITreeAggregate.cpp
 )
 
-set(INFRASTRUCTURE_SOURCES
-    src/Infrastructure/Repositories/WindowRepository.cpp
+add_library(MapleUI_Domain STATIC ${DOMAIN_SOURCES})
+
+target_include_directories(MapleUI_Domain PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
+# ============================================================================
+# Application Layer (Use Cases & Services)
+# ============================================================================
 set(APPLICATION_SOURCES
     src/Application/UseCases/CreateWindowUseCase.cpp
-    src/Application/UseCases/ShowWindowUseCase.cpp
     src/Application/UseCases/AddWidgetUseCase.cpp
-    src/Application/UseCases/UpdateWidgetUseCase.cpp
+    src/Application/Services/UIApplicationService.cpp
 )
 
-set(PRESENTATION_SOURCES
-    src/Presentation/UIFacade.cpp
+add_library(MapleUI_Application STATIC ${APPLICATION_SOURCES})
+
+target_link_libraries(MapleUI_Application PUBLIC
+    MapleUI_Domain
 )
 
-# 平台工厂（所有平台共用）
-set(PLATFORM_COMMON_SOURCES
+target_include_directories(MapleUI_Application PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+# ============================================================================
+# Infrastructure Layer (Platform Specific)
+# ============================================================================
+set(INFRASTRUCTURE_SOURCES
+    src/Infrastructure/Repositories/InMemoryWindowRepository.cpp
     src/Infrastructure/Platform/PlatformFactory.cpp
 )
 
-# 平台特定源文件和配置
+# macOS Platform
 if(APPLE)
-    set(PLATFORM_SOURCES
-        ${PLATFORM_COMMON_SOURCES}
-        src/Infrastructure/Platform/MacOS/MacOSPlatformWindow.mm
+    list(APPEND INFRASTRUCTURE_SOURCES
+        src/Infrastructure/Platform/MacOS/MacOSRenderer.mm
     )
 
-    # macOS框架
-    find_library(COCOA_FRAMEWORK Cocoa)
-    find_library(FOUNDATION_FRAMEWORK Foundation)
-    set(PLATFORM_LIBS ${COCOA_FRAMEWORK} ${FOUNDATION_FRAMEWORK})
+    find_library(COCOA_LIBRARY Cocoa REQUIRED)
+    find_library(APPKIT_LIBRARY AppKit REQUIRED)
 
-    # 启用 Objective-C++ ARC
-    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fobjc-arc")
+    set(PLATFORM_LIBS ${COCOA_LIBRARY} ${APPKIT_LIBRARY})
 
-    # macOS 应用程序包配置
-    set(MACOSX_BUNDLE_BUNDLE_NAME "MapleUI")
-    set(MACOSX_BUNDLE_GUI_IDENTIFIER "com.mapleui.app")
-    set(MACOSX_BUNDLE_BUNDLE_VERSION "1.0.0")
-    set(MACOSX_BUNDLE_SHORT_VERSION_STRING "1.0")
-    set(MACOSX_BUNDLE_ICON_FILE "AppIcon")
-
-elseif(WIN32)
-    set(PLATFORM_SOURCES
-        ${PLATFORM_COMMON_SOURCES}
-        src/Infrastructure/Platform/Windows/WindowsPlatformWindow.cpp
+    set_source_files_properties(
+        src/Infrastructure/Platform/MacOS/MacOSRenderer.mm
+        PROPERTIES COMPILE_FLAGS "-fobjc-arc"
     )
+endif()
+
+# Windows Platform
+if(WIN32)
+    list(APPEND INFRASTRUCTURE_SOURCES
+        src/Infrastructure/Platform/Windows/WindowsRenderer.cpp
+    )
+
     set(PLATFORM_LIBS user32 gdi32 comctl32)
+endif()
 
-    # Windows 特定编译选项
-    add_compile_definitions(UNICODE _UNICODE)
-
-    # ⭐ 关键：Windows 子系统设置为 GUI（隐藏控制台）
-    if(MSVC)
-        # MSVC 编译器
-        set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} /SUBSYSTEM:WINDOWS /ENTRY:mainCRTStartup")
-    else()
-        # MinGW 或其他编译器
-        set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -mwindows")
-    endif()
-
-    # 添加 Windows 资源文件（可选：图标和版本信息）
-    if(EXISTS "${CMAKE_SOURCE_DIR}/resources/windows/app.rc")
-        set(WINDOWS_RESOURCES "${CMAKE_SOURCE_DIR}/resources/windows/app.rc")
-    endif()
-
-elseif(UNIX)
-    set(PLATFORM_SOURCES
-        ${PLATFORM_COMMON_SOURCES}
-        src/Infrastructure/Platform/Linux/LinuxPlatformWindow.cpp
-    )
-
-    # Linux 需要 X11
+# Linux Platform
+if(UNIX AND NOT APPLE)
     find_package(X11 REQUIRED)
-    if(NOT X11_FOUND)
-        message(FATAL_ERROR "X11 not found. Please install libx11-dev")
-    endif()
+
+    list(APPEND INFRASTRUCTURE_SOURCES
+        src/Infrastructure/Platform/Linux/LinuxRenderer.cpp
+    )
 
     set(PLATFORM_LIBS ${X11_LIBRARIES})
     include_directories(${X11_INCLUDE_DIR})
 endif()
 
-# 第三方库
-add_subdirectory(third_party/logger)
+add_library(MapleUI_Infrastructure STATIC ${INFRASTRUCTURE_SOURCES})
 
-# ============================================================================
-# 主可执行文件 - GUI 应用程序
-# ============================================================================
-if(APPLE)
-    # macOS: 创建 .app 包
-    add_executable(MapleUI MACOSX_BUNDLE
-        main.cpp
-        ${DOMAIN_SOURCES}
-        ${INFRASTRUCTURE_SOURCES}
-        ${APPLICATION_SOURCES}
-        ${PRESENTATION_SOURCES}
-        ${PLATFORM_SOURCES}
-    )
-
-    # 设置 Info.plist
-    set_target_properties(MapleUI PROPERTIES
-        MACOSX_BUNDLE_INFO_PLIST "${CMAKE_SOURCE_DIR}/resources/macos/Info.plist.in"
-    )
-
-elseif(WIN32)
-    # Windows: WIN32 应用程序（无控制台）
-    add_executable(MapleUI WIN32
-        main.cpp
-        ${DOMAIN_SOURCES}
-        ${INFRASTRUCTURE_SOURCES}
-        ${APPLICATION_SOURCES}
-        ${PRESENTATION_SOURCES}
-        ${PLATFORM_SOURCES}
-        ${WINDOWS_RESOURCES}
-    )
-
-else()
-    # Linux: 普通可执行文件
-    add_executable(MapleUI
-        main.cpp
-        ${DOMAIN_SOURCES}
-        ${INFRASTRUCTURE_SOURCES}
-        ${APPLICATION_SOURCES}
-        ${PRESENTATION_SOURCES}
-        ${PLATFORM_SOURCES}
-    )
-endif()
-
-# 包含目录
-target_include_directories(MapleUI PRIVATE
-    ${CMAKE_SOURCE_DIR}
-    ${CMAKE_SOURCE_DIR}/src
-    ${CMAKE_SOURCE_DIR}/third_party/logger
-)
-
-# 链接库
-target_link_libraries(MapleUI PRIVATE
-    logger
+target_link_libraries(MapleUI_Infrastructure PUBLIC
+    MapleUI_Domain
+    MapleUI_Application
     ${PLATFORM_LIBS}
 )
 
-# 编译定义
+target_include_directories(MapleUI_Infrastructure PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+# ============================================================================
+# Presentation Layer (UI Facade & Builders)
+# ============================================================================
+set(PRESENTATION_SOURCES
+    src/Presentation/UIFacade.cpp
+)
+
+add_library(MapleUI_Presentation STATIC ${PRESENTATION_SOURCES})
+
+target_link_libraries(MapleUI_Presentation PUBLIC
+    MapleUI_Domain
+    MapleUI_Application
+    MapleUI_Infrastructure
+)
+
+target_include_directories(MapleUI_Presentation PUBLIC
+    ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
+# ============================================================================
+# Complete MapleUI Library
+# ============================================================================
+add_library(MapleUI INTERFACE)
+
+target_link_libraries(MapleUI INTERFACE
+    MapleUI_Domain
+    MapleUI_Application
+    MapleUI_Infrastructure
+    MapleUI_Presentation
+)
+
+# ============================================================================
+# Main Application
+# ============================================================================
+add_executable(MapleUIApp main.cpp)
+
+target_link_libraries(MapleUIApp PRIVATE
+    MapleUI
+)
+
+# macOS specific settings
 if(APPLE)
-    target_compile_definitions(MapleUI PRIVATE MAPLEUI_PLATFORM_MACOS)
-elseif(WIN32)
-    target_compile_definitions(MapleUI PRIVATE MAPLEUI_PLATFORM_WINDOWS)
-elseif(UNIX)
-    target_compile_definitions(MapleUI PRIVATE MAPLEUI_PLATFORM_LINUX)
+    set_target_properties(MapleUIApp PROPERTIES
+        MACOSX_BUNDLE TRUE
+        MACOSX_BUNDLE_GUI_IDENTIFIER "com.mapleui.app"
+        MACOSX_BUNDLE_BUNDLE_NAME "MapleUI App"
+        MACOSX_BUNDLE_SHORT_VERSION_STRING ${PROJECT_VERSION}
+        MACOSX_BUNDLE_LONG_VERSION_STRING ${PROJECT_VERSION}
+    )
+endif()
+
+# Windows specific settings
+if(WIN32)
+    set_target_properties(MapleUIApp PROPERTIES
+        WIN32_EXECUTABLE TRUE
+    )
 endif()
 
 # ============================================================================
-# 可选：创建带控制台的调试版本
+# Examples
 # ============================================================================
-option(BUILD_WITH_CONSOLE "Build with console window for debugging" OFF)
+option(BUILD_EXAMPLES "Build example applications" OFF)
 
-if(BUILD_WITH_CONSOLE AND WIN32)
-    add_executable(MapleUI_Debug
-        main.cpp
-        ${DOMAIN_SOURCES}
-        ${INFRASTRUCTURE_SOURCES}
-        ${APPLICATION_SOURCES}
-        ${PRESENTATION_SOURCES}
-        ${PLATFORM_SOURCES}
-    )
+if(BUILD_EXAMPLES AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/examples)
+    if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/examples/simple_counter.cpp)
+        add_executable(example_simple_counter examples/simple_counter.cpp)
+        target_link_libraries(example_simple_counter PRIVATE MapleUI)
+    endif()
 
-    target_include_directories(MapleUI_Debug PRIVATE
-        ${CMAKE_SOURCE_DIR}
-        ${CMAKE_SOURCE_DIR}/src
-        ${CMAKE_SOURCE_DIR}/third_party/logger
-    )
+    if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/examples/todo_app.cpp)
+        add_executable(example_todo_app examples/todo_app.cpp)
+        target_link_libraries(example_todo_app PRIVATE MapleUI)
+    endif()
 
-    target_link_libraries(MapleUI_Debug PRIVATE
-        logger
-        ${PLATFORM_LIBS}
-    )
-
-    target_compile_definitions(MapleUI_Debug PRIVATE MAPLEUI_PLATFORM_WINDOWS)
-
-    message(STATUS "Building debug version with console: MapleUI_Debug.exe")
+    if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/examples/complex_app.cpp)
+        add_executable(example_complex_app examples/complex_app.cpp)
+        target_link_libraries(example_complex_app PRIVATE MapleUI)
+    endif()
 endif()
 
-# 示例程序
-option(BUILD_EXAMPLES "Build example programs" OFF)
-if(BUILD_EXAMPLES)
-    add_subdirectory(examples)
-endif()
+# ============================================================================
+# Tests
+# ============================================================================
+option(BUILD_TESTS "Build unit tests" OFF)
 
-# 测试
-option(BUILD_TESTS "Build tests" OFF)
-if(BUILD_TESTS)
+if(BUILD_TESTS AND EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests)
     enable_testing()
-    add_subdirectory(tests)
+
+    if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/tests/Domain)
+        add_executable(test_domain
+            tests/Domain/EntityTests.cpp
+        )
+        target_link_libraries(test_domain PRIVATE MapleUI_Domain)
+        add_test(NAME DomainTests COMMAND test_domain)
+    endif()
 endif()
 
 # ============================================================================
-# 安装规则
+# Installation
 # ============================================================================
-if(APPLE)
-    # macOS: 安装 .app 包
-    install(TARGETS MapleUI
-        BUNDLE DESTINATION Applications
-    )
-elseif(WIN32)
-    # Windows: 安装到 Program Files
-    install(TARGETS MapleUI
-        RUNTIME DESTINATION bin
-    )
+install(TARGETS
+    MapleUI_Domain
+    MapleUI_Application
+    MapleUI_Infrastructure
+    MapleUI_Presentation
+    ARCHIVE DESTINATION lib
+    LIBRARY DESTINATION lib
+    RUNTIME DESTINATION bin
+)
 
-    # 安装 DLL 依赖（如果有）
-    # install(FILES ${CMAKE_BINARY_DIR}/bin/some.dll DESTINATION bin)
-else()
-    # Linux: 遵循 FHS 标准
-    install(TARGETS MapleUI
-        RUNTIME DESTINATION bin
-    )
+install(DIRECTORY src/Domain/
+    DESTINATION include/MapleUI/Domain
+    FILES_MATCHING PATTERN "*.h"
+)
 
-    # 安装桌面文件
-    install(FILES resources/linux/mapleui.desktop
-            DESTINATION share/applications)
+install(DIRECTORY src/Application/
+    DESTINATION include/MapleUI/Application
+    FILES_MATCHING PATTERN "*.h"
+)
 
-    # 安装图标
-    install(FILES resources/linux/mapleui.png
-            DESTINATION share/icons/hicolor/256x256/apps)
-endif()
+install(DIRECTORY src/Infrastructure/
+    DESTINATION include/MapleUI/Infrastructure
+    FILES_MATCHING PATTERN "*.h"
+)
 
-# 打印配置信息
+install(DIRECTORY src/Presentation/
+    DESTINATION include/MapleUI/Presentation
+    FILES_MATCHING PATTERN "*.h"
+)
+
+# ============================================================================
+# Summary
+# ============================================================================
 message(STATUS "")
-message(STATUS "MapleUI Configuration:")
+message(STATUS "MapleUI 2.0 Configuration Summary:")
 message(STATUS "  Version: ${PROJECT_VERSION}")
-message(STATUS "  Platform: ${CMAKE_SYSTEM_NAME}")
+message(STATUS "  Platform: ${MAPLEUI_PLATFORM}")
 message(STATUS "  C++ Standard: ${CMAKE_CXX_STANDARD}")
-message(STATUS "  Build Type: ${CMAKE_BUILD_TYPE}")
 message(STATUS "  Build Examples: ${BUILD_EXAMPLES}")
 message(STATUS "  Build Tests: ${BUILD_TESTS}")
-if(WIN32)
-    message(STATUS "  GUI Mode: YES (No console window)")
-    message(STATUS "  Debug Console Build: ${BUILD_WITH_CONSOLE}")
-endif()
+message(STATUS "  Install Prefix: ${CMAKE_INSTALL_PREFIX}")
 message(STATUS "")
+
+# ============================================================================
+# Custom Targets
+# ============================================================================
+
+# Format code
+find_program(CLANG_FORMAT clang-format)
+if(CLANG_FORMAT)
+    file(GLOB_RECURSE ALL_SOURCE_FILES
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/*.h
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/*.mm
+    )
+
+    add_custom_target(format
+        COMMAND ${CLANG_FORMAT} -i ${ALL_SOURCE_FILES}
+        COMMENT "Formatting source code with clang-format"
+    )
+endif()
+
+# Run all tests
+if(BUILD_TESTS)
+    add_custom_target(check
+        COMMAND ${CMAKE_CTEST_COMMAND} --output-on-failure
+        COMMENT "Running all tests"
+    )
+endif()
+
+# Generate documentation
+find_program(DOXYGEN doxygen)
+if(DOXYGEN)
+    add_custom_target(docs
+        COMMAND ${DOXYGEN} ${CMAKE_CURRENT_SOURCE_DIR}/Doxyfile
+        WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+        COMMENT "Generating documentation with Doxygen"
+    )
+endif()

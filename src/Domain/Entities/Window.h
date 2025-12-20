@@ -1,62 +1,91 @@
-
-
+// ============================================================================
 // src/Domain/Entities/Window.h
+// ============================================================================
 #pragma once
-#include <string>
-#include <memory>
-#include <vector>
+#include "../Common/EntityBase.h"
 #include "../ValueObjects/Rectangle.h"
-#include "../ValueObjects/Position.h"
+#include "../ValueObjects/Style.h"
 #include "WindowId.h"
-
-namespace MapleUI::Domain::UI {
-    class Widget;
-}
+#include "WidgetId.h"
+#include <string>
+#include <vector>
+#include <stdexcept>
 
 namespace MapleUI::Domain::Entities {
 
-class Window {
+class Window : public Common::EntityBase<WindowId> {
+public:
+    enum class State {
+        Created,
+        Shown,
+        Hidden,
+        Minimized,
+        Maximized,
+        Closed
+    };
+
+    struct Properties {
+        bool closable = true;
+        bool resizable = true;
+        bool minimizable = true;
+        bool maximizable = true;
+        bool alwaysOnTop = false;
+
+        bool operator==(const Properties& other) const {
+            return closable == other.closable &&
+                   resizable == other.resizable &&
+                   minimizable == other.minimizable &&
+                   maximizable == other.maximizable &&
+                   alwaysOnTop == other.alwaysOnTop;
+        }
+    };
+
 private:
-    WindowId id_;
     std::string title_;
     ValueObjects::Rectangle bounds_;
-    bool visible_;
-    bool closable_;
-    bool resizable_;
-    bool minimizable_;
-    std::vector<std::shared_ptr<UI::Widget>> widgets_;
+    ValueObjects::Style style_;
+    State state_;
+    Properties properties_;
+    std::vector<WidgetId> widgetIds_;
 
 public:
-    Window(WindowId id, const std::string& title, const ValueObjects::Rectangle& bounds);
+    Window(WindowId id, std::string title, ValueObjects::Rectangle bounds);
 
-    // Getters
-    WindowId getId() const { return id_; }
-    const std::string& getTitle() const { return title_; }
-    const ValueObjects::Rectangle& getBounds() const { return bounds_; }
-    bool isVisible() const { return visible_; }
-    bool isClosable() const { return closable_; }
-    bool isResizable() const { return resizable_; }
-    bool isMinimizable() const { return minimizable_; }
-
-    // Setters (Domain logic)
-    void setTitle(const std::string& title);
-    void setBounds(const ValueObjects::Rectangle& bounds);
-    void setVisible(bool visible);
-    void setClosable(bool closable);
-    void setResizable(bool resizable);
-    void setMinimizable(bool minimizable);
-
-    // Widget management
-    void addWidget(std::shared_ptr<UI::Widget> widget);
-    void removeWidget(std::shared_ptr<UI::Widget> widget);
-    const std::vector<std::shared_ptr<UI::Widget>>& getWidgets() const;
-
-    // Domain behaviors
+    // Business methods
     void show();
     void hide();
-    void center();
-    void resize(const ValueObjects::Size& newSize);
-    void move(const ValueObjects::Position& newPosition);
+    void minimize();
+    void maximize();
+    void close();
+
+    void setTitle(std::string title);
+    void setBounds(ValueObjects::Rectangle bounds);
+    void setStyle(ValueObjects::Style style);
+    void setProperties(Properties properties);
+
+    // Query methods
+    const std::string& getTitle() const { return title_; }
+    const ValueObjects::Rectangle& getBounds() const { return bounds_; }
+    const ValueObjects::Style& getStyle() const { return style_; }
+    State getState() const { return state_; }
+    const Properties& getProperties() const { return properties_; }
+    const std::vector<WidgetId>& getWidgetIds() const { return widgetIds_; }
+
+    bool isVisible() const { return state_ == State::Shown; }
+    bool isClosed() const { return state_ == State::Closed; }
+    bool isMinimized() const { return state_ == State::Minimized; }
+    bool isMaximized() const { return state_ == State::Maximized; }
+
+    // Widget management
+    void attachWidget(WidgetId widgetId);
+    void detachWidget(WidgetId widgetId);
+
+    // Validation
+    bool validate() const override;
+
+private:
+    void ensureNotClosed() const;
+    void validateBounds(const ValueObjects::Rectangle& bounds) const;
 };
 
 } // namespace MapleUI::Domain::Entities

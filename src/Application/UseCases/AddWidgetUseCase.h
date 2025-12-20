@@ -1,28 +1,41 @@
 
 
-
+// ============================================================================
 // src/Application/UseCases/AddWidgetUseCase.h
+// ============================================================================
 #pragma once
+#include "../../Domain/Repositories/IWindowRepository.h"
+#include "../DTOs/WidgetDTO.h"
+#include "../../Domain/UI/Button.h"
 #include <memory>
-#include "../../Domain/Entities/WindowId.h"
-#include "../../Domain/UI/Widget.h"
-#include "../../Domain/Services/IWindowRepository.h"
-#include "../../Domain/Services/IPlatformWindow.h"
+#include "../../Domain/Entities/Widget.h"
 
 namespace MapleUI::Application::UseCases {
 
 class AddWidgetUseCase {
 private:
-    std::shared_ptr<Domain::Services::IWindowRepository> repository_;
-    std::shared_ptr<Domain::Services::IPlatformWindow> platform_;
+    std::shared_ptr<Domain::Repositories::IWindowRepository> windowRepo_;
+    uint64_t nextWidgetId_ = 1;
 
 public:
-    AddWidgetUseCase(
-        std::shared_ptr<Domain::Services::IWindowRepository> repository,
-        std::shared_ptr<Domain::Services::IPlatformWindow> platform
-    ) : repository_(repository), platform_(platform) {}
+    explicit AddWidgetUseCase(
+        std::shared_ptr<Domain::Repositories::IWindowRepository> windowRepo
+    ) : windowRepo_(windowRepo) {}
 
-    bool execute(Domain::Entities::WindowId windowId, std::shared_ptr<Domain::UI::Widget> widget);
+    bool execute(const DTOs::AddWidgetRequest& request);
+
+    std::shared_ptr<Domain::Entities::Button> createButton(
+        Domain::ValueObjects::Rectangle bounds,
+        std::string title
+    );
+
+    std::shared_ptr<Domain::Entities::Label> createLabel(
+        Domain::ValueObjects::Rectangle bounds,
+        std::string text
+    );
+
+private:
+    uint64_t generateWidgetId();
 };
 
 } // namespace MapleUI::Application::UseCases

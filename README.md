@@ -1,267 +1,633 @@
-# MapleUI - 跨平台 UI 框架（DDD 架构）
+# MapleUI 2.0 - DDD 架构设计
 
-一个基于领域驱动设计（Domain-Driven Design）的现代化跨平台 UI 框架，使用 C++ 实现。
+## 🎯 DDD 分层架构
 
-## 🏗️ 架构概览
-
-MapleUI 采用清晰的分层架构，遵循 DDD 原则：
+基于 Domain-Driven Design 原则，结合响应式和声明式特性：
 
 ```
-┌─────────────────────────────────────────┐
-│         Presentation Layer              │
-│  (UIFacade - 统一的用户接口)             │
-└─────────────────────────────────────────┘
-                    ↓
-┌─────────────────────────────────────────┐
-│         Application Layer               │
-│  (Use Cases - 应用逻辑编排)              │
-└─────────────────────────────────────────┘
-                    ↓
-┌─────────────────────────────────────────┐
-│          Domain Layer                   │
-│  (Entities, Value Objects, Events)      │
-│  - Window, Button, Label                │
-│  - Position, Size, Rectangle            │
-│  - EventDispatcher                      │
-└─────────────────────────────────────────┘
-                    ↓
-┌─────────────────────────────────────────┐
-│      Infrastructure Layer               │
-│  (Platform Implementation)              │
-│  - macOS (AppKit)                       │
-│  - Windows (Win32 API)                  │
-│  - Linux (X11/Wayland)                  │
-└─────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────┐
+│  Presentation Layer (表现层)                             │
+│  ├─ UIFacade (简化的门面)                                │
+│  ├─ Declarative Builders (声明式构建器)                  │
+│  └─ View Models (视图模型)                               │
+└─────────────────────────────────────────────────────────┘
+                         ↓
+┌─────────────────────────────────────────────────────────┐
+│  Application Layer (应用层)                              │
+│  ├─ Use Cases (用例 - 简化版)                            │
+│  ├─ DTOs (数据传输对象)                                  │
+│  ├─ Application Services (应用服务)                      │
+│  └─ Command Handlers (命令处理器)                        │
+└─────────────────────────────────────────────────────────┘
+                         ↓
+┌─────────────────────────────────────────────────────────┐
+│  Domain Layer (领域层 - 核心)                            │
+│  ├─ Entities (实体)                                      │
+│  │   ├─ Window (窗口)                                    │
+│  │   ├─ Widget (控件)                                    │
+│  │   └─ Component (组件)                                 │
+│  ├─ Value Objects (值对象)                               │
+│  │   ├─ Rectangle, Position, Size                       │
+│  │   ├─ Color, Font                                     │
+│  │   └─ Style                                            │
+│  ├─ Domain Services (领域服务)                           │
+│  │   ├─ ReactiveEngine (响应式引擎)                      │
+│  │   ├─ VirtualTreeEngine (虚拟树引擎)                   │
+│  │   └─ LayoutEngine (布局引擎)                          │
+│  ├─ Domain Events (领域事件)                             │
+│  │   ├─ WindowEvents                                    │
+│  │   ├─ WidgetEvents                                    │
+│  │   └─ StateEvents                                     │
+│  ├─ Aggregates (聚合)                                    │
+│  │   └─ UITree (UI 树聚合根)                            │
+│  └─ Repositories Interfaces (仓储接口)                   │
+└─────────────────────────────────────────────────────────┘
+                         ↓
+┌─────────────────────────────────────────────────────────┐
+│  Infrastructure Layer (基础设施层)                       │
+│  ├─ Repositories Implementation (仓储实现)               │
+│  ├─ Platform Adapters (平台适配器)                       │
+│  ├─ Event Bus (事件总线)                                 │
+│  └─ External Services (外部服务)                         │
+└─────────────────────────────────────────────────────────┘
 ```
 
-## 📁 项目结构
+## 📁 优化后的 DDD 项目结构
 
 ```
 MapleUI/
 ├── src/
-│   ├── Domain/              # 领域层（核心业务逻辑）
-│   │   ├── Entities/        # 实体
-│   │   │   ├── Window.h/cpp
-│   │   │   └── WindowId.h
-│   │   ├── ValueObjects/    # 值对象
-│   │   │   ├── Position.h
-│   │   │   ├── Size.h
-│   │   │   └── Rectangle.h
-│   │   ├── UI/              # UI 组件
-│   │   │   ├── Widget.h
-│   │   │   ├── Button.h
-│   │   │   └── Label.h
-│   │   ├── Events/          # 领域事件
-│   │   │   ├── Event.h
-│   │   │   ├── WindowEvent.h
-│   │   │   ├── ButtonEvent.h
-│   │   │   └── EventDispatcher.h
-│   │   └── Services/        # 领域服务接口
-│   │       ├── IWindowRepository.h
-│   │       ├── IPlatformWindow.h
-│   │       └── IEventLoop.h
+│   ├── Domain/                                 # 领域层（核心业务逻辑）
+│   │   ├── Entities/                          # 实体
+│   │   │   ├── Window.h/cpp                   # 窗口实体
+│   │   │   ├── Widget.h/cpp                   # 控件基类
+│   │   │   ├── Component.h/cpp                # 组件实体
+│   │   │   └── UITree.h/cpp                   # UI树聚合根
+│   │   │
+│   │   ├── ValueObjects/                      # 值对象
+│   │   │   ├── Rectangle.h                    # 矩形
+│   │   │   ├── Position.h                     # 位置
+│   │   │   ├── Size.h                         # 尺寸
+│   │   │   ├── Color.h                        # 颜色
+│   │   │   ├── Font.h                         # 字体
+│   │   │   └── Style.h                        # 样式
+│   │   │
+│   │   ├── Aggregates/                        # 聚合
+│   │   │   ├── UITreeAggregate.h/cpp         # UI树聚合
+│   │   │   └── WindowAggregate.h/cpp         # 窗口聚合
+│   │   │
+│   │   ├── Services/                          # 领域服务
+│   │   │   ├── Reactive/                      # 响应式服务
+│   │   │   │   ├── IReactiveEngine.h         # 响应式引擎接口
+│   │   │   │   ├── Signal.h                   # 响应式信号
+│   │   │   │   ├── Computed.h                 # 计算属性
+│   │   │   │   └── ReactiveContext.h         # 响应式上下文
+│   │   │   │
+│   │   │   ├── VirtualTree/                   # 虚拟树服务
+│   │   │   │   ├── IVirtualTreeEngine.h      # 虚拟树引擎接口
+│   │   │   │   ├── VNode.h                    # 虚拟节点
+│   │   │   │   ├── DiffEngine.h               # Diff 算法
+│   │   │   │   └── PatchEngine.h              # 补丁引擎
+│   │   │   │
+│   │   │   ├── Layout/                        # 布局服务
+│   │   │   │   ├── ILayoutEngine.h           # 布局引擎接口
+│   │   │   │   ├── FlexLayout.h               # Flex 布局
+│   │   │   │   └── GridLayout.h               # 网格布局
+│   │   │   │
+│   │   │   ├── IEventLoop.h                   # 事件循环接口
+│   │   │   └── IRenderingService.h            # 渲染服务接口
+│   │   │
+│   │   ├── Events/                            # 领域事件
+│   │   │   ├── DomainEvent.h                  # 领域事件基类
+│   │   │   ├── WindowEvents.h                 # 窗口事件
+│   │   │   ├── WidgetEvents.h                 # 控件事件
+│   │   │   ├── StateEvents.h                  # 状态事件
+│   │   │   └── EventDispatcher.h              # 事件分发器
+│   │   │
+│   │   └── Repositories/                      # 仓储接口
+│   │       ├── IWindowRepository.h            # 窗口仓储接口
+│   │       ├── IWidgetRepository.h            # 控件仓储接口
+│   │       └── IComponentRepository.h         # 组件仓储接口
 │   │
-│   ├── Application/         # 应用层（用例）
-│   │   └── UseCases/
-│   │       ├── CreateWindowUseCase.h/cpp
-│   │       ├── ShowWindowUseCase.h/cpp
-│   │       ├── AddWidgetUseCase.h/cpp
-│   │       └── UpdateWidgetUseCase.h/cpp
+│   ├── Application/                           # 应用层（用例编排）
+│   │   ├── UseCases/                          # 用例
+│   │   │   ├── Window/                        # 窗口用例
+│   │   │   │   ├── CreateWindowUseCase.h/cpp
+│   │   │   │   ├── ShowWindowUseCase.h/cpp
+│   │   │   │   ├── CloseWindowUseCase.h/cpp
+│   │   │   │   └── UpdateWindowUseCase.h/cpp
+│   │   │   │
+│   │   │   ├── Widget/                        # 控件用例
+│   │   │   │   ├── AddWidgetUseCase.h/cpp
+│   │   │   │   ├── UpdateWidgetUseCase.h/cpp
+│   │   │   │   ├── RemoveWidgetUseCase.h/cpp
+│   │   │   │   └── BatchUpdateUseCase.h/cpp
+│   │   │   │
+│   │   │   └── Reactive/                      # 响应式用例
+│   │   │       ├── BindStateUseCase.h/cpp
+│   │   │       ├── UpdateStateUseCase.h/cpp
+│   │   │       └── ComputeStateUseCase.h/cpp
+│   │   │
+│   │   ├── DTOs/                              # 数据传输对象
+│   │   │   ├── WindowDTO.h                    # 窗口 DTO
+│   │   │   ├── WidgetDTO.h                    # 控件 DTO
+│   │   │   └── StateDTO.h                     # 状态 DTO
+│   │   │
+│   │   ├── Services/                          # 应用服务
+│   │   │   ├── ApplicationService.h/cpp       # 应用服务基类
+│   │   │   ├── UIApplicationService.h/cpp     # UI 应用服务
+│   │   │   └── StateManagementService.h/cpp   # 状态管理服务
+│   │   │
+│   │   └── Commands/                          # 命令
+│   │       ├── Command.h                      # 命令基类
+│   │       ├── CreateWindowCommand.h          # 创建窗口命令
+│   │       ├── UpdateWidgetCommand.h          # 更新控件命令
+│   │       └── CommandBus.h                   # 命令总线
 │   │
-│   ├── Infrastructure/      # 基础设施层（平台实现）
-│   │   ├── Repositories/
-│   │   │   └── WindowRepository.h/cpp
-│   │   └── Platform/
-│   │       ├── MacOS/
-│   │       │   └── MacOSPlatformWindow.h/mm
-│   │       ├── Windows/
-│   │       │   └── WindowsPlatformWindow.h/cpp
-│   │       └── Linux/
-│   │           └── LinuxPlatformWindow.h/cpp
+│   ├── Presentation/                          # 表现层（用户界面）
+│   │   ├── Declarative/                       # 声明式 UI
+│   │   │   ├── Builders/                      # 构建器
+│   │   │   │   ├── Builder.h                  # 构建器基类
+│   │   │   │   ├── WindowBuilder.h            # 窗口构建器
+│   │   │   │   ├── WidgetBuilders.h           # 控件构建器
+│   │   │   │   └── LayoutBuilders.h           # 布局构建器
+│   │   │   │
+│   │   │   └── DSL/                           # 领域特定语言
+│   │   │       ├── UIExpression.h             # UI 表达式
+│   │   │       └── LayoutExpression.h         # 布局表达式
+│   │   │
+│   │   ├── ViewModels/                        # 视图模型
+│   │   │   ├── ViewModel.h                    # 视图模型基类
+│   │   │   ├── WindowViewModel.h              # 窗口视图模型
+│   │   │   └── WidgetViewModel.h              # 控件视图模型
+│   │   │
+│   │   ├── UIFacade.h/cpp                     # UI 门面（简化版）
+│   │   └── Application.h/cpp                  # 应用程序类
 │   │
-│   └── Presentation/        # 表现层（外观模式）
-│       └── UIFacade.h/cpp
+│   └── Infrastructure/                        # 基础设施层（技术实现）
+│       ├── Repositories/                      # 仓储实现
+│       │   ├── InMemory/                      # 内存仓储
+│       │   │   ├── InMemoryWindowRepository.h/cpp
+│       │   │   └── InMemoryWidgetRepository.h/cpp
+│       │   │
+│       │   └── Persistent/                    # 持久化仓储（可选）
+│       │       └── FileSystemRepository.h/cpp
+│       │
+│       ├── Services/                          # 服务实现
+│       │   ├── Reactive/                      # 响应式实现
+│       │   │   ├── ReactiveEngineImpl.h/cpp
+│       │   │   └── DependencyTracker.h/cpp
+│       │   │
+│       │   ├── VirtualTree/                   # 虚拟树实现
+│       │   │   ├── VirtualTreeEngineImpl.h/cpp
+│       │   │   └── DiffAlgorithm.h/cpp
+│       │   │
+│       │   └── Layout/                        # 布局实现
+│       │       └── LayoutEngineImpl.h/cpp
+│       │
+│       ├── Platform/                          # 平台适配
+│       │   ├── Interfaces/                    # 平台接口
+│       │   │   ├── IPlatformWindow.h
+│       │   │   ├── IPlatformRenderer.h
+│       │   │   └── IPlatformEventLoop.h
+│       │   │
+│       │   ├── MacOS/                         # macOS 实现
+│       │   │   ├── MacOSPlatformWindow.h/mm
+│       │   │   ├── MacOSRenderer.h/mm
+│       │   │   └── MacOSEventLoop.h/mm
+│       │   │
+│       │   ├── Windows/                       # Windows 实现
+│       │   │   ├── WindowsPlatformWindow.h/cpp
+│       │   │   ├── WindowsRenderer.h/cpp
+│       │   │   └── WindowsEventLoop.h/cpp
+│       │   │
+│       │   ├── Linux/                         # Linux 实现
+│       │   │   ├── LinuxPlatformWindow.h/cpp
+│       │   │   ├── LinuxRenderer.h/cpp
+│       │   │   └── LinuxEventLoop.h/cpp
+│       │   │
+│       │   └── PlatformFactory.h/cpp          # 平台工厂
+│       │
+│       ├── EventBus/                          # 事件总线
+│       │   ├── EventBus.h/cpp                 # 事件总线实现
+│       │   └── EventStore.h/cpp               # 事件存储
+│       │
+│       └── Persistence/                       # 持久化（可选）
+│           ├── Serialization.h/cpp            # 序列化
+│           └── StateSnapshot.h/cpp            # 状态快照
 │
-├── examples/                # 示例程序
-├── tests/                   # 单元测试
-├── main.cpp                 # 主程序入口
-└── CMakeLists.txt          # 构建配置
+├── tests/                                      # 测试
+│   ├── Domain/                                # 领域层测试
+│   │   ├── Entities/
+│   │   ├── Services/
+│   │   └── ValueObjects/
+│   │
+│   ├── Application/                           # 应用层测试
+│   │   └── UseCases/
+│   │
+│   └── Infrastructure/                        # 基础设施测试
+│       └── Repositories/
+│
+├── examples/                                   # 示例
+│   ├── basic/                                 # 基础示例
+│   ├── advanced/                              # 高级示例
+│   └── real_world/                            # 真实场景
+│
+└── docs/                                       # 文档
+    ├── ddd/                                   # DDD 文档
+    │   ├── ubiquitous_language.md            # 通用语言
+    │   ├── bounded_contexts.md               # 限界上下文
+    │   └── domain_model.md                   # 领域模型
+    │
+    └── architecture/                          # 架构文档
+        ├── layers.md                          # 分层说明
+        ├── dependencies.md                    # 依赖关系
+        └── patterns.md                        # 设计模式
 ```
 
-## 🎯 核心概念
+## 🎯 DDD 核心概念映射
 
-### 1. Domain Layer（领域层）
+### 1. 限界上下文 (Bounded Contexts)
 
-领域层包含应用程序的核心业务逻辑，完全独立于任何平台实现。
-
-**实体（Entities）**
-- `Window`: 窗口实体，具有唯一标识和生命周期
-- `WindowId`: 窗口的唯一标识符
-
-**值对象（Value Objects）**
-- `Position`: 2D 位置（x, y）
-- `Size`: 尺寸（width, height）
-- `Rectangle`: 矩形区域
-
-**UI 组件**
-- `Widget`: 所有 UI 组件的基类
-- `Button`: 按钮组件
-- `Label`: 标签组件
-- `TextInput`: 文本输入组件
-
-**领域事件**
-- `WindowCreatedEvent`: 窗口创建事件
-- `WindowClosedEvent`: 窗口关闭事件
-- `ButtonClickedEvent`: 按钮点击事件
-- `EventDispatcher`: 事件分发器
-
-### 2. Application Layer（应用层）
-
-应用层包含用例（Use Cases），编排领域对象来完成特定的应用功能。
-
-- `CreateWindowUseCase`: 创建窗口
-- `ShowWindowUseCase`: 显示窗口
-- `AddWidgetUseCase`: 添加组件
-- `UpdateWidgetUseCase`: 更新组件
-
-### 3. Infrastructure Layer（基础设施层）
-
-基础设施层提供技术实现，包括：
-
-- **仓储（Repositories）**: 数据持久化
-- **平台适配器**: 各平台的具体实现
-  - macOS: 使用 AppKit/Cocoa
-  - Windows: 使用 Win32 API
-  - Linux: 使用 X11/Wayland
-
-### 4. Presentation Layer（表现层）
-
-表现层提供统一的外观（Facade），简化 API 调用。
-
-## 🚀 快速开始
-
-### 编译
-
-```bash
-# 创建构建目录
-mkdir build && cd build
-
-# 配置
-cmake ..
-
-# 编译
-make
-
-# 运行
-./bin/MapleUI
+```
+┌──────────────────────────────────────────────────────┐
+│  UI Context (UI 上下文)                               │
+│  - Window, Widget, Component                         │
+│  - Layout, Style, Theme                             │
+└──────────────────────────────────────────────────────┘
+                     ↓ ↑
+┌──────────────────────────────────────────────────────┐
+│  Reactive Context (响应式上下文)                      │
+│  - Signal, Computed, Observer                        │
+│  - Dependency Tracking                              │
+└──────────────────────────────────────────────────────┘
+                     ↓ ↑
+┌──────────────────────────────────────────────────────┐
+│  Rendering Context (渲染上下文)                       │
+│  - VirtualTree, Diff, Patch                         │
+│  - Platform Abstraction                             │
+└──────────────────────────────────────────────────────┘
 ```
 
-### 基本用法
+### 2. 聚合 (Aggregates)
+
+#### UITree Aggregate (UI树聚合根)
+```cpp
+// src/Domain/Aggregates/UITreeAggregate.h
+#pragma once
+#include "../Entities/Window.h"
+#include "../Entities/Widget.h"
+#include "../Services/VirtualTree/VNode.h"
+#include <memory>
+#include <vector>
+
+namespace MapleUI::Domain::Aggregates {
+
+// UI树聚合根 - 保证一致性边界
+class UITreeAggregate {
+private:
+    // 聚合根 ID
+    Entities::WindowId rootId_;
+    
+    // 根窗口实体
+    std::shared_ptr<Entities::Window> rootWindow_;
+    
+    // 虚拟树表示
+    std::shared_ptr<Services::VirtualTree::VNode> virtualTree_;
+    
+    // 脏标记（需要更新）
+    bool isDirty_ = false;
+    
+    // 版本号（乐观锁）
+    uint64_t version_ = 0;
+    
+public:
+    explicit UITreeAggregate(std::shared_ptr<Entities::Window> window);
+    
+    // 聚合根 ID
+    Entities::WindowId getId() const { return rootId_; }
+    
+    // 业务方法（保证一致性）
+    void addWidget(std::shared_ptr<Entities::Widget> widget);
+    void removeWidget(Entities::WidgetId widgetId);
+    void updateWidget(std::shared_ptr<Entities::Widget> widget);
+    
+    // 批量操作（事务性）
+    void batchUpdate(std::function<void(UITreeAggregate&)> operation);
+    
+    // 虚拟树操作
+    std::shared_ptr<Services::VirtualTree::VNode> getVirtualTree() const;
+    void rebuildVirtualTree();
+    
+    // 验证不变量
+    bool isValid() const;
+    
+    // 领域事件
+    std::vector<Events::DomainEvent> pullDomainEvents();
+    
+private:
+    void markDirty();
+    void incrementVersion();
+    void validateInvariants();
+    
+    // 领域事件队列
+    std::vector<Events::DomainEvent> domainEvents_;
+    void addDomainEvent(Events::DomainEvent event);
+};
+
+} // namespace MapleUI::Domain::Aggregates
+```
+
+### 3. 实体 (Entities)
+
+#### Window Entity (优化版)
+```cpp
+// src/Domain/Entities/Window.h
+#pragma once
+#include "EntityBase.h"
+#include "WindowId.h"
+#include "../ValueObjects/Rectangle.h"
+#include "../ValueObjects/Style.h"
+#include <string>
+#include <vector>
+
+namespace MapleUI::Domain::Entities {
+
+// 窗口实体 - 具有身份标识
+class Window : public EntityBase<WindowId> {
+private:
+    std::string title_;
+    ValueObjects::Rectangle bounds_;
+    ValueObjects::Style style_;
+    
+    // 窗口状态
+    enum class State {
+        Created,
+        Shown,
+        Hidden,
+        Minimized,
+        Maximized,
+        Closed
+    };
+    State state_ = State::Created;
+    
+    // 窗口属性
+    struct Properties {
+        bool closable = true;
+        bool resizable = true;
+        bool minimizable = true;
+        bool maximizable = true;
+        bool alwaysOnTop = false;
+    } properties_;
+    
+    // 子控件（由聚合管理）
+    std::vector<WidgetId> widgetIds_;
+    
+public:
+    Window(WindowId id, std::string title, ValueObjects::Rectangle bounds);
+    
+    // 业务方法
+    void show();
+    void hide();
+    void minimize();
+    void maximize();
+    void close();
+    
+    void setTitle(std::string title);
+    void setBounds(ValueObjects::Rectangle bounds);
+    void setStyle(ValueObjects::Style style);
+    
+    // 查询方法
+    const std::string& getTitle() const { return title_; }
+    const ValueObjects::Rectangle& getBounds() const { return bounds_; }
+    const ValueObjects::Style& getStyle() const { return style_; }
+    bool isVisible() const { return state_ == State::Shown; }
+    State getState() const { return state_; }
+    
+    // 控件管理（委托给聚合）
+    void attachWidget(WidgetId widgetId);
+    void detachWidget(WidgetId widgetId);
+    const std::vector<WidgetId>& getWidgetIds() const { return widgetIds_; }
+    
+    // 验证
+    bool validate() const override;
+    
+private:
+    void ensureCanShow() const;
+    void ensureCanClose() const;
+};
+
+} // namespace MapleUI::Domain::Entities
+```
+
+### 4. 值对象 (Value Objects)
+
+#### Style Value Object
+```cpp
+// src/Domain/ValueObjects/Style.h
+#pragma once
+#include "Color.h"
+#include "Font.h"
+#include <optional>
+
+namespace MapleUI::Domain::ValueObjects {
+
+// 样式值对象 - 不可变
+class Style {
+private:
+    std::optional<Color> backgroundColor_;
+    std::optional<Color> foregroundColor_;
+    std::optional<Font> font_;
+    std::optional<int> borderWidth_;
+    std::optional<Color> borderColor_;
+    std::optional<int> borderRadius_;
+    std::optional<int> padding_;
+    std::optional<int> margin_;
+    
+public:
+    Style() = default;
+    
+    // Builder 模式
+    Style withBackgroundColor(Color color) const {
+        Style newStyle = *this;
+        newStyle.backgroundColor_ = color;
+        return newStyle;
+    }
+    
+    Style withForegroundColor(Color color) const {
+        Style newStyle = *this;
+        newStyle.foregroundColor_ = color;
+        return newStyle;
+    }
+    
+    Style withFont(Font font) const {
+        Style newStyle = *this;
+        newStyle.font_ = font;
+        return newStyle;
+    }
+    
+    // 查询方法
+    std::optional<Color> getBackgroundColor() const { return backgroundColor_; }
+    std::optional<Color> getForegroundColor() const { return foregroundColor_; }
+    std::optional<Font> getFont() const { return font_; }
+    
+    // 值对象相等性
+    bool operator==(const Style& other) const {
+        return backgroundColor_ == other.backgroundColor_ &&
+               foregroundColor_ == other.foregroundColor_ &&
+               font_ == other.font_ &&
+               borderWidth_ == other.borderWidth_ &&
+               borderColor_ == other.borderColor_ &&
+               borderRadius_ == other.borderRadius_ &&
+               padding_ == other.padding_ &&
+               margin_ == other.margin_;
+    }
+    
+    // 合并样式
+    Style merge(const Style& other) const;
+};
+
+} // namespace MapleUI::Domain::ValueObjects
+```
+
+### 5. 领域服务 (Domain Services)
+
+#### ReactiveEngine Domain Service
+```cpp
+// src/Domain/Services/Reactive/IReactiveEngine.h
+#pragma once
+#include <memory>
+#include <functional>
+
+namespace MapleUI::Domain::Services::Reactive {
+
+// 响应式引擎领域服务接口
+class IReactiveEngine {
+public:
+    virtual ~IReactiveEngine() = default;
+    
+    // 创建响应式信号
+    template<typename T>
+    std::shared_ptr<Signal<T>> createSignal(T initialValue) = 0;
+    
+    // 创建计算属性
+    template<typename T>
+    std::shared_ptr<Computed<T>> createComputed(std::function<T()> computation) = 0;
+    
+    // 批量更新
+    virtual void batchUpdate(std::function<void()> updates) = 0;
+    
+    // 追踪依赖
+    virtual void trackDependency(void* dependent, void* dependency) = 0;
+    
+    // 触发更新
+    virtual void triggerUpdate(void* source) = 0;
+};
+
+} // namespace MapleUI::Domain::Services::Reactive
+```
+
+## 🔄 完整的 DDD 工作流程
 
 ```cpp
-#include "src/Presentation/UIFacade.h"
+// main.cpp - DDD 风格的应用程序
+#include "MapleUI_DDD.h"
+
+using namespace MapleUI;
 
 int main() {
-    // 1. 初始化基础设施
-    auto eventDispatcher = std::make_shared<EventDispatcher>();
-    auto repository = std::make_shared<WindowRepository>();
-    auto platform = std::make_shared<MacOSPlatformWindow>(eventDispatcher);
+    // 1. 基础设施层 - 创建仓储和服务
+    auto windowRepo = std::make_shared<Infrastructure::Repositories::InMemoryWindowRepository>();
+    auto widgetRepo = std::make_shared<Infrastructure::Repositories::InMemoryWidgetRepository>();
     
-    // 2. 创建用例
-    auto createWindow = std::make_shared<CreateWindowUseCase>(repository, platform);
-    auto showWindow = std::make_shared<ShowWindowUseCase>(repository, platform);
-    auto addWidget = std::make_shared<AddWidgetUseCase>(repository, platform);
-    auto updateWidget = std::make_shared<UpdateWidgetUseCase>(repository, platform);
+    // 2. 领域服务
+    auto reactiveEngine = std::make_shared<Infrastructure::Services::ReactiveEngineImpl>();
+    auto virtualTreeEngine = std::make_shared<Infrastructure::Services::VirtualTreeEngineImpl>();
+    auto layoutEngine = std::make_shared<Infrastructure::Services::LayoutEngineImpl>();
     
-    // 3. 创建 Facade
-    auto ui = std::make_shared<UIFacade>(
-        createWindow, showWindow, addWidget, updateWidget,
-        platform, eventDispatcher
+    // 3. 平台适配器
+    auto platformRenderer = Infrastructure::Platform::PlatformFactory::createRenderer();
+    
+    // 4. 应用服务
+    auto uiService = std::make_shared<Application::Services::UIApplicationService>(
+        windowRepo,
+        widgetRepo,
+        reactiveEngine,
+        virtualTreeEngine,
+        platformRenderer
     );
     
-    // 4. 创建窗口
-    auto window = ui->createWindow("我的应用", 100, 100, 400, 300);
+    // 5. 用例
+    auto createWindowUseCase = std::make_shared<Application::UseCases::CreateWindowUseCase>(uiService);
+    auto addWidgetUseCase = std::make_shared<Application::UseCases::AddWidgetUseCase>(uiService);
     
-    // 5. 添加按钮
-    auto button = ui->createButton(window->getId(), 150, 120, 100, 40, "点击我");
-    button->setOnClick([]() {
-        std::cout << "按钮被点击！" << std::endl;
-    });
+    // 6. 表现层 - UI Facade（简化接口）
+    auto uiFacade = std::make_shared<Presentation::UIFacade>(
+        createWindowUseCase,
+        addWidgetUseCase,
+        reactiveEngine
+    );
     
-    // 6. 显示窗口
-    ui->showWindow(window->getId());
+    // 7. 使用声明式 API
+    using namespace Presentation::Declarative;
     
-    // 7. 运行事件循环
-    ui->run();
+    auto count = reactiveEngine->createSignal<int>(0);
     
-    return 0;
+    auto ui = Window()
+        .title("MapleUI DDD Demo")
+        .size(500, 400)
+        .child(
+            Column()
+                .spacing(20)
+                .children({
+                    Label()
+                        .text("Counter: ")
+                        .bind(count, [](int c) { return "Count: " + std::to_string(c); }),
+                    
+                    Button()
+                        .text("Increment")
+                        .onClick([count, uiFacade]() {
+                            // 通过用例更新状态
+                            count->set(count->get() + 1);
+                            uiFacade->requestRender();
+                        })
+                })
+        );
+    
+    // 8. 运行应用
+    return uiFacade->run(ui);
 }
 ```
 
-## 🎨 特性
+## 📋 DDD 最佳实践
 
-### ✅ 已实现
-- 跨平台窗口管理（macOS）
-- 基本 UI 组件（Button, Label）
-- 事件系统（EventDispatcher）
-- DDD 分层架构
-- 类型安全的 API
-- 内存安全（智能指针）
-
-### 🚧 开发中
-- Windows 平台支持
-- Linux 平台支持
-- 更多 UI 组件（TextInput, Canvas, etc.）
-- 布局管理器
-- 样式系统
-- 动画支持
-
-### 📋 计划中
-- 数据绑定
-- 主题系统
-- 国际化支持
-- 性能优化
-- 文档生成
-
-## 🧪 测试
-
-```bash
-# 编译测试
-cmake -DBUILD_TESTS=ON ..
-make
-
-# 运行测试
-ctest
+### 1. 依赖规则
+```
+Presentation → Application → Domain ← Infrastructure
+     ↓              ↓            ↑
+     └──────────────┴────────────┘
 ```
 
-## 📖 设计原则
+### 2. 聚合设计规则
+- 一个聚合一个仓储
+- 通过 ID 引用其他聚合
+- 小聚合优于大聚合
+- 聚合内保证一致性
 
-1. **依赖倒置（DIP）**: 高层模块不依赖低层模块，都依赖于抽象
-2. **单一职责（SRP）**: 每个类只有一个改变的理由
-3. **开放封闭（OCP）**: 对扩展开放，对修改封闭
-4. **里氏替换（LSP）**: 子类能够替换父类
-5. **接口隔离（ISP）**: 客户端不应该依赖它不需要的接口
+### 3. 领域事件使用
+- 聚合状态改变时发布事件
+- 异步处理副作用
+- 解耦不同聚合
 
-## 🤝 贡献
+### 4. 值对象不变性
+- 所有值对象不可变
+- 使用 Builder 模式创建
+- 相等性基于值
 
-欢迎贡献代码、报告问题或提出建议！
+这个优化的 DDD 架构保持了：
+- ✅ **声明式 UI** 的简洁性
+- ✅ **响应式系统** 的自动化
+- ✅ **DDD 原则** 的严谨性
+- ✅ **高性能** 的优化策略
 
-1. Fork 项目
-2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
-3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
-4. 推送到分支 (`git push origin feature/AmazingFeature`)
-5. 开启 Pull Request
-
-## 📄 许可证
-
-本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
-
-## 🙏 致谢
-
-- 灵感来源于现代 DDD 架构实践
-- macOS 平台使用 Apple 的 AppKit 框架
-- 感谢所有贡献者
-
----
-
-**Made with ❤️ using C++ and DDD**
+需要我继续实现具体的代码吗？

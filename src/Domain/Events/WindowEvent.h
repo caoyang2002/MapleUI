@@ -1,63 +1,160 @@
 
 
-// src/Domain/Events/WindowEvent.h
+// ============================================================================
+// 步骤 3: 简化 src/Domain/Events/WindowEvent.h（删除重复定义）
+// ============================================================================
 #pragma once
-#include "Event.h"
+#include "WidgetEvents.h"  // 🔧 只包含 WidgetEvents.h
 #include "../Entities/WindowId.h"
-#include "../ValueObjects/Position.h"
+#include "../Entities/WidgetId.h"
+#include "../ValueObjects/Rectangle.h"
+#include <string>
 
 namespace MapleUI::Domain::Events {
 
-class WindowEvent : public Event {
-protected:
+// 只保留 WidgetEvents.h 中没有定义的特殊事件
+
+// Window 隐藏事件
+class WindowHiddenEvent : public DomainEvent {
+private:
     Entities::WindowId windowId_;
 
 public:
-    WindowEvent(EventType type, Entities::WindowId windowId)
-        : Event(type), windowId_(windowId)
-    {}
+    explicit WindowHiddenEvent(Entities::WindowId id)
+        : windowId_(id) {}
 
     Entities::WindowId getWindowId() const { return windowId_; }
 };
 
-class WindowCreatedEvent : public WindowEvent {
-public:
-    explicit WindowCreatedEvent(Entities::WindowId windowId)
-        : WindowEvent(EventType::WindowCreated, windowId)
-    {}
-};
-
-class WindowClosedEvent : public WindowEvent {
-public:
-    explicit WindowClosedEvent(Entities::WindowId windowId)
-        : WindowEvent(EventType::WindowClosed, windowId)
-    {}
-};
-
-class WindowResizedEvent : public WindowEvent {
+// Window 最小化事件
+class WindowMinimizedEvent : public DomainEvent {
 private:
-    ValueObjects::Size newSize_;
+    Entities::WindowId windowId_;
 
 public:
-    WindowResizedEvent(Entities::WindowId windowId, const ValueObjects::Size& size)
-        : WindowEvent(EventType::WindowResized, windowId)
-        , newSize_(size)
-    {}
+    explicit WindowMinimizedEvent(Entities::WindowId id)
+        : windowId_(id) {}
 
-    const ValueObjects::Size& getNewSize() const { return newSize_; }
+    Entities::WindowId getWindowId() const { return windowId_; }
 };
 
-class WindowMovedEvent : public WindowEvent {
+// Window 最大化事件
+class WindowMaximizedEvent : public DomainEvent {
 private:
-    ValueObjects::Position newPosition_;
+    Entities::WindowId windowId_;
 
 public:
-    WindowMovedEvent(Entities::WindowId windowId, const ValueObjects::Position& pos)
-        : WindowEvent(EventType::WindowMoved, windowId)
-        , newPosition_(pos)
+    explicit WindowMaximizedEvent(Entities::WindowId id)
+        : windowId_(id) {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
+};
+
+// Window 标题改变事件
+class WindowTitleChangedEvent : public DomainEvent {
+private:
+    Entities::WindowId windowId_;
+    std::string oldTitle_;
+    std::string newTitle_;
+
+public:
+    WindowTitleChangedEvent(
+        Entities::WindowId id,
+        std::string oldTitle,
+        std::string newTitle
+    ) : windowId_(id)
+      , oldTitle_(std::move(oldTitle))
+      , newTitle_(std::move(newTitle))
     {}
 
-    const ValueObjects::Position& getNewPosition() const { return newPosition_; }
+    Entities::WindowId getWindowId() const { return windowId_; }
+    const std::string& getOldTitle() const { return oldTitle_; }
+    const std::string& getNewTitle() const { return newTitle_; }
+};
+
+// Window 边界改变事件
+class WindowBoundsChangedEvent : public DomainEvent {
+private:
+    Entities::WindowId windowId_;
+    ValueObjects::Rectangle oldBounds_;
+    ValueObjects::Rectangle newBounds_;
+
+public:
+    WindowBoundsChangedEvent(
+        Entities::WindowId id,
+        ValueObjects::Rectangle oldBounds,
+        ValueObjects::Rectangle newBounds
+    ) : windowId_(id)
+      , oldBounds_(oldBounds)
+      , newBounds_(newBounds)
+    {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
+    const ValueObjects::Rectangle& getOldBounds() const { return oldBounds_; }
+    const ValueObjects::Rectangle& getNewBounds() const { return newBounds_; }
+};
+
+// Widget 附加事件
+class WidgetAttachedEvent : public DomainEvent {
+private:
+    Entities::WindowId windowId_;
+    Entities::WidgetId widgetId_;
+
+public:
+    WidgetAttachedEvent(Entities::WindowId windowId, Entities::WidgetId widgetId)
+        : windowId_(windowId), widgetId_(widgetId) {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
+    Entities::WidgetId getWidgetId() const { return widgetId_; }
+};
+
+// Widget 分离事件
+class WidgetDetachedEvent : public DomainEvent {
+private:
+    Entities::WindowId windowId_;
+    Entities::WidgetId widgetId_;
+
+public:
+    WidgetDetachedEvent(Entities::WindowId windowId, Entities::WidgetId widgetId)
+        : windowId_(windowId), widgetId_(widgetId) {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
+    Entities::WidgetId getWidgetId() const { return widgetId_; }
+};
+
+// Widget 从树移除事件
+class WidgetRemovedFromTreeEvent : public DomainEvent {
+private:
+    Entities::WindowId windowId_;
+    Entities::WidgetId widgetId_;
+
+public:
+    WidgetRemovedFromTreeEvent(Entities::WindowId windowId, Entities::WidgetId widgetId)
+        : windowId_(windowId), widgetId_(widgetId) {}
+
+    Entities::WindowId getWindowId() const { return windowId_; }
+    Entities::WidgetId getWidgetId() const { return widgetId_; }
 };
 
 } // namespace MapleUI::Domain::Events
+
+// ============================================================================
+// 步骤 4: 删除重复文件
+// ============================================================================
+// 需要手动删除以下文件（如果存在）：
+// - src/Domain/Common/DomainEvent.h
+// - src/Domain/Events/DomainEvent.h（旧版本）
+//
+// 命令：
+// rm -f src/Domain/Common/DomainEvent.h
+// rm -f src/Domain/Events/DomainEvent.h.backup  # 如果之前备份了
+
+// ============================================================================
+// 步骤 5: 验证所有包含的头文件
+// ============================================================================
+// 确保以下文件正确包含 WidgetEvents.h：
+// - src/Domain/Common/EntityBase.h  ✅
+// - src/Domain/Events/WindowEvent.h  ✅
+// - src/Domain/Services/EventBus.h  ✅
+// - src/Application/Services/ReactiveUIService.h  ✅
+// - src/Presentation/UIFacade.h  ✅

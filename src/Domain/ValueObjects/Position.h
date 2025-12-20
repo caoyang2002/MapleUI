@@ -1,4 +1,8 @@
+
+
+// ============================================================================
 // src/Domain/ValueObjects/Position.h
+// ============================================================================
 #pragma once
 #include <cstdint>
 
@@ -13,28 +17,17 @@ struct Position {
     bool operator==(const Position& other) const {
         return x == other.x && y == other.y;
     }
-};
 
-} // namespace MapleUI::Domain::ValueObjects
-
-// src/Domain/ValueObjects/Size.h
-#pragma once
-#include <cstdint>
-
-namespace MapleUI::Domain::ValueObjects {
-
-struct Size {
-    uint32_t width;
-    uint32_t height;
-
-    Size(uint32_t w = 0, uint32_t h = 0) : width(w), height(h) {}
-
-    bool isValid() const {
-        return width > 0 && height > 0;
+    bool operator!=(const Position& other) const {
+        return !(*this == other);
     }
 
-    bool operator==(const Size& other) const {
-        return width == other.width && height == other.height;
+    Position operator+(const Position& other) const {
+        return Position(x + other.x, y + other.y);
+    }
+
+    Position operator-(const Position& other) const {
+        return Position(x - other.x, y - other.y);
     }
 };
 

@@ -1,9 +1,12 @@
 
 
+// ============================================================================
 // src/Domain/Entities/WindowId.h
+// ============================================================================
 #pragma once
 #include <cstdint>
 #include <functional>
+#include <string>
 
 namespace MapleUI::Domain::Entities {
 
@@ -20,8 +23,16 @@ public:
         return id_ == other.id_;
     }
 
+    bool operator!=(const WindowId& other) const {
+        return !(*this == other);
+    }
+
     bool operator<(const WindowId& other) const {
         return id_ < other.id_;
+    }
+
+    std::string toString() const {
+        return std::to_string(id_);
     }
 };
 

@@ -1,71 +1,112 @@
-// src/Presentation/UIFacade.h
+// ============================================================================
+// src/Presentation/UIFacade.h - 完整修复版本
+// ============================================================================
 #pragma once
+#include "../Application/Services/UIApplicationService.h"
+#include "../Application/Services/ReactiveUIService.h"
+#include "../Domain/Services/Reactive/Signal.h"
+#include "../Domain/Services/EventBus.h"
+#include "../Domain/Events/WidgetEvents.h"
+#include "../Infrastructure/Platform/IPlatformRenderer.h"
+#include "Declarative/WindowBuilder.h"
 #include <memory>
-#include <string>
 #include <functional>
-#include "../Domain/Entities/Window.h"
-#include "../Domain/Entities/WindowId.h"
-#include "../Domain/UI/Button.h"
-#include "../Domain/UI/Label.h"
-#include "../Domain/Events/EventDispatcher.h"
-#include "../Application/UseCases/CreateWindowUseCase.h"
-#include "../Application/UseCases/ShowWindowUseCase.h"
-#include "../Application/UseCases/AddWidgetUseCase.h"
-#include "../Application/UseCases/UpdateWidgetUseCase.h"
-#include "../Domain/Services/IEventLoop.h"
-#include "../Domain/Events/ButtonEvent.h"
-#include "../Domain/Events/WindowEvent.h"
+#include <unordered_map>
 
 namespace MapleUI::Presentation {
 
 class UIFacade {
 private:
-    std::shared_ptr<Application::UseCases::CreateWindowUseCase> createWindowUseCase_;
-    std::shared_ptr<Application::UseCases::ShowWindowUseCase> showWindowUseCase_;
-    std::shared_ptr<Application::UseCases::AddWidgetUseCase> addWidgetUseCase_;
-    std::shared_ptr<Application::UseCases::UpdateWidgetUseCase> updateWidgetUseCase_;
-    std::shared_ptr<Domain::Services::IEventLoop> eventLoop_;
-    std::shared_ptr<Domain::Events::EventDispatcher> eventDispatcher_;
+    std::shared_ptr<Application::Services::UIApplicationService> appService_;
+    std::shared_ptr<Infrastructure::Platform::IPlatformRenderer> platformRenderer_;
+    std::shared_ptr<Domain::Services::EventBus> eventBus_;
+    std::shared_ptr<Application::Services::ReactiveUIService> reactiveService_;
+    uint64_t widgetIdCounter_;
+
+    // 存储 Widget ID 映射
+    std::unordered_map<
+        Domain::Entities::WindowId,
+        std::unordered_map<uint64_t, Domain::Entities::WidgetId>
+    > widgetIdMappings_;
 
 public:
     UIFacade(
-        std::shared_ptr<Application::UseCases::CreateWindowUseCase> createWindow,
-        std::shared_ptr<Application::UseCases::ShowWindowUseCase> showWindow,
-        std::shared_ptr<Application::UseCases::AddWidgetUseCase> addWidget,
-        std::shared_ptr<Application::UseCases::UpdateWidgetUseCase> updateWidget,
-        std::shared_ptr<Domain::Services::IEventLoop> eventLoop,
-        std::shared_ptr<Domain::Events::EventDispatcher> dispatcher
+        std::shared_ptr<Application::Services::UIApplicationService> appService,
+        std::shared_ptr<Infrastructure::Platform::IPlatformRenderer> platformRenderer
     );
 
-    // Window operations
-    std::shared_ptr<Domain::Entities::Window> createWindow(
-        const std::string& title,
+    // Simplified window API
+    Domain::Entities::WindowId createWindow(
+        std::string title,
         int x, int y,
-        unsigned int width, unsigned int height
+        unsigned width, unsigned height
     );
 
     void showWindow(Domain::Entities::WindowId windowId);
-    void centerWindow(Domain::Entities::WindowId windowId);
+    void closeWindow(Domain::Entities::WindowId windowId);
 
-    // Widget creation helpers
-    std::shared_ptr<Domain::UI::Button> createButton(
-        Domain::Entities::WindowId windowId,
-        int x, int y, unsigned int width, unsigned int height,
-        const std::string& title
+    // Declarative API
+    Domain::Entities::WindowId build(
+        std::function<Declarative::WindowBuilder()> builder
     );
 
-    std::shared_ptr<Domain::UI::Label> createLabel(
+    // Reactive API
+    template<typename T>
+    auto signal(T initial) {
+        return Domain::Services::Reactive::signal<T>(std::move(initial));
+    }
+
+    template<typename T, typename F>
+    auto computed(F&& fn) {
+        return Domain::Services::Reactive::computed<T>(std::forward<F>(fn));
+    }
+
+    // 🔧 修复 1：绑定 Signal<T> 到 Widget（重载）
+    template<typename T>
+    void bindSignal(
         Domain::Entities::WindowId windowId,
-        int x, int y, unsigned int width, unsigned int height,
-        const std::string& text
-    );
+        uint64_t builderIndex,
+        std::shared_ptr<Domain::Services::Reactive::Signal<T>> signal
+    ) {
+        auto it = widgetIdMappings_.find(windowId);
+        if (it == widgetIdMappings_.end()) return;
 
-    // Widget operations
-    void updateWidget(Domain::Entities::WindowId windowId, std::shared_ptr<Domain::UI::Widget> widget);
+        auto widgetIt = it->second.find(builderIndex);
+        if (widgetIt == it->second.end()) return;
 
-    // Event subscription
-    void onButtonClick(std::function<void(const Domain::Events::ButtonClickedEvent&)> handler);
-    void onWindowClose(std::function<void(const Domain::Events::WindowClosedEvent&)> handler);
+        Domain::Entities::WidgetId widgetId = widgetIt->second;
+
+        if constexpr (std::is_same_v<T, std::string>) {
+            reactiveService_->bindSignalToLabel(windowId, widgetId, signal);
+        }
+    }
+
+    // 🔧 修复 2：绑定 Computed<T> 到 Widget（新增重载）
+    template<typename T>
+    void bindSignal(
+        Domain::Entities::WindowId windowId,
+        uint64_t builderIndex,
+        std::shared_ptr<Domain::Services::Reactive::Computed<T>> computed
+    ) {
+        auto it = widgetIdMappings_.find(windowId);
+        if (it == widgetIdMappings_.end()) return;
+
+        auto widgetIt = it->second.find(builderIndex);
+        if (widgetIt == it->second.end()) return;
+
+        Domain::Entities::WidgetId widgetId = widgetIt->second;
+
+        if constexpr (std::is_same_v<T, std::string>) {
+            reactiveService_->bindComputedToLabel(windowId, widgetId, computed);
+        }
+    }
+
+    // 渲染单个窗口
+    void renderWindow(Domain::Entities::WindowId windowId);
+
+    // Render request
+    void requestRender(Domain::Entities::WindowId windowId);
+    void requestFullRender();
 
     // Event loop
     void run();

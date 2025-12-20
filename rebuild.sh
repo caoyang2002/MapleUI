@@ -91,7 +91,7 @@ echo "✅ 编译成功！"
 echo ""
 echo "运行程序:"
 echo "  cd build"
-echo "  ./bin/MapleUI"
+echo "./build/MapleUIApp.app/Contents/MacOS/MapleUIApp"
 echo ""
 
 # 询问是否立即运行
@@ -101,7 +101,7 @@ if [[ $REPLY =~ ^[Yy]$ ]] || [[ -z $REPLY ]]; then
     echo ""
     echo "🎬 启动应用程序..."
     echo "===================="
-    ./bin/MapleUI
+    ./MapleUIApp.app/Contents/MacOS/MapleUIApp
 fi
 
 # build.bat - Windows 构建脚本（保存为 build.bat）
