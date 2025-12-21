@@ -1,6 +1,4 @@
-// ============================================================================
 // src/Application/Services/ReactiveUIService.h
-// ============================================================================
 #pragma once
 #include "../../Domain/Services/EventBus.h"
 #include "../../Domain/Services/Reactive/Signal.h"

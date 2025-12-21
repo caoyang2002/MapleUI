@@ -1,8 +1,4 @@
-
-
-// ============================================================================
 // src/Infrastructure/Platform/IPlatformRenderer.h
-// ============================================================================
 #pragma once
 #include "../../Domain/Services/VirtualTree/VNode.h"
 #include "../../Domain/Services/VirtualTree/DiffEngine.h"

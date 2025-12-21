@@ -1,9 +1,11 @@
 // ============================================================================
-// src/Presentation/UIFacade.cpp - renderWindow 修复版本
+// src/Presentation/UIFacade.cpp - 传递 EventBus 到渲染器
 // ============================================================================
 #include "UIFacade.h"
 #include "Declarative/WidgetBuilder.h"
 #include "../Application/DTOs/WindowDTO.h"
+#include "../Domain/Events/WindowResizeEvent.h"
+#include "../Infrastructure/Platform/MacOS/MacOSRenderer.h"
 #include <iostream>
 
 namespace MapleUI::Presentation {
@@ -19,29 +21,89 @@ UIFacade::UIFacade(
     ))
   , widgetIdCounter_(1)
 {
-    // 🔧 关键修复：订阅窗口重新渲染事件，使用异步渲染避免死锁
     std::cout << "📡 Setting up EventBus subscription..." << std::endl;
 
+    // 订阅窗口重新渲染事件
     eventBus_->subscribe<Domain::Events::WindowNeedsRender>(
         [this](const Domain::Events::WindowNeedsRender& event) {
-            std::cout << "📥 Received WindowNeedsRender event for window "
-                      << event.getWindowId().value() << std::endl;
-
-            // 🔧 异步执行渲染，避免在事件处理中同步调用 AppKit
             auto windowId = event.getWindowId();
             platformRenderer_->runOnMainThread([this, windowId]() {
-                std::cout << "🎨 Executing render on main thread..." << std::endl;
                 renderWindow(windowId);
             });
         }
     );
 
-    std::cout << "✅ EventBus subscription configured" << std::endl;
+    // 初始化响应式布局服务
+    responsiveLayoutService_ = std::make_shared<
+        Application::Services::ResponsiveLayoutService>(appService_);
 
-    // 🧪 测试 EventBus 是否工作
-    std::cout << "🧪 Testing EventBus..." << std::endl;
-    eventBus_->publish(Domain::Events::WindowNeedsRender(Domain::Entities::WindowId(999)));
-    std::cout << "🧪 Test event published" << std::endl;
+    // 订阅窗口大小变化事件
+    eventBus_->subscribe<Domain::Events::WindowResizeEvent>(
+        [this](const Domain::Events::WindowResizeEvent& event) {
+            std::cout << "📐 " << event.toString() << std::endl;
+
+            // 重新计算布局
+            responsiveLayoutService_->onWindowResize(
+                event.getWindowId(),
+                event.getNewSize()
+            );
+
+            // 异步渲染
+            auto windowId = event.getWindowId();
+            platformRenderer_->runOnMainThread([this, windowId]() {
+                renderWindow(windowId);
+            });
+        }
+    );
+
+    // 🔧 新增: 传递 EventBus 到平台渲染器
+    // 使用 dynamic_cast 检查是否是 MacOSRenderer
+    if (auto macosRenderer = dynamic_cast<Infrastructure::Platform::MacOSRenderer*>(
+            platformRenderer_.get())) {
+        macosRenderer->setEventBus(eventBus_);
+        std::cout << "✅ EventBus passed to MacOSRenderer" << std::endl;
+    }
+
+    std::cout << "✅ EventBus and ResponsiveLayoutService configured" << std::endl;
+}
+
+// 实现响应式布局注册
+void UIFacade::registerResponsiveLayout(
+    Domain::Entities::WindowId windowId,
+    std::shared_ptr<Domain::Services::Layout::ILayoutEngine> layoutEngine,
+    std::vector<uint64_t> builderIndices,
+    std::function<Domain::ValueObjects::Rectangle(
+        const Domain::ValueObjects::Size&)> containerCalc,
+    std::vector<std::function<Domain::ValueObjects::Size()>> sizeCalcs
+) {
+    Domain::Services::Layout::ResponsiveLayoutConfig config(
+        layoutEngine,
+        containerCalc
+    );
+
+    // 转换 builder indices 到 widget IDs
+    auto it = widgetIdMappings_.find(windowId);
+    if (it != widgetIdMappings_.end()) {
+        for (auto idx : builderIndices) {
+            auto widgetIt = it->second.find(idx);
+            if (widgetIt != it->second.end()) {
+                config.widgetIds.push_back(widgetIt->second);
+            }
+        }
+    }
+
+    config.sizeCalculators = std::move(sizeCalcs);
+    responsiveLayoutService_->registerLayout(windowId, std::move(config));
+}
+
+// 手动触发重新布局
+void UIFacade::relayout(Domain::Entities::WindowId windowId) {
+    responsiveLayoutService_->relayout(windowId);
+
+    // 重新渲染
+    platformRenderer_->runOnMainThread([this, windowId]() {
+        renderWindow(windowId);
+    });
 }
 
 Domain::Entities::WindowId UIFacade::createWindow(
@@ -104,7 +166,6 @@ Domain::Entities::WindowId UIFacade::build(
     return dto.id;
 }
 
-// 🔧 关键修复：保留 nativeHandle 并强制更新
 void UIFacade::renderWindow(Domain::Entities::WindowId windowId) {
     auto aggregate = appService_->getWindowAggregate(windowId);
     if (!aggregate) {
@@ -114,16 +175,12 @@ void UIFacade::renderWindow(Domain::Entities::WindowId windowId) {
 
     std::cout << "🔄 Rendering window " << windowId.value() << std::endl;
 
-    // 🔧 获取当前的 VTree（可能已重建，但 nativeHandle 会丢失）
     auto vTree = aggregate->getVirtualTree();
-
-    // 🔧 关键：需要保留 nativeHandle，所以我们直接更新现有的 widgets
     const auto& widgets = aggregate->getWidgets();
 
     std::cout << "  📦 Found " << widgets.size() << " widgets" << std::endl;
     std::cout << "  📦 VTree has " << vTree->children.size() << " children" << std::endl;
 
-    // 遍历所有 widget 和对应的 VNode
     for (size_t i = 0; i < widgets.size() && i < vTree->children.size(); i++) {
         auto& widget = widgets[i];
         auto& vNode = vTree->children[i];
@@ -134,13 +191,8 @@ void UIFacade::renderWindow(Domain::Entities::WindowId windowId) {
         }
 
         std::cout << "  🔄 Updating widget " << i << "..." << std::endl;
-
-        // 🔧 强制 widget 重新填充 VNode 的 props（更新最新状态）
         widget->populateVNode(vNode);
-
-        // 🔧 使用更新后的 props 更新原生控件
         platformRenderer_->updateWidget(vNode->nativeHandle, vNode->props);
-
         std::cout << "  ✅ Widget " << i << " updated" << std::endl;
     }
 

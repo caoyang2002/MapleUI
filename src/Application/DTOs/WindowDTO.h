@@ -10,10 +10,8 @@
 #include <string>
 #include <optional>
 #include <memory>
+#include "../../Domain/Entities/Window.h"
 
-namespace MapleUI::Domain::Entities {
-    class Window;
-}
 
 namespace MapleUI::Application::DTOs {
 

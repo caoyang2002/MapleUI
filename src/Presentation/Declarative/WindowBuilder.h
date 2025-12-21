@@ -1,6 +1,4 @@
-// ============================================================================
 // src/Presentation/Declarative/WindowBuilder.h
-// ============================================================================
 #pragma once
 #include "../../Application/DTOs/WindowDTO.h"
 #include "../../Domain/ValueObjects/Rectangle.h"

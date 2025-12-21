@@ -2,8 +2,9 @@
 // src/Infrastructure/Platform/MacOS/MacOSRenderer.h
 // ============================================================================
 #pragma once
-
 #include "../IPlatformRenderer.h"
+#include "../../../Domain/Services/EventBus.h"  // 🔧 新增
+#include "../../../Domain/ValueObjects/Size.h"  // 🔧 新增
 #include <unordered_map>
 #include <functional>
 
@@ -33,18 +34,16 @@ private:
     std::function<void()> frameCallback_;
     std::unordered_map<void*, std::function<void()>> buttonCallbacks_;
     bool running_ = false;
+    std::shared_ptr<Domain::Services::EventBus> eventBus_;  // 🔧 新增
 
     // 私有辅助方法
     NSWindow* findWindow(Domain::Entities::WindowId id);
     NSView* getParentView(void* parent);
-
     void* createButton(NSView* parent);
     void* createLabel(NSView* parent);
-
     void updateButton(void* handle, const std::unordered_map<std::string, std::any>& props);
     void updateLabel(void* handle, const std::unordered_map<std::string, std::any>& props);
 
-    // 🔧 新增：坐标转换函数
     NSRect convertToMacOSCoordinates(
         int x, int y,
         unsigned width, unsigned height,
@@ -81,6 +80,16 @@ public:
     void runEventLoop(std::function<void()> onFrame) override;
     void stopEventLoop() override;
     void runOnMainThread(std::function<void()> task) override;
+
+    // 🔧 新增: 窗口大小变化回调
+    void onWindowResize(
+        Domain::Entities::WindowId windowId,
+        Domain::ValueObjects::Size oldSize,
+        Domain::ValueObjects::Size newSize
+    );
+
+    // 🔧 新增: 设置 EventBus
+    void setEventBus(std::shared_ptr<Domain::Services::EventBus> eventBus);
 };
 
 } // namespace MapleUI::Infrastructure::Platform

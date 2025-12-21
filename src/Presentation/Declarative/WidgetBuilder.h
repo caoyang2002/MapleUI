@@ -1,8 +1,7 @@
-// =================================================================
 // src/Presentation/Declarative/WidgetBuilder.h
 #pragma once
 
-#include "../../Domain/Entities/Widget.h"  // 或 "../../Domain/UI/Widget.h"
+#include "../../Domain/Entities/Widget.h"
 #include "../../Domain/ValueObjects/Rectangle.h"
 
 #include <string>

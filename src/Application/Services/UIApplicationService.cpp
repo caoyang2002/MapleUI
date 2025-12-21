@@ -1,8 +1,4 @@
-
-
-// ============================================================================
-// src/Application/Services/UIApplicationService.cpp - 优化版本
-// ============================================================================
+// src/Application/Services/UIApplicationService.cpp
 #include "UIApplicationService.h"
 
 namespace MapleUI::Application::Services {

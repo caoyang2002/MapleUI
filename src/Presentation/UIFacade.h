@@ -12,6 +12,10 @@
 #include <memory>
 #include <functional>
 #include <unordered_map>
+#include "../Application/Services/ResponsiveLayoutService.h"
+#include "../Domain/Events/WindowResizeEvent.h"  // 🔧 新增
+#include "../Domain/Services/Layout/ILayoutEngine.h"  // 🔧 新增
+
 
 namespace MapleUI::Presentation {
 
@@ -28,6 +32,7 @@ private:
         Domain::Entities::WindowId,
         std::unordered_map<uint64_t, Domain::Entities::WidgetId>
     > widgetIdMappings_;
+    std::shared_ptr<Application::Services::ResponsiveLayoutService>   responsiveLayoutService_;
 
 public:
     UIFacade(
@@ -35,6 +40,17 @@ public:
         std::shared_ptr<Infrastructure::Platform::IPlatformRenderer> platformRenderer
     );
 
+    // 🔧 新增: 响应式布局 API
+        void registerResponsiveLayout(
+            Domain::Entities::WindowId windowId,
+            std::shared_ptr<Domain::Services::Layout::ILayoutEngine> layoutEngine,
+            std::vector<uint64_t> builderIndices,
+            std::function<Domain::ValueObjects::Rectangle(
+                const Domain::ValueObjects::Size&)> containerCalc,
+            std::vector<std::function<Domain::ValueObjects::Size()>> sizeCalcs = {}
+        );
+
+        void relayout(Domain::Entities::WindowId windowId);
     // Simplified window API
     Domain::Entities::WindowId createWindow(
         std::string title,

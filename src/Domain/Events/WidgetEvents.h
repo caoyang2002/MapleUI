@@ -1,6 +1,6 @@
 
 // ============================================================================
-// 步骤 1: 统一事件定义 - src/Domain/Events/WidgetEvents.h（完整版本）
+//  src/Domain/Events/WidgetEvents.h
 // ============================================================================
 #pragma once
 #include "../Entities/WidgetId.h"
@@ -18,9 +18,17 @@ namespace MapleUI::Domain::Events {
 class DomainEvent {
 protected:
     std::chrono::system_clock::time_point occurredAt_;
+       std::string eventType_;  // 添加事件类型成员
 
 public:
     DomainEvent() : occurredAt_(std::chrono::system_clock::now()) {}
+
+    // 带事件类型的构造函数
+        DomainEvent(std::string eventType)
+            : eventType_(std::move(eventType))
+            , occurredAt_(std::chrono::system_clock::now()) {}
+
+
     virtual ~DomainEvent() = default;
 
     std::chrono::system_clock::time_point occurredAt() const {

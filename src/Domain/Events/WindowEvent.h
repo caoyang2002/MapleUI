@@ -137,24 +137,3 @@ public:
 };
 
 } // namespace MapleUI::Domain::Events
-
-// ============================================================================
-// 步骤 4: 删除重复文件
-// ============================================================================
-// 需要手动删除以下文件（如果存在）：
-// - src/Domain/Common/DomainEvent.h
-// - src/Domain/Events/DomainEvent.h（旧版本）
-//
-// 命令：
-// rm -f src/Domain/Common/DomainEvent.h
-// rm -f src/Domain/Events/DomainEvent.h.backup  # 如果之前备份了
-
-// ============================================================================
-// 步骤 5: 验证所有包含的头文件
-// ============================================================================
-// 确保以下文件正确包含 WidgetEvents.h：
-// - src/Domain/Common/EntityBase.h  ✅
-// - src/Domain/Events/WindowEvent.h  ✅
-// - src/Domain/Services/EventBus.h  ✅
-// - src/Application/Services/ReactiveUIService.h  ✅
-// - src/Presentation/UIFacade.h  ✅
